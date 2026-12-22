@@ -1,0 +1,2551 @@
+{
+  "schemaVersion": "16.0",
+  "lesson": {
+    "lessonId": "l4",
+    "lessonNumber": 4,
+    "title": "친한 친구와 나눌 일상회화",
+    "topic": "근황·제안·대화 반응·재회 인사",
+    "summary": "신규 핵심 어근 'လုပ်(하다)', 'ပြော(말하다)', 'သိ(알다)'와 레슨 1 재출현 어근 'တွေ့(만나다)'를 중심으로 친한 친구와 나누는 안부, 제안, 반응, 재회 표현 10개를 익힙니다.",
+    "recycledFromPrev": [
+      "root-twe"
+    ]
+  },
+  "coreRoots": [
+    {
+      "id": "root-loke",
+      "mm": "လုပ်",
+      "pron": "로욱",
+      "ipa": "[loʊʔ]",
+      "meaning": "하다 / 일하다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-pyaw",
+      "mm": "ပြော",
+      "pron": "뾰",
+      "ipa": "[pjɔ́]",
+      "meaning": "말하다 / 이야기하다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-thi",
+      "mm": "သိ",
+      "pron": "띠(θ)",
+      "ipa": "[θḭ]",
+      "meaning": "알다 / 이해하다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-twe",
+      "mm": "တွေ့",
+      "pron": "뛔",
+      "ipa": "[twḛ]",
+      "meaning": "만나다",
+      "pos": "동사"
+    }
+  ],
+  "syllables": [
+    {
+      "id": "syl-ba",
+      "syl": "ဘာ",
+      "pron": "바",
+      "ipa": "[bà]",
+      "tone": "low",
+      "structure": "초성+모음",
+      "rule": "유성음 초성 ဘ에 저성 장모음 ာ가 결합해 저성 [bà]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤(유성음 b-초성 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(장모음 ာ 저성 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-loke",
+      "syl": "လုပ်",
+      "pron": "로욱",
+      "ipa": "[loʊʔ]",
+      "tone": "checked",
+      "structure": "초성+하모음+받침",
+      "rule": "하모음 ု와 아삿 받침 ပ်가 결합해 운모가 [oʊʔ]으로 바뀌는 파열성 음절입니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "လ",
+        "right": "ပ်",
+        "bottom": "ု"
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(유음 l 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ု",
+          "name": "따차웅응인(하모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(받침 기본자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-ne",
+      "syl": "နေ",
+      "pron": "네",
+      "ipa": "[nè]",
+      "tone": "low",
+      "structure": "좌모음+초성",
+      "rule": "좌모음 ေ가 초성 န 앞에 표기되며 저성 [nè]로 발음됩니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "န",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음 e 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "န",
+          "name": "나응에(비음 n 기본자음) ",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-le",
+      "syl": "လဲ",
+      "pron": "레",
+      "ipa": "[lɛ́]",
+      "tone": "high",
+      "structure": "초성+상모음",
+      "rule": "상모음 ဲ는 기본자음과 결합해 고성 모음 [ɛ́]를 만듭니다.",
+      "slots": {
+        "top": "ဲ",
+        "left": "",
+        "center": "လ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(유음 l 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ဲ",
+          "name": "나웅삣(고성 ɛ 모음 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-a",
+      "syl": "အ",
+      "pron": "아",
+      "ipa": "[ʔa̰]",
+      "tone": "creaky",
+      "structure": "초성 단독",
+      "rule": "단독으로 삐걱임성 [ʔa̰]이지만 명사·부사 접두사로 쓰일 때는 약음절 [ʔə]로 축약됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "အ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "အ",
+          "name": "아(성문음 기본자음) ",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-tu",
+      "syl": "တူ",
+      "pron": "뚜",
+      "ipa": "[tù]",
+      "tone": "low",
+      "structure": "초성+하모음",
+      "rule": "무성 무기음 တ에 장모음 ူ가 붙어 저성 [tù]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "",
+        "bottom": "ူ"
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부(무기음 t 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ူ",
+          "name": "흐닛차웅응인(장모음 u 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ya",
+      "syl": "ရ",
+      "pron": "야",
+      "ipa": "[ja̰]",
+      "tone": "creaky",
+      "structure": "초성 단독",
+      "rule": "단독으로 삐걱임성 [ja̰]로 읽으며 권유 어미 ရအောင်에서도 기본음을 유지합니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ရ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야까욱(접근음 j 기본자음) ",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-aung",
+      "syl": "အောင်",
+      "pron": "아웅",
+      "ipa": "[ʔàʊɴ]",
+      "tone": "low",
+      "structure": "좌모음+초성+우모음+받침",
+      "rule": "좌모음 ေ, 우모음 ာ, 아삿 받침 င်이 결합해 운모 전체가 비음화 이중모음 [àʊɴ]으로 변합니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "အ",
+        "right": "ာင်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "အ",
+          "name": "아(성문음 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(우모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(받침 기본자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-di",
+      "syl": "ဒီ",
+      "pron": "디",
+      "ipa": "[dì]",
+      "tone": "low",
+      "structure": "초성+상모음",
+      "rule": "유성음 ဒ에 장모음 ီ가 결합해 저성 [dì]로 발음됩니다.",
+      "slots": {
+        "top": "ီ",
+        "left": "",
+        "center": "ဒ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဒ",
+          "name": "다트웨(유성음 d 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ီ",
+          "name": "론지띤산캇(장모음 i 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ne-c",
+      "syl": "နေ့",
+      "pron": "네",
+      "ipa": "[nḛ]",
+      "tone": "creaky",
+      "structure": "좌모음+초성+성조",
+      "rule": "နေ에 삐걱임성 기호 ့가 붙어 짧고 힘 있는 삐걱임성 [nḛ]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "န",
+        "right": "့",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음 e 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "န",
+          "name": "나응에(비음 n 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "့",
+          "name": "아욱밋(삐걱임성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-mya",
+      "syl": "များ",
+      "pron": "먀",
+      "ipa": "[mjá]",
+      "tone": "high",
+      "structure": "초성+중자음+모음+성조",
+      "rule": "초성 မ에 야삔(ျ)이 결합해 [mj-]로 구개음화되고 း가 붙어 고성 [mjá]가 됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "ျား",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(비음 m 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ျ",
+          "name": "야삔(중자음 j 기호) ",
+          "role": "medial"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(장모음 a 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "위사르가(고성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-la-2",
+      "syl": "လား",
+      "pron": "라",
+      "ipa": "[lá]",
+      "tone": "high",
+      "structure": "초성+모음+성조",
+      "rule": "저성 လာ에 고성 기호 း가 붙어 예/아니오 의문 어미 고성 [lá]가 됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "လ",
+        "right": "ား",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(유음 l 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(장모음 a 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "위사르가(고성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-pyaw",
+      "syl": "ပြော",
+      "pron": "뾰",
+      "ipa": "[pjɔ́]",
+      "tone": "high",
+      "structure": "좌모음+초성·중자음+우모음",
+      "rule": "ပ에 야잇(ြ)이 결합해 [pj-]가 되고 ေ와 ာ가 아삿 없이 결합하면 고성 [ɔ́]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "ပြ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(무기음 p 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ြ",
+          "name": "야잇(중자음 j 기호) ",
+          "role": "medial"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(우모음) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-pya",
+      "syl": "ပြ",
+      "pron": "뺘",
+      "ipa": "[pja̰]",
+      "tone": "creaky",
+      "structure": "초성+중자음",
+      "rule": "무기음 ပ를 감싸는 야잇(ြ)이 결합해 기본 삐걱임성 모음과 함께 [pja̰]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ပြ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(무기음 p 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ြ",
+          "name": "야잇(중자음 j 기호) ",
+          "role": "medial"
+        }
+      ]
+    },
+    {
+      "id": "syl-naw",
+      "syl": "နော်",
+      "pron": "노",
+      "ipa": "[nɔ̀]",
+      "tone": "low",
+      "structure": "좌모음+초성+우모음+아삿",
+      "rule": "ေ와 ာ 뒤에 아삿 ်이 붙어 고성 [ɔ́]가 아닌 저성 [ɔ̀] 운모로 바뀝니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "န",
+        "right": "ာ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "န",
+          "name": "나응에(비음 n 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(우모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(저성 전환 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-nauk",
+      "syl": "နောက်",
+      "pron": "나욱",
+      "ipa": "[naʊʔ]",
+      "tone": "checked",
+      "structure": "좌모음+초성+우모음+받침",
+      "rule": "ေ와 ာ 뒤에 파열 아삿 받침 က်이 결합해 단축 운모 [aʊʔ]이 됩니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "န",
+        "right": "ာက်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "န",
+          "name": "나응에(비음 n 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(우모음) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "က",
+          "name": "까찌(받침 기본자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-hma",
+      "syl": "မှ",
+      "pron": "마(h)",
+      "ipa": "[m̥a̰]",
+      "tone": "creaky",
+      "structure": "초성+하토",
+      "rule": "하토 ှ가 မ 아래에 붙어 숨이 섞인 무성 비음 [m̥]로 발음됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "",
+        "bottom": "ှ"
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(비음 m 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ှ",
+          "name": "하토(무성화 중자음 기호) ",
+          "role": "medial"
+        }
+      ]
+    },
+    {
+      "id": "syl-me",
+      "syl": "မယ်",
+      "pron": "메",
+      "ipa": "[mɛ̀]",
+      "tone": "low",
+      "structure": "초성+받침",
+      "rule": "아삿 결합 ယ်는 모음 음가 전체가 저성 [ɛ̀]로 바뀌는 대표적인 운모 변이입니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(비음 m 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야뻿렛(운모 전환 자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-min-2",
+      "syl": "မင်း",
+      "pron": "민",
+      "ipa": "[mɪ́ɴ]",
+      "tone": "high",
+      "structure": "초성+받침+성조",
+      "rule": "초성 မ 뒤에 비음 아삿 င်과 고성 기호 း가 결합해 [mɪ́ɴ]으로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "င်း",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(비음 m 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(받침 기본자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "း",
+          "name": "위사르가(고성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ta",
+      "syl": "တာ",
+      "pron": "따",
+      "ipa": "[tà]",
+      "tone": "low",
+      "structure": "초성+모음",
+      "rule": "독립 발음은 무기음 [tà]이지만 비파열 음절 뒤에서 [dà]로 유성음화됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부(무기음 t 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(장모음 a 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-thi",
+      "syl": "သိ",
+      "pron": "띠(θ)",
+      "ipa": "[θḭ]",
+      "tone": "creaky",
+      "structure": "초성+상모음",
+      "rule": "치간 마찰음 သ([θ])에 단모음 ိ가 결합하면 별도 기호 없이 삐걱임성 [θḭ]로 읽습니다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "သ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "သ",
+          "name": "따(치간 마찰음 θ 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤(단모음 i 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-te",
+      "syl": "တယ်",
+      "pron": "떼",
+      "ipa": "[tɛ̀]",
+      "tone": "low",
+      "structure": "초성+받침",
+      "rule": "독립 발음은 [tɛ̀]이며 비파열 음절 뒤 문장 종결에서는 유성음화되어 [dɛ̀]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부(무기음 t 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야뻿렛(운모 전환 자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-nga",
+      "syl": "ငါ",
+      "pron": "응아",
+      "ipa": "[ŋà]",
+      "tone": "low",
+      "structure": "초성+높은 장모음",
+      "rule": "င에는 ာ와 혼동을 막기 위해 높은 형태의 장모음 ါ(ye-cha-tall)를 사용합니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "င",
+        "right": "ါ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "င",
+          "name": "응아(연구개 비음 ŋ 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ါ",
+          "name": "모욱차예차(높은 장모음 a 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ma",
+      "syl": "မ",
+      "pron": "마",
+      "ipa": "[ma̰]",
+      "tone": "creaky",
+      "structure": "초성 단독",
+      "rule": "독립 발음은 [ma̰]이나 부정 접두사로 쓰일 때 약음절 [mə]로 축약됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(비음 m 기본자음) ",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-bu",
+      "syl": "ဘူး",
+      "pron": "부",
+      "ipa": "[bú]",
+      "tone": "high",
+      "structure": "초성+하모음+성조",
+      "rule": "유성음 ဘ에 장모음 ူ와 고성 기호 း가 결합해 부정 종결 어미 [bú]가 됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "း",
+        "bottom": "ူ"
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤(유성음 b 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ူ",
+          "name": "흐닛차웅응인(장모음 u 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "위사르가(고성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-pyi",
+      "syl": "ပြီ",
+      "pron": "삐",
+      "ipa": "[pjì]",
+      "tone": "low",
+      "structure": "초성+중자음+상모음",
+      "rule": "독립 표기 발음은 [pjì]이나 비파열 음절 뒤 완료 어미에서는 [bì]로 유성음화 및 /j/ 탈락이 일어납니다.",
+      "slots": {
+        "top": "ီ",
+        "left": "",
+        "center": "ပြ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(무기음 p 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ြ",
+          "name": "야잇(중자음 j 기호) ",
+          "role": "medial"
+        },
+        {
+          "glyph": "ီ",
+          "name": "론지띤산캇(장모음 i 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-twe",
+      "syl": "တွေ့",
+      "pron": "뛔",
+      "ipa": "[twḛ]",
+      "tone": "creaky",
+      "structure": "좌모음+초성+중자음+성조",
+      "rule": "ဝဆွဲ(ွ)가 원순 반모음 [w]를 더하고 우측의 ့가 삐걱임성 [twḛ]를 만듭니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "တ",
+        "right": "့",
+        "bottom": "ွ"
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음 e 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "တ",
+          "name": "따운부(무기음 t 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ွ",
+          "name": "와훼(중자음 w 기호) ",
+          "role": "medial"
+        },
+        {
+          "glyph": "့",
+          "name": "아욱밋(삐걱임성 성조 기호) ",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-kya-2",
+      "syl": "ကြာ",
+      "pron": "짜",
+      "ipa": "[tɕà]",
+      "tone": "low",
+      "structure": "초성+중자음+모음",
+      "rule": "က에 야잇(ြ)이 결합해 구개 파찰음 [tɕà]로 읽으며 비파열 음절 뒤에서는 [dʑà]로 유성음화됩니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ကြ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "က",
+          "name": "까찌(무기음 k 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ြ",
+          "name": "야잇(중자음 j 기호) ",
+          "role": "medial"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(장모음 a 기호) ",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-hsin",
+      "syl": "ဆင်",
+      "pron": "신(h)",
+      "ipa": "[sʰɪ̀ɴ]",
+      "tone": "low",
+      "structure": "초성+받침",
+      "rule": "유기음 ဆ에 비음 아삿 받침 င်이 결합해 운모가 [ɪ̀ɴ]으로 바뀝니다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဆ",
+        "right": "င်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဆ",
+          "name": "사(h)레(유기음 sʰ 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(받침 기본자음) ",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(모음 소거 기호) ",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-pye",
+      "syl": "ပြေ",
+      "pron": "뻬",
+      "ipa": "[pjè]",
+      "tone": "low",
+      "structure": "좌모음+초성+중자음",
+      "rule": "ပ에 야잇(ြ)과 좌모음 ေ가 결합해 저성 [pjè]로 읽습니다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "ပြ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ေ",
+          "name": "타웨토(좌모음 e 기호) ",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(무기음 p 기본자음) ",
+          "role": "base"
+        },
+        {
+          "glyph": "ြ",
+          "name": "야잇(중자음 j 기호) ",
+          "role": "medial"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "id": "sym-ya-yit",
+      "glyph": "ြ",
+      "name": "야잇(Ya-yit) ",
+      "category": "중자음",
+      "role": "기본 자음을 왼쪽·아래·위에서 감싸 [j] 음가를 추가하고 က에서는 [tɕ]로 구개음화합니다.",
+      "example": "ပြော, ပြ, ပြီ, ကြာ, ပြေ"
+    },
+    {
+      "id": "sym-ya-pin",
+      "glyph": "ျ",
+      "name": "야삔(Ya-pin) ",
+      "category": "중자음",
+      "role": "자음 오른쪽 아래에 붙어 [j] 음가를 추가합니다.",
+      "example": "များ, ကျ"
+    },
+    {
+      "id": "sym-wa-hswe",
+      "glyph": "ွ",
+      "name": "와훼(Wa-hswe) ",
+      "category": "중자음",
+      "role": "자음 아래에 붙어 [w] 원순 반모음을 추가합니다.",
+      "example": "တွေ့, သွား"
+    },
+    {
+      "id": "sym-ha-hto",
+      "glyph": "ှ",
+      "name": "하토(Ha-hto) ",
+      "category": "중자음",
+      "role": "비음·유음 아래에 붙어 무성화 기식을 추가합니다.",
+      "example": "မှ, မှာ, ရှိ"
+    },
+    {
+      "id": "sym-asat",
+      "glyph": "်",
+      "name": "아삿(Asat) ",
+      "category": "받침·운모 전환",
+      "role": "자음의 기본 모음을 소거하고 받침 또는 운모 변이(ယ်→/ɛ/, ော်→/ɔ̀/)를 만듭니다.",
+      "example": "လုပ်, မယ်, တယ်, နော်, ဆင်"
+    },
+    {
+      "id": "sym-visarga",
+      "glyph": "း",
+      "name": "위사르가(Visarga) ",
+      "category": "성조",
+      "role": "음절을 길고 높은 고성으로 발음하게 합니다.",
+      "example": "လား, များ, မင်း, ဘူး"
+    },
+    {
+      "id": "sym-auk-myit",
+      "glyph": "့",
+      "name": "아욱밋(Auk-myit) ",
+      "category": "성조",
+      "role": "음절을 짧고 긴장된 삐걱임성으로 발음하게 합니다.",
+      "example": "နေ့, တွေ့"
+    },
+    {
+      "id": "sym-ye-cha",
+      "glyph": "ာ",
+      "name": "예차(Ye-cha) ",
+      "category": "모음",
+      "role": "기본 장모음 [à]를 표기하며 ေ와 함께 [ɔ] 계열 모음을 구성합니다.",
+      "example": "ဘာ, တာ, လား, ပြော, ကြာ"
+    },
+    {
+      "id": "sym-ye-cha-tall",
+      "glyph": "ါ",
+      "name": "모욱차예차(Tall Ye-cha) ",
+      "category": "모음",
+      "role": "င, ဂ, ခ, ဒ, ပ, ဝ 등과 시각적 혼동을 피하기 위해 쓰는 장모음 [à] 기호입니다.",
+      "example": "ငါ, ပါ"
+    },
+    {
+      "id": "sym-tha-hwe-hto",
+      "glyph": "ေ",
+      "name": "타웨토(Tha-hwe-hto) ",
+      "category": "모음",
+      "role": "초성 앞에 놓여 모음 [è]를 표기하거나 ာ와 결합해 [ɔ] 운모를 만듭니다.",
+      "example": "နေ, နေ့, ပြော, နော်, ပြေ"
+    },
+    {
+      "id": "sym-naung-pyit",
+      "glyph": "ဲ",
+      "name": "나웅삣(Naung-pyit) ",
+      "category": "모음",
+      "role": "자음 위에서 고성 모음 [ɛ́]를 표기합니다.",
+      "example": "လဲ"
+    },
+    {
+      "id": "sym-lon-gyi-tin",
+      "glyph": "ိ",
+      "name": "론지띤(Lon-gyi-tin) ",
+      "category": "모음",
+      "role": "단모음 [ḭ]를 표기하며 기본적으로 삐걱임성을 띱니다.",
+      "example": "သိ, ရှိ"
+    },
+    {
+      "id": "sym-lon-gyi-tin-san-khat",
+      "glyph": "ီ",
+      "name": "론지띤산캇",
+      "category": "모음",
+      "role": "장모음 [ì]를 표기하며 저성으로 읽습니다.",
+      "example": "ဒီ, ပြီ"
+    },
+    {
+      "id": "sym-ta-chaung-ngin",
+      "glyph": "ု",
+      "name": "따차웅응인",
+      "category": "모음",
+      "role": "단모음 [u]를 표기하거나 아삿 ပ်/တ်과 결합해 [oʊʔ]을 만듭니다.",
+      "example": "လုပ်"
+    },
+    {
+      "id": "sym-hnit-chaung-ngin",
+      "glyph": "ူ",
+      "name": "흐닛차웅응인",
+      "category": "모음",
+      "role": "장모음 [ù]를 표기합니다.",
+      "example": "တူ, ဘူး"
+    }
+  ],
+  "expressions": [
+    {
+      "exprId": "l4-e1",
+      "topicTag": "근황·질문",
+      "register": "구어·친근·질문",
+      "coreRootIds": [
+        "root-loke"
+      ],
+      "mm": "ဘာလုပ်နေလဲ",
+      "pron": "바 로욱 네 레",
+      "ipa": "[bà loʊʔ nè lɛ́]",
+      "meaning": "뭐 하고 있어?",
+      "context": "친한 친구에게 메시지나 전화로 지금 뭐 하는지 가볍게 물을 때 가장 자주 쓰는 표현입니다.",
+      "contrastiveTip": "한국어처럼 의문사 ဘာ(무엇)와 진행 어미 နေ(~고 있어), 의문 어미 လဲ(~니)가 동사 앞뒤에 그대로 배열됩니다.",
+      "chunks": [
+        {
+          "mm": "ဘာ",
+          "role": "의문사: 무엇"
+        },
+        {
+          "mm": "လုပ်",
+          "role": "동사 어근: 하다",
+          "rootId": "root-loke"
+        },
+        {
+          "mm": "နေ",
+          "role": "진행 어미: ~하고 있다"
+        },
+        {
+          "mm": "လဲ",
+          "role": "의문 어미: ~니?"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e1-v1",
+          "targetSlot": "진행 어미",
+          "replacedPart": "မ",
+          "mm": "ဘာလုပ်မလဲ",
+          "pron": "바 로욱 머 레",
+          "ipa": "[bà loʊʔ mə lɛ́]",
+          "meaning": "뭐 할 거야?",
+          "chunks": [
+            {
+              "mm": "ဘာ",
+              "role": "의문사: 무엇"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "မ",
+              "role": "미래 어미: ~할 거",
+              "replaced": true
+            },
+            {
+              "mm": "လဲ",
+              "role": "의문 어미: ~니?"
+            }
+          ]
+        },
+        {
+          "varId": "l4-e1-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "ပြော",
+          "mm": "ဘာပြောနေလဲ",
+          "pron": "바 뾰 네 레",
+          "ipa": "[bà pjɔ́ nè lɛ́]",
+          "meaning": "뭐라고 말하고 있어?",
+          "chunks": [
+            {
+              "mm": "ဘာ",
+              "role": "의문사: 무엇"
+            },
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "နေ",
+              "role": "진행 어미: ~하고 있다"
+            },
+            {
+              "mm": "လဲ",
+              "role": "의문 어미: ~니?"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "친구의 자연스러운 응답",
+        "mm": "အိမ်မှာနားနေတယ်",
+        "pron": "에인 마 나 네 데",
+        "ipa": "[ʔèiɴ m̥à ná nè dɛ̀]",
+        "meaning": "집에서 쉬고 있어."
+      },
+      "syllableIds": [
+        "syl-ba",
+        "syl-loke",
+        "syl-ne",
+        "syl-le"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l4-e2",
+      "topicTag": "제안·권유",
+      "register": "구어·친근·제안",
+      "coreRootIds": [
+        "root-loke"
+      ],
+      "mm": "အတူတူလုပ်ရအောင်",
+      "pron": "어 뚜 두 로욱 야 아웅",
+      "ipa": "[ʔətùdù loʊʔ ja̰ʔàʊɴ]",
+      "meaning": "같이 하자!",
+      "context": "친구에게 과제, 게임, 준비 등을 함께하자고 신나게 제안할 때 사용합니다.",
+      "contrastiveTip": "부사 အတူတူ(함께)의 앞 음절 အ는 약음절 [ʔə]로 줄고, 반복되는 두 번째 တူ는 유성음화되어 [dù]로 들립니다.",
+      "chunks": [
+        {
+          "mm": "အတူတူ",
+          "role": "부사: 같이 / 함께"
+        },
+        {
+          "mm": "လုပ်",
+          "role": "동사 어근: 하다",
+          "rootId": "root-loke"
+        },
+        {
+          "mm": "ရအောင်",
+          "role": "권유 어미: ~하자"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e2-v1",
+          "targetSlot": "동사 어근",
+          "replacedPart": "သွား",
+          "mm": "အတူတူသွားရအောင်",
+          "pron": "어 뚜 두 뜨(θ)와 야 아웅",
+          "ipa": "[ʔətùdù θwá ja̰ʔàʊɴ]",
+          "meaning": "같이 가자!",
+          "chunks": [
+            {
+              "mm": "အတူတူ",
+              "role": "부사: 같이 / 함께"
+            },
+            {
+              "mm": "သွား",
+              "role": "동사: 가다",
+              "replaced": true
+            },
+            {
+              "mm": "ရအောင်",
+              "role": "권유 어미: ~하자"
+            }
+          ]
+        },
+        {
+          "varId": "l4-e2-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "စား",
+          "mm": "အတူတူစားရအောင်",
+          "pron": "어 뚜 두 싸 야 아웅",
+          "ipa": "[ʔətùdù sá ja̰ʔàʊɴ]",
+          "meaning": "같이 먹자!",
+          "chunks": [
+            {
+              "mm": "အတူတူ",
+              "role": "부사: 같이 / 함께"
+            },
+            {
+              "mm": "စား",
+              "role": "동사: 먹다",
+              "replaced": true
+            },
+            {
+              "mm": "ရအောင်",
+              "role": "권유 어미: ~하자"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "흔쾌히 동의하는 응답",
+        "mm": "ကောင်းတာပေါ့",
+        "pron": "까웅 다 뽀",
+        "ipa": "[káʊɴ dà pɔ̰]",
+        "meaning": "좋지, 당연하지!"
+      },
+      "syllableIds": [
+        "syl-a",
+        "syl-tu",
+        "syl-tu",
+        "syl-loke",
+        "syl-ya",
+        "syl-aung"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "어",
+          "actualIpa": "[ʔə]",
+          "reason": "부사 접두사 အ가 약음절(슈와)로 축약됩니다."
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "두",
+          "actualIpa": "[dù]",
+          "reason": "비파열 모음 뒤 반복 음절 တူ의 무기음 /t/가 /d/로 유성음화됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e3",
+      "topicTag": "일상·질문",
+      "register": "구어·친근·질문",
+      "coreRootIds": [
+        "root-loke"
+      ],
+      "mm": "ဒီနေ့အလုပ်များလား",
+      "pron": "디 네 어 로욱 먀 라",
+      "ipa": "[dìnḛ ʔəloʊʔ mjá lá]",
+      "meaning": "오늘 일 많아? (바빠?)",
+      "context": "친구와 약속을 잡기 전 오늘 바쁜지 가볍게 물어볼 때 씁니다.",
+      "contrastiveTip": "동사 လုပ်(하다) 앞에 명사화 접두사 အ를 붙이면 အလုပ်(일)이 되며 이때 အ는 약음절 [ʔə]로 읽습니다.",
+      "chunks": [
+        {
+          "mm": "ဒီနေ့",
+          "role": "시간 명사: 오늘"
+        },
+        {
+          "mm": "အ",
+          "role": "명사화 접두사"
+        },
+        {
+          "mm": "လုပ်",
+          "role": "동사 어근: 하다(일하다) ",
+          "rootId": "root-loke"
+        },
+        {
+          "mm": "များ",
+          "role": "형용사: 많다"
+        },
+        {
+          "mm": "လား",
+          "role": "의문 어미: ~니?"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e3-v1",
+          "targetSlot": "종결 어미",
+          "replacedPart": "တယ်",
+          "mm": "ဒီနေ့အလုပ်များတယ်",
+          "pron": "디 네 어 로욱 먀 데",
+          "ipa": "[dìnḛ ʔəloʊʔ mjá dɛ̀]",
+          "meaning": "오늘 일 많아.",
+          "chunks": [
+            {
+              "mm": "ဒီနေ့",
+              "role": "시간 명사: 오늘"
+            },
+            {
+              "mm": "အ",
+              "role": "명사화 접두사"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다(일하다) ",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "များ",
+              "role": "형용사: 많다"
+            },
+            {
+              "mm": "တယ်",
+              "role": "평서 어미: ~어",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l4-e3-v2",
+          "targetSlot": "서술어",
+          "replacedPart": "မများဘူး",
+          "mm": "ဒီနေ့အလုပ်မများဘူး",
+          "pron": "디 네 어 로욱 머 먀 부",
+          "ipa": "[dìnḛ ʔəloʊʔ mə mjá bú]",
+          "meaning": "오늘 일 안 많아.",
+          "chunks": [
+            {
+              "mm": "ဒီနေ့",
+              "role": "시간 명사: 오늘"
+            },
+            {
+              "mm": "အ",
+              "role": "명사화 접두사"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다(일하다) ",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "မများဘူး",
+              "role": "부정 서술: 안 많다",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "바쁜 날의 대답",
+        "mm": "အရမ်းများတယ်",
+        "pron": "어 얀 먀 데",
+        "ipa": "[ʔəjáɴ mjá dɛ̀]",
+        "meaning": "엄청 많아."
+      },
+      "syllableIds": [
+        "syl-di",
+        "syl-ne-c",
+        "syl-a",
+        "syl-loke",
+        "syl-mya",
+        "syl-la-2"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "어",
+          "actualIpa": "[ʔə]",
+          "reason": "명사화 접두사 အ가 약음절(슈와)로 축약됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e4",
+      "topicTag": "부탁·요청",
+      "register": "구어·친근·부탁",
+      "coreRootIds": [
+        "root-pyaw"
+      ],
+      "mm": "ပြောပြနော်",
+      "pron": "뾰 뺘 노",
+      "ipa": "[pjɔ́ pja̰ nɔ̀]",
+      "meaning": "나한테도 말해 줘, 알았지?",
+      "context": "친구가 재미있는 일이나 고민이 생겼을 때 나중에 꼭 알려 달라며 다정하게 부탁할 때 씁니다.",
+      "contrastiveTip": "다정한 종결 조사 နော်(그치/알았지)를 붙이면 딱딱한 명령이 아닌 친근한 부탁이 됩니다.",
+      "chunks": [
+        {
+          "mm": "ပြော",
+          "role": "동사 어근: 말하다",
+          "rootId": "root-pyaw"
+        },
+        {
+          "mm": "ပြ",
+          "role": "보조 동사: 보여 주다/알려 주다"
+        },
+        {
+          "mm": "နော်",
+          "role": "친근 종결 조사: ~해 줘, 알았지?"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e4-v1",
+          "targetSlot": "친근 조사",
+          "replacedPart": "ပါ",
+          "mm": "ပြောပြပါ",
+          "pron": "뾰 뺘 바",
+          "ipa": "[pjɔ́ pja̰ bà]",
+          "meaning": "말해 주세요. / 알려 줘.",
+          "chunks": [
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "ပြ",
+              "role": "보조 동사: 알려 주다"
+            },
+            {
+              "mm": "ပါ",
+              "role": "공손/요청 조사: ~해 주세요",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l4-e4-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "လုပ်",
+          "mm": "လုပ်ပြနော်",
+          "pron": "로욱 뺘 노",
+          "ipa": "[loʊʔ pja̰ nɔ̀]",
+          "meaning": "한 번 해 보여 줘, 알았지?",
+          "chunks": [
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "ပြ",
+              "role": "보조 동사: 보여 주다"
+            },
+            {
+              "mm": "နော်",
+              "role": "친근 종결 조사: ~해 줘, 알았지?"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "알겠다고 답하는 응답",
+        "mm": "အေး၊ ပြောပြမယ်",
+        "pron": "에, 뾰 뺘 메",
+        "ipa": "[ʔé pjɔ́ pja̰ mɛ̀]",
+        "meaning": "응, 말해 줄게."
+      },
+      "syllableIds": [
+        "syl-pyaw",
+        "syl-pya",
+        "syl-naw"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l4-e5",
+      "topicTag": "약속·예고",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-pyaw"
+      ],
+      "mm": "နောက်မှပြောမယ်",
+      "pron": "나욱 마(h) 뾰 메",
+      "ipa": "[naʊʔ m̥a̰ pjɔ́ mɛ̀]",
+      "meaning": "나중에 말할게.",
+      "context": "지금 시간이 없거나 바빠서 친구에게 자세한 이야기는 나중에 하자고 할 때 씁니다.",
+      "contrastiveTip": "레슨 1의 နောက်မှတွေ့မယ်(나중에 봐)에서 동사 어근 자리만 ပြော(말하다)로 교체한 같은 문형입니다.",
+      "chunks": [
+        {
+          "mm": "နောက်မှ",
+          "role": "시간 부사: 나중에"
+        },
+        {
+          "mm": "ပြော",
+          "role": "동사 어근: 말하다",
+          "rootId": "root-pyaw"
+        },
+        {
+          "mm": "မယ်",
+          "role": "미래·의지 어미: ~할게"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e5-v1",
+          "targetSlot": "동사 어근",
+          "replacedPart": "လုပ်",
+          "mm": "နောက်မှလုပ်မယ်",
+          "pron": "나욱 마(h) 로욱 메",
+          "ipa": "[naʊʔ m̥a̰ loʊʔ mɛ̀]",
+          "meaning": "나중에 할게.",
+          "chunks": [
+            {
+              "mm": "နောက်မှ",
+              "role": "시간 부사: 나중에"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "မယ်",
+              "role": "미래·의지 어미: ~할게"
+            }
+          ]
+        },
+        {
+          "varId": "l4-e5-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "တွေ့",
+          "mm": "နောက်မှတွေ့မယ်",
+          "pron": "나욱 마(h) 뛔 메",
+          "ipa": "[naʊʔ m̥a̰ twḛ mɛ̀]",
+          "meaning": "나중에 만나자.",
+          "chunks": [
+            {
+              "mm": "နောက်မှ",
+              "role": "시간 부사: 나중에"
+            },
+            {
+              "mm": "တွေ့",
+              "role": "동사 어근: 만나다",
+              "rootId": "root-twe"
+            },
+            {
+              "mm": "မယ်",
+              "role": "미래·의지 어미: ~할게"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "쿨하게 받아치는 응답",
+        "mm": "ကောင်းပြီ",
+        "pron": "까웅 비",
+        "ipa": "[káʊɴ bì]",
+        "meaning": "알았어! / 좋아!"
+      },
+      "syllableIds": [
+        "syl-nauk",
+        "syl-hma",
+        "syl-pyaw",
+        "syl-me"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l4-e6",
+      "topicTag": "공감·이해",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-pyaw",
+        "root-thi"
+      ],
+      "mm": "မင်းပြောတာသိတယ်",
+      "pron": "민 뾰 다 띠(θ) 데",
+      "ipa": "[mɪ́ɴ pjɔ́ dà θḭ dɛ̀]",
+      "meaning": "네가 말하는 거 알아.",
+      "context": "친구의 속마음이나 이야기에 공감하며 무슨 뜻인지 잘 안다고 답할 때 씁니다.",
+      "contrastiveTip": "동사 뒤 명사화 어미 တာ(~는 것)와 종결 어미 တယ်는 비파열 음절 뒤에서 각각 [dà]와 [dɛ̀]로 유성음화됩니다.",
+      "chunks": [
+        {
+          "mm": "မင်း",
+          "role": "인칭 대명사: 너(친구 사이) "
+        },
+        {
+          "mm": "ပြော",
+          "role": "동사 어근: 말하다",
+          "rootId": "root-pyaw"
+        },
+        {
+          "mm": "တာ",
+          "role": "명사화 어미: ~는 것"
+        },
+        {
+          "mm": "သိ",
+          "role": "동사 어근: 알다",
+          "rootId": "root-thi"
+        },
+        {
+          "mm": "တယ်",
+          "role": "평서 종결 어미: ~어"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e6-v1",
+          "targetSlot": "주어 대명사",
+          "replacedPart": "ငါ",
+          "mm": "ငါပြောတာသိလား",
+          "pron": "응아 뾰 다 띠(θ) 라",
+          "ipa": "[ŋà pjɔ́ dà θḭ lá]",
+          "meaning": "내가 말하는 거 알아?",
+          "chunks": [
+            {
+              "mm": "ငါ",
+              "role": "인칭 대명사: 나",
+              "replaced": true
+            },
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "တာ",
+              "role": "명사화 어미: ~는 것"
+            },
+            {
+              "mm": "သိ",
+              "role": "동사 어근: 알다",
+              "rootId": "root-thi"
+            },
+            {
+              "mm": "လား",
+              "role": "의문 어미: ~니?",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l4-e6-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "လုပ်",
+          "mm": "မင်းလုပ်တာသိတယ်",
+          "pron": "민 로욱 따 띠(θ) 데",
+          "ipa": "[mɪ́ɴ loʊʔ tà θḭ dɛ̀]",
+          "meaning": "네가 한 거 알아.",
+          "chunks": [
+            {
+              "mm": "မင်း",
+              "role": "인칭 대명사: 너"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "တာ",
+              "role": "명사화 어미: ~는 것"
+            },
+            {
+              "mm": "သိ",
+              "role": "동사 어근: 알다",
+              "rootId": "root-thi"
+            },
+            {
+              "mm": "တယ်",
+              "role": "평서 종결 어미: ~어"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "반가운 공감 응답",
+        "mm": "ဟုတ်တယ်",
+        "pron": "호욱 데",
+        "ipa": "[hoʊʔ tɛ̀]",
+        "meaning": "맞아, 그렇지!"
+      },
+      "syllableIds": [
+        "syl-min-2",
+        "syl-pyaw",
+        "syl-ta",
+        "syl-thi",
+        "syl-te"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "다",
+          "actualIpa": "[dà]",
+          "reason": "비파열 고성 음절 ပြော 뒤 명사화 어미 တာ의 무기음 /t/가 /d/로 유성음화됩니다."
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "비파열 삐걱임성 음절 သိ 뒤 종결 어미 တယ်의 무기음 /t/가 /d/로 유성음화됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e7",
+      "topicTag": "인지·부정",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-thi"
+      ],
+      "mm": "ငါမသိဘူး",
+      "pron": "응아 머 띠(θ) 부",
+      "ipa": "[ŋà mə θḭ bú]",
+      "meaning": "나 몰라.",
+      "context": "친구가 무언가 물었을 때 솔직하고 가볍게 모른다고 대답할 때 씁니다.",
+      "contrastiveTip": "부정 접두사 မ가 동사 သိ 바로 앞에서 약음절 [mə]로 축약되고 문장 끝에 ဘူး가 짝으로 붙습니다.",
+      "chunks": [
+        {
+          "mm": "ငါ",
+          "role": "인칭 대명사: 나(친구 사이) "
+        },
+        {
+          "mm": "မ",
+          "role": "부정 접두사: 안/못"
+        },
+        {
+          "mm": "သိ",
+          "role": "동사 어근: 알다",
+          "rootId": "root-thi"
+        },
+        {
+          "mm": "ဘူး",
+          "role": "부정 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e7-v1",
+          "targetSlot": "동사 어근",
+          "replacedPart": "လုပ်",
+          "mm": "ငါမလုပ်ဘူး",
+          "pron": "응아 머 로욱 부",
+          "ipa": "[ŋà mə loʊʔ bú]",
+          "meaning": "나 안 해.",
+          "chunks": [
+            {
+              "mm": "ငါ",
+              "role": "인칭 대명사: 나"
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사: 안"
+            },
+            {
+              "mm": "လုပ်",
+              "role": "동사 어근: 하다",
+              "rootId": "root-loke"
+            },
+            {
+              "mm": "ဘူး",
+              "role": "부정 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l4-e7-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "ပြော",
+          "mm": "ငါမပြောဘူး",
+          "pron": "응아 머 뾰 부",
+          "ipa": "[ŋà mə pjɔ́ bú]",
+          "meaning": "나 말 안 할 거야.",
+          "chunks": [
+            {
+              "mm": "ငါ",
+              "role": "인칭 대명사: 나"
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사: 안"
+            },
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "ဘူး",
+              "role": "부정 종결 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "괜찮다고 넘기는 응답",
+        "mm": "ရတယ်၊ ကိစ္စမရှိဘူး",
+        "pron": "야 데, 께이사 머 시 부",
+        "ipa": "[ja̰ dɛ̀ keɪʔsa̰ mə ʃḭ bú]",
+        "meaning": "괜찮아, 별일 아니야."
+      },
+      "syllableIds": [
+        "syl-nga",
+        "syl-ma",
+        "syl-thi",
+        "syl-bu"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "부정 접두사 မ가 약음절(슈와)로 축약됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e8",
+      "topicTag": "이해·확인",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-thi"
+      ],
+      "mm": "သိပြီ",
+      "pron": "띠(θ) 비",
+      "ipa": "[θḭ bì]",
+      "meaning": "알았어! / 이제 알겠어.",
+      "context": "친구의 설명을 듣고 방금 이해했을 때 짧고 경쾌하게 반응하는 표현입니다.",
+      "contrastiveTip": "완료·상태 변화 어미 ပြီ([pjì])가 비파열 삐걱임성 음절 သိ 뒤에서 [bì]로 유성음화되며 /j/가 탈락합니다.",
+      "chunks": [
+        {
+          "mm": "သိ",
+          "role": "동사 어근: 알다",
+          "rootId": "root-thi"
+        },
+        {
+          "mm": "ပြီ",
+          "role": "완료 어미: ~었어 / 이제 ~해"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e8-v1",
+          "targetSlot": "종결 어미",
+          "replacedPart": "လား",
+          "mm": "သိလား",
+          "pron": "띠(θ) 라",
+          "ipa": "[θḭ lá]",
+          "meaning": "알아? / 그거 알아?",
+          "chunks": [
+            {
+              "mm": "သိ",
+              "role": "동사 어근: 알다",
+              "rootId": "root-thi"
+            },
+            {
+              "mm": "လား",
+              "role": "의문 어미: ~니?",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l4-e8-v2",
+          "targetSlot": "동사 어근",
+          "replacedPart": "ပြော",
+          "mm": "ပြောပြီ",
+          "pron": "뾰 비",
+          "ipa": "[pjɔ́ bì]",
+          "meaning": "이미 말했어.",
+          "chunks": [
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "ပြီ",
+              "role": "완료 어미: ~었어"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "안심하는 응답",
+        "mm": "တော်သေးတယ်",
+        "pron": "또 뜨(θ)에 데",
+        "ipa": "[tɔ̀ θé dɛ̀]",
+        "meaning": "다행이다."
+      },
+      "syllableIds": [
+        "syl-thi",
+        "syl-pyi"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "비",
+          "actualIpa": "[bì]",
+          "reason": "비파열 삐걱임성 음절 သိ 뒤 완료 어미 ပြီ가 /bì/로 유성음화 및 /j/ 탈락됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e9",
+      "topicTag": "반가움·재회",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-twe"
+      ],
+      "mm": "မတွေ့တာကြာပြီ",
+      "pron": "머 뛔 다 쟈 비",
+      "ipa": "[mə twḛ dà dʑà bì]",
+      "meaning": "오랜만이야! (못 본 지 오래됐네.)",
+      "context": "오랫동안 연락만 하다가 친구를 직접 다시 만났을 때 건네는 대표 인사입니다.",
+      "contrastiveTip": "레슨 1의 핵심 어근 တွေ့(만나다)가 재출현하며, 뒤따르는 တာ·ကြာ·ပြီ 세 음절이 모두 유성음화되는 연쇄 변동을 보입니다.",
+      "chunks": [
+        {
+          "mm": "မ",
+          "role": "부정 접두사: 안"
+        },
+        {
+          "mm": "တွေ့",
+          "role": "동사 어근: 만나다(L1 재출현) ",
+          "rootId": "root-twe"
+        },
+        {
+          "mm": "တာ",
+          "role": "명사화 어미: ~한 지"
+        },
+        {
+          "mm": "ကြာ",
+          "role": "형용사: 오래되다"
+        },
+        {
+          "mm": "ပြီ",
+          "role": "완료 어미: ~되었다"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e9-v1",
+          "targetSlot": "동사 어근",
+          "replacedPart": "ပြော",
+          "mm": "မပြောတာကြာပြီ",
+          "pron": "머 뾰 다 쟈 비",
+          "ipa": "[mə pjɔ́ dà dʑà bì]",
+          "meaning": "이야기 안 한 지 오래됐네.",
+          "chunks": [
+            {
+              "mm": "မ",
+              "role": "부정 접두사: 안"
+            },
+            {
+              "mm": "ပြော",
+              "role": "동사 어근: 말하다",
+              "rootId": "root-pyaw"
+            },
+            {
+              "mm": "တာ",
+              "role": "명사화 어미: ~한 지"
+            },
+            {
+              "mm": "ကြာ",
+              "role": "형용사: 오래되다"
+            },
+            {
+              "mm": "ပြီ",
+              "role": "완료 어미: ~되었다"
+            }
+          ]
+        },
+        {
+          "varId": "l4-e9-v2",
+          "targetSlot": "친근 조사",
+          "replacedPart": "နော်",
+          "mm": "မတွေ့တာကြာပြီနော်",
+          "pron": "머 뛔 다 쟈 비 노",
+          "ipa": "[mə twḛ dà dʑà bì nɔ̀]",
+          "meaning": "오랜만이지, 그치?",
+          "chunks": [
+            {
+              "mm": "မ",
+              "role": "부정 접두사: 안"
+            },
+            {
+              "mm": "တွေ့",
+              "role": "동사 어근: 만나다",
+              "rootId": "root-twe"
+            },
+            {
+              "mm": "တာ",
+              "role": "명사화 어미: ~한 지"
+            },
+            {
+              "mm": "ကြာ",
+              "role": "형용사: 오래되다"
+            },
+            {
+              "mm": "ပြီ",
+              "role": "완료 어미: ~되었다"
+            },
+            {
+              "mm": "နော်",
+              "role": "친근 종결 조사: 그치?",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "똑같이 반가워하는 응답",
+        "mm": "ဟုတ်တယ်၊ အရမ်းလွမ်းနေတာ",
+        "pron": "호욱 데, 어 얀 룬 네 다",
+        "ipa": "[hoʊʔ tɛ̀ ʔəjáɴ lúɴ nè dà]",
+        "meaning": "맞아, 엄청 보고 싶었어!"
+      },
+      "syllableIds": [
+        "syl-ma",
+        "syl-twe",
+        "syl-ta",
+        "syl-kya-2",
+        "syl-pyi"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "부정 접두사 မ가 약음절(슈와)로 축약됩니다."
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "다",
+          "actualIpa": "[dà]",
+          "reason": "비파열 음절 တွေ့ 뒤 명사화 어미 တာ의 무기음 /t/가 /d/로 유성음화됩니다."
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "쟈",
+          "actualIpa": "[dʑà]",
+          "reason": "비파열 음절 တာ 뒤 ကြာ의 /tɕ/가 /dʑ/로 유성음화됩니다."
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "비",
+          "actualIpa": "[bì]",
+          "reason": "비파열 음절 ကြာ 뒤 완료 어미 ပြီ가 /bì/로 유성음화 및 /j/ 탈락됩니다."
+        }
+      ]
+    },
+    {
+      "exprId": "l4-e10",
+      "topicTag": "안부·질문",
+      "register": "구어·친근·질문",
+      "coreRootIds": [],
+      "mm": "အဆင်ပြေလား",
+      "pron": "어 신(h) 뻬 라",
+      "ipa": "[ʔəsʰɪ̀ɴ pjè lá]",
+      "meaning": "괜찮아? / 잘 지내? / 별일 없지?",
+      "context": "친구의 기분, 건강, 일이나 시험 등이 잘 풀리고 있는지 두루 챙길 때 쓰는 실용 질문입니다.",
+      "contrastiveTip": "အဆင်ပြေ(순조롭다·괜찮다)는 통째로 익히는 필수 숙어이며 앞 음절 အ가 약음절 [ʔə]로 축약됩니다.",
+      "chunks": [
+        {
+          "mm": "အဆင်",
+          "role": "명사: 형편 / 상황"
+        },
+        {
+          "mm": "ပြေ",
+          "role": "동사: 순조롭다 / 풀리다"
+        },
+        {
+          "mm": "လား",
+          "role": "의문 어미: ~니?"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l4-e10-v1",
+          "targetSlot": "종결 어미",
+          "replacedPart": "တယ်",
+          "mm": "အဆင်ပြေတယ်",
+          "pron": "어 신(h) 뻬 데",
+          "ipa": "[ʔəsʰɪ̀ɴ pjè dɛ̀]",
+          "meaning": "괜찮아. / 잘 돼가.",
+          "chunks": [
+            {
+              "mm": "အဆင်",
+              "role": "명사: 형편 / 상황"
+            },
+            {
+              "mm": "ပြေ",
+              "role": "동사: 순조롭다"
+            },
+            {
+              "mm": "တယ်",
+              "role": "평서 종결 어미: ~어",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l4-e10-v2",
+          "targetSlot": "서술어",
+          "replacedPart": "မပြေဘူး",
+          "mm": "အဆင်မပြေဘူး",
+          "pron": "어 신(h) 머 뻬 부",
+          "ipa": "[ʔəsʰɪ̀ɴ mə pjè bú]",
+          "meaning": "잘 안 돼 / 별로 안 괜찮아.",
+          "chunks": [
+            {
+              "mm": "အဆင်",
+              "role": "명사: 형편 / 상황"
+            },
+            {
+              "mm": "မပြေဘူး",
+              "role": "부정 서술: 순조롭지 않다",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "안심시키는 친구의 답",
+        "mm": "အေး၊ အဆင်ပြေတယ်",
+        "pron": "에, 어 신(h) 뻬 데",
+        "ipa": "[ʔé ʔəsʰɪ̀ɴ pjè dɛ̀]",
+        "meaning": "응, 괜찮아."
+      },
+      "syllableIds": [
+        "syl-a",
+        "syl-hsin",
+        "syl-pye",
+        "syl-la-2"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "어",
+          "actualIpa": "[ʔə]",
+          "reason": "명사 접두사 အ가 약음절(슈와)로 축약됩니다."
+        }
+      ]
+    }
+  ],
+  "labs": {
+    "compare": {
+      "title": "친한 친구에게 붙이는 구어 종결 어미 비교",
+      "description": "같은 동사 뒤에 붙는 의문·권유·친근 확인 어미 3종의 쓰임을 비교해 봅니다.",
+      "options": [
+        {
+          "label": "의문사 있는 질문 (-လဲ) ",
+          "mm": "ဘာလုပ်နေလဲ",
+          "pron": "바 로욱 네 레 [bà loʊʔ nè lɛ́]",
+          "breakdown": "ဘာ(무엇) + လုပ်(하다) + နေ(~중) + လဲ(의문사 의문) ",
+          "note": "무엇·어디·언제 같은 의문사가 문장에 있을 때는 항상 လဲ를 붙입니다."
+        },
+        {
+          "label": "예/아니오 질문 (-လား) ",
+          "mm": "သိလား",
+          "pron": "띠(θ) 라 [θḭ lá]",
+          "breakdown": "သိ(알다) + လား(예/아니오 의문) ",
+          "note": "의문사 없이 '알아? / 괜찮아?'처럼 네·아니오로 답하는 질문에 씁니다."
+        },
+        {
+          "label": "함께하자 제안 (-ရအောင်) ",
+          "mm": "အတူတူလုပ်ရအောင်",
+          "pron": "어 뚜 두 로욱 야 아웅 [ʔətùdù loʊʔ ja̰ʔàʊɴ]",
+          "breakdown": "အတူတူ(같이) + လုပ်(하다) + ရအောင်(~하자) ",
+          "note": "친구에게 함께 행동하자고 제안할 때 씁니다."
+        }
+      ]
+    },
+    "builder": {
+      "title": "친구 대화 동사 × 어미 조합 실험실",
+      "description": "이번 레슨 핵심 어근 4개와 구어 어미 3개를 조합해 실전 표현을 직접 만들어 보세요.",
+      "roots": [
+        {
+          "rootId": "root-loke",
+          "mm": "လုပ်",
+          "meaning": "하다"
+        },
+        {
+          "rootId": "root-pyaw",
+          "mm": "ပြော",
+          "meaning": "말하다"
+        },
+        {
+          "rootId": "root-thi",
+          "mm": "သိ",
+          "meaning": "알다"
+        },
+        {
+          "rootId": "root-twe",
+          "mm": "တွေ့",
+          "meaning": "만나다(L1 재출현) "
+        }
+      ],
+      "endings": [
+        {
+          "endingId": "end-te",
+          "mm": "တယ်",
+          "role": "친근 평서 (~해/~어) "
+        },
+        {
+          "endingId": "end-ma-bu",
+          "mm": "မ~ဘူး",
+          "role": "부정 (~안 해) "
+        },
+        {
+          "endingId": "end-ya-aung",
+          "mm": "ရအောင်",
+          "role": "권유 (~하자) "
+        }
+      ],
+      "combinations": [
+        {
+          "rootId": "root-loke",
+          "endingId": "end-te",
+          "mm": "လုပ်တယ်",
+          "pron": "로욱 떼 [loʊʔ tɛ̀]",
+          "meaning": "한다 / 해.",
+          "note": "파열성 받침 뒤이므로 တယ်가 유성화되지 않고 떼 [tɛ̀]로 남습니다."
+        },
+        {
+          "rootId": "root-loke",
+          "endingId": "end-ma-bu",
+          "mm": "မလုပ်ဘူး",
+          "pron": "머 로욱 부 [mə loʊʔ bú]",
+          "meaning": "안 해.",
+          "note": "부정 접두사 မ가 약음절 [mə]로 축약됩니다."
+        },
+        {
+          "rootId": "root-loke",
+          "endingId": "end-ya-aung",
+          "mm": "လုပ်ရအောင်",
+          "pron": "로욱 야 아웅 [loʊʔ ja̰ʔàʊɴ]",
+          "meaning": "하자!",
+          "note": "같이 무언가 시도할 때 쓰입니다."
+        },
+        {
+          "rootId": "root-pyaw",
+          "endingId": "end-te",
+          "mm": "ပြောတယ်",
+          "pron": "뾰 데 [pjɔ́ dɛ̀]",
+          "meaning": "말한다 / 말해.",
+          "note": "비파열 음절 뒤라 တယ်가 데 [dɛ̀]로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-pyaw",
+          "endingId": "end-ma-bu",
+          "mm": "မပြောဘူး",
+          "pron": "머 뾰 부 [mə pjɔ́ bú]",
+          "meaning": "말 안 해.",
+          "note": "비밀로 할 때 친구에게 자주 씁니다."
+        },
+        {
+          "rootId": "root-thi",
+          "endingId": "end-te",
+          "mm": "သိတယ်",
+          "pron": "띠(θ) 데 [θḭ dɛ̀]",
+          "meaning": "알아 / 알고 있어.",
+          "note": "비파열 삐걱임성 음절 뒤에서 တယ်가 데 [dɛ̀]로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-thi",
+          "endingId": "end-ma-bu",
+          "mm": "မသိဘူး",
+          "pron": "머 띠(θ) 부 [mə θḭ bú]",
+          "meaning": "몰라.",
+          "note": "가장 자주 쓰이는 부정 응답 표현입니다."
+        },
+        {
+          "rootId": "root-twe",
+          "endingId": "end-ya-aung",
+          "mm": "တွေ့ရအောင်",
+          "pron": "뛔 야 아웅 [twḛ ja̰ʔàʊɴ]",
+          "meaning": "만나자!",
+          "note": "레슨 1 어근 တွေ့와 권유 어미를 결합한 약속 표현입니다."
+        }
+      ]
+    },
+    "contrast": {
+      "title": "헷갈리기 쉬운 중자음·성조 대조: ပြော vs ပျော် vs ပြ",
+      "description": "한글로는 비슷하게 들리지만 야잇(ြ)·야삔(ျ)·아삿(်)과 성조가 완전히 다른 3음절입니다.",
+      "options": [
+        {
+          "label": "고성·말하다 (ပြော) ",
+          "mm": "ပြော",
+          "pron": "뾰 [pjɔ́]",
+          "breakdown": "ပ + ြ(야잇) + ေ + ာ (아삿 없음) ",
+          "note": "아삿 없이 ေ-ာ로 끝나므로 높고 긴 고성 [pjɔ́]가 됩니다."
+        },
+        {
+          "label": "저성·즐겁다 (ပျော်) ",
+          "mm": "ပျော်",
+          "pron": "뾰 [pjɔ̀]",
+          "breakdown": "ပ + ျ(야삔) + ေ + ာ + ်(아삿) ",
+          "note": "야삔(ျ)을 쓰고 끝에 아삿 ်이 붙어 낮고 차분한 저성 [pjɔ̀]가 됩니다."
+        },
+        {
+          "label": "삐걱임성·보여주다 (ပြ) ",
+          "mm": "ပြ",
+          "pron": "뺘 [pja̰]",
+          "breakdown": "ပ + ြ(야잇) (모음 부호 없음) ",
+          "note": "야잇(ြ)만 붙어 짧고 힘 있는 삐걱임성 [pja̰]로 읽힙니다."
+        }
+      ]
+    }
+  },
+  "quizItems": [
+    {
+      "quizId": "l4-q1",
+      "type": "decoding",
+      "question": "미얀마어 문장 'ဘာလုပ်နေလဲ'의 뜻과 알맞은 발음은 무엇인가요?",
+      "options": [
+        "뭐 할 거야? (바 로욱 머 레) ",
+        "뭐 하고 있어? (바 로욱 네 레) ",
+        "어디 가고 있어? (베 뜨(θ)와 네 레) ",
+        "왜 안 했어? (바 로욱 머 로욱 부) "
+      ],
+      "answerIndex": 1,
+      "explanation": "နေ는 진행 어미 '~하고 있다'이며 의문사 ဘာ와 လဲ가 결합해 '뭐 하고 있어?'가 됩니다.",
+      "relatedExprId": "l4-e1",
+      "relatedRootId": "root-loke"
+    },
+    {
+      "quizId": "l4-q2",
+      "type": "production",
+      "question": "친구에게 '같이 하자!'라고 권유할 때 알맞은 미얀마어 표현은 무엇인가요?",
+      "options": [
+        "အတူတူသွားရအောင်",
+        "အတူတူစားရအောင်",
+        "အတူတူလုပ်ရအောင်",
+        "ဒီနေ့အလုပ်များလား"
+      ],
+      "answerIndex": 2,
+      "explanation": "အတူတူ(같이) + လုပ်(하다) + ရအောင်(~하자)를 조합해 '같이 하자!'가 됩니다.",
+      "relatedExprId": "l4-e2",
+      "relatedRootId": "root-loke"
+    },
+    {
+      "quizId": "l4-q3",
+      "type": "decoding",
+      "question": "'ဒီနေ့အလုပ်များလား'에서 접두사 'အ'가 실제 발음에서 어떻게 변하나요?",
+      "options": [
+        "약음절(슈와) '어' [ʔə]로 축약된다",
+        "고성 '아' [ʔá]로 길게 늘어난다",
+        "무성음화되어 탈락한다",
+        "비음 받침 '앙' [ʔàɴ]으로 바뀐다"
+      ],
+      "answerIndex": 0,
+      "explanation": "명사화 접두사 အ는 구어 연결 발음에서 약한 [ʔə]('어')로 축약되어 '어 로욱'처럼 들립니다.",
+      "relatedExprId": "l4-e3",
+      "relatedRootId": "root-loke"
+    },
+    {
+      "quizId": "l4-q4",
+      "type": "pragmatics",
+      "question": "친한 친구에게 '나한테도 말해 줘, 알았지?'처럼 다정하고 친근하게 부탁하는 표현은?",
+      "options": [
+        "ငါမသိဘူး",
+        "ဒီနေ့အလုပ်များတယ်",
+        "မတွေ့တာကြာပြီ",
+        "ပြောပြနော်"
+      ],
+      "answerIndex": 3,
+      "explanation": "친근한 확인·요청 조사 နော်(알았지?/그치?)를 붙여 'ပြောပြနော်'라고 말합니다.",
+      "relatedExprId": "l4-e4",
+      "relatedRootId": "root-pyaw"
+    },
+    {
+      "quizId": "l4-q5",
+      "type": "production",
+      "question": "지금 바빠서 친구에게 '나중에 말할게.'라고 답하려면 어떻게 말할까요?",
+      "options": [
+        "နောက်မှတွေ့မယ်",
+        "နောက်မှပြောမယ်",
+        "မင်းပြောတာသိတယ်",
+        "အဆင်ပြေလား"
+      ],
+      "answerIndex": 1,
+      "explanation": "နောက်မှ(나중에) + ပြော(말하다) + မယ်(~할게)로 'နောက်မှပြောမယ်'가 됩니다.",
+      "relatedExprId": "l4-e5",
+      "relatedRootId": "root-pyaw"
+    },
+    {
+      "quizId": "l4-q6",
+      "type": "decoding",
+      "question": "'မင်းပြောတာသိတယ်'에서 실제 발음이 [dà]와 [dɛ̀]로 유성음화되는 두 음절은?",
+      "options": [
+        "မင်း과 ပြော",
+        "ပြော와 သိ",
+        "တာ와 တယ်",
+        "သိ와 မင်း"
+      ],
+      "answerIndex": 2,
+      "explanation": "비파열 음절 뒤에서 무성 무기음 တ([t])가 유성음 [d]로 바뀌어 တာ→[dà], တယ်→[dɛ̀]로 발음됩니다.",
+      "relatedExprId": "l4-e6",
+      "relatedRootId": "root-pyaw"
+    },
+    {
+      "quizId": "l4-q7",
+      "type": "production",
+      "question": "친구의 질문에 '나 몰라.'라고 가볍게 대답하는 표현은 무엇인가요?",
+      "options": [
+        "ငါမသိဘူး",
+        "သိပြီ",
+        "မင်းပြောတာသိတယ်",
+        "ငါမလုပ်ဘူး"
+      ],
+      "answerIndex": 0,
+      "explanation": "ငါ(나) + မ~ဘူး(부정) + သိ(알다)를 결합해 'ငါမသိဘူး'라고 말합니다.",
+      "relatedExprId": "l4-e7",
+      "relatedRootId": "root-thi"
+    },
+    {
+      "quizId": "l4-q8",
+      "type": "pragmatics",
+      "question": "친구의 설명을 듣고 방금 이해했을 때 '아, 알았어!'라고 반응하는 표현은?",
+      "options": [
+        "အတူတူလုပ်ရအောင်",
+        "ဘာလုပ်နေလဲ",
+        "ငါမသိဘူး",
+        "သိပြီ"
+      ],
+      "answerIndex": 3,
+      "explanation": "완료·상태 변화 어미 ပြီ를 붙여 'သိပြီ(띠(θ) 비)'라고 하면 '이제 알았어!'라는 뜻이 됩니다.",
+      "relatedExprId": "l4-e8",
+      "relatedRootId": "root-thi"
+    },
+    {
+      "quizId": "l4-q9",
+      "type": "pragmatics",
+      "question": "오랫동안 못 본 친구를 다시 만났을 때 반갑게 건네는 인사말은?",
+      "options": [
+        "အဆင်ပြေလား",
+        "နောက်မှပြောမယ်",
+        "မတွေ့တာကြာပြီ",
+        "ဒီနေ့အလုပ်များလား"
+      ],
+      "answerIndex": 2,
+      "explanation": "레슨 1 핵심 어근 တွေ့(만나다)가 재출현한 'မတွေ့တာကြာပြီ'는 '오랜만이야!'라는 대표 재회 인사입니다.",
+      "relatedExprId": "l4-e9",
+      "relatedRootId": "root-twe"
+    },
+    {
+      "quizId": "l4-q10",
+      "type": "pragmatics",
+      "question": "친구가 잘 지내고 있는지, 일이 순조로운지 물을 때 적절한 표현은?",
+      "options": [
+        "ငါမသိဘူး",
+        "အဆင်ပြေလား",
+        "သိပြီ",
+        "ပြောပြနော်"
+      ],
+      "answerIndex": 1,
+      "explanation": "'အဆင်ပြေလား(어 신(h) 뻬 라)'는 친구의 컨디션이나 상황 전반을 두루 챙기는 안부 질문입니다.",
+      "relatedExprId": "l4-e10",
+      "relatedRootId": ""
+    }
+  ]
+}
