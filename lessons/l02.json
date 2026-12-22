@@ -1,0 +1,2398 @@
+{
+  "schemaVersion": "16.0",
+  "lesson": {
+    "lessonId": "l2",
+    "lessonNumber": 2,
+    "title": "식당 주문과 계산",
+    "topic": "식당 주문·음료 요청·맛 표현·계산",
+    "summary": "핵심 어근 'စား(먹다)', 'သောက်(마시다)', 'ပေး(주다)'를 중심으로 식당에서 음식을 주문하고 맛을 표현하며 계산하는 실용 회화를 익힙니다.",
+    "recycledFromPrev": []
+  },
+  "coreRoots": [
+    {
+      "id": "root-sa",
+      "mm": "စား",
+      "pron": "싸",
+      "ipa": "sá",
+      "meaning": "먹다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-thauk",
+      "mm": "သောက်",
+      "pron": "따욱(θ) ",
+      "ipa": "θauʔ",
+      "meaning": "마시다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-pe",
+      "mm": "ပေး",
+      "pron": "빼",
+      "ipa": "pé",
+      "meaning": "주다 / 해 주다",
+      "pos": "동사"
+    }
+  ],
+  "syllables": [
+    {
+      "id": "syl-ba",
+      "syl": "ဘာ",
+      "pron": "바",
+      "ipa": "bà",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "유성 양순 파열음 ဘ와 모음 ာ가 결합한 저성 열린 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤(bha-gon) 유성 양순음",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(ye-cha) 아 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-sa",
+      "syl": "စား",
+      "pron": "싸",
+      "ipa": "sá",
+      "tone": "high",
+      "structure": "CV+T",
+      "rule": "평음 စ와 모음 ာ에 고성 부호 း가 결합해 높은 어조로 끝난다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "စ",
+        "right": "ား",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "စ",
+          "name": "싸론(sa-lon) 무기 치조 파찰음",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(ye-cha) 아 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ma",
+      "syl": "မ",
+      "pron": "마",
+      "ipa": "ma̰",
+      "tone": "creaky",
+      "structure": "C(V-inherent inherent-a) -> C",
+      "rule": "독립형은 내재 모음 /a̰/(삐걱임성)지만, 접두사·어미 앞에서는 약음절 /mə/로 자주 축약된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(ma) 양순 비음",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-le",
+      "syl": "လဲ",
+      "pron": "레",
+      "ipa": "lɛ́",
+      "tone": "high",
+      "structure": "CV",
+      "rule": "유음 လ와 상단 모음 ဲ가 결합해 구어 의문 종결에서 고성 /lɛ́/로 발음된다.",
+      "slots": {
+        "top": "ဲ",
+        "left": "",
+        "center": "လ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(la) 치조 유음",
+          "role": "base"
+        },
+        {
+          "glyph": "ဲ",
+          "name": "나웅삣(naung-pyit) 애 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-hta",
+      "syl": "ထ",
+      "pron": "타",
+      "ipa": "tʰa̰",
+      "tone": "creaky",
+      "structure": "C",
+      "rule": "유기음 ထ는 독립형에서 /tʰa̰/지만 ထမင်း 같은 복합어 첫 음절에서는 /tʰə/로 약음절화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ထ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ထ",
+          "name": "타신두(hta-hsin-du) 유기 치조 파열음",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-min-2",
+      "syl": "မင်း",
+      "pron": "민",
+      "ipa": "mɪ́ɴ",
+      "tone": "high",
+      "structure": "CVC+T",
+      "rule": "모음 ိ와 아삿 받침 င်(/ɪɴ/)에 고성 기호 း가 결합한 비음화 고성 음절이다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "မ",
+        "right": "င်း",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(ma) 양순 비음",
+          "role": "base"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤(lon-gyi-tin) 짧은 이 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(nga) 연구개 비음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-chin",
+      "syl": "ချင်",
+      "pron": "친",
+      "ipa": "tɕʰɪ̀ɴ",
+      "tone": "low",
+      "structure": "CMVC",
+      "rule": "유기음 ခ에 야삔 ျ이 결합하면 구개음 /tɕʰ/가 되며 င် 아삿 운모는 /ɪ̀ɴ/으로 변한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ခ",
+        "right": "ျင်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ခ",
+          "name": "카궤(kha-gwe) 유기 연구개 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ျ",
+          "name": "야삔(ya-pin) 개음화 기호",
+          "role": "medial"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(nga) 연구개 비음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-te",
+      "syl": "တယ်",
+      "pron": "떼",
+      "ipa": "tɛ̀",
+      "tone": "low",
+      "structure": "CVC",
+      "rule": "평음 တ와 운모 ယ်(/ɛ̀/)가 결합하며, 열린 모음·비음 뒤에서는 유성음 /dɛ̀/(데)로 변한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부(ta-wun-bu) 무기 치조 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야껫렛(ya-pet-let) 받침 자음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-a",
+      "syl": "အ",
+      "pron": "아",
+      "ipa": "ʔa̰",
+      "tone": "creaky",
+      "structure": "C",
+      "rule": "성문 폐쇄 자음 အ는 명사화 접두사로 쓰일 때 약음절 /ʔə/(어)로 축약된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "အ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "အ",
+          "name": "아(a) 성문 파열음",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-sat",
+      "syl": "စပ်",
+      "pron": "싹",
+      "ipa": "saʔ",
+      "tone": "checked",
+      "structure": "CVC",
+      "rule": "아삿 받침 ပ်은 파열성 성문 폐쇄 /ʔ/로 짧게 끊어 소리 나며 뒤 음절의 유성음화를 막는다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "စ",
+        "right": "ပ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "စ",
+          "name": "싸론(sa-lon) 무기 치조 파찰음",
+          "role": "base"
+        },
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(pa-zauk) 받침 자음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-bu",
+      "syl": "ဘူး",
+      "pron": "부",
+      "ipa": "bú",
+      "tone": "high",
+      "structure": "CV+T",
+      "rule": "유성 양순음 ဘ와 긴 우 모음 ူ에 고성 기호 း가 결합해 높고 길게 발음한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "း",
+        "bottom": "ူ"
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤(bha-gon) 유성 양순음",
+          "role": "base"
+        },
+        {
+          "glyph": "ူ",
+          "name": "흐닛짜웅응인(hnit-chaung-ngin) 긴 우 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-thauk",
+      "syl": "သောက်",
+      "pron": "따욱(θ) ",
+      "ipa": "θauʔ",
+      "tone": "checked",
+      "structure": "CVC",
+      "rule": "치간 마찰음 သ에 모음 조합 ေ...ာ와 파열 아삿 က်이 결합해 운모 전체가 /auʔ/로 변한다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "သ",
+        "right": "ာက်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "သ",
+          "name": "따(tha) 무성 치간 마찰음",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(ye-cha) 아 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "က",
+          "name": "까찌(ka-gyi) 받침 자음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-ye",
+      "syl": "ရေ",
+      "pron": "예",
+      "ipa": "jè",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "접근음 ရ와 왼쪽 모음 ေ가 결합한 저성 열린 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "ရ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야가욱(ya-gauk) 치조 접근음",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-pa",
+      "syl": "ပါ",
+      "pron": "빠",
+      "ipa": "pà",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "무기 평음 ပ와 긴 예차 ါ가 결합한 저성 음절이며, 모음·비음 뒤에서는 바(/bà/)로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ပ",
+        "right": "ါ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(pa-zauk) 무기 양순 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ါ",
+          "name": "긴 예차(tall ye-cha) 아 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-mi",
+      "syl": "မီ",
+      "pron": "미",
+      "ipa": "mì",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "양순 비음 မ와 상단 긴 이 모음 ီ가 결합한 저성 열린 음절이다.",
+      "slots": {
+        "top": "ီ",
+        "left": "",
+        "center": "မ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마(ma) 양순 비음",
+          "role": "base"
+        },
+        {
+          "glyph": "ီ",
+          "name": "론지띤산캇(lon-gyi-tin-san-khat) 긴 이 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-nu",
+      "syl": "နူး",
+      "pron": "누",
+      "ipa": "nú",
+      "tone": "high",
+      "structure": "CV+T",
+      "rule": "치조 비음 န와 긴 우 모음 ူ에 고성 기호 း가 결합한 고성 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "န",
+        "right": "း",
+        "bottom": "ူ"
+      },
+      "parts": [
+        {
+          "glyph": "န",
+          "name": "나응에(na-nge) 치조 비음",
+          "role": "base"
+        },
+        {
+          "glyph": "ူ",
+          "name": "흐닛짜웅응인(hnit-chaung-ngin) 긴 우 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-pe",
+      "syl": "ပေး",
+      "pron": "빼",
+      "ipa": "pé",
+      "tone": "high",
+      "structure": "CV+T",
+      "rule": "무기 평음 ပ와 모음 ေ에 고성 기호 း가 결합하며, 문중 모음·비음 뒤에서는 배(/bé/)로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "ပ",
+        "right": "း",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ပ",
+          "name": "빠싸욱(pa-zauk) 무기 양순 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ya",
+      "syl": "ရ",
+      "pron": "야",
+      "ipa": "ja̰",
+      "tone": "creaky",
+      "structure": "C",
+      "rule": "기본 내재 모음 /a̰/가 붙은 삐걱임성 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ရ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야가욱(ya-gauk) 치조 접근음",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-tha",
+      "syl": "သာ",
+      "pron": "따(θ) ",
+      "ipa": "θà",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "무성 치간 마찰음 သ와 모음 ာ의 결합이며, 모음 간 위치에서는 유성 /ðà/(다)로 변한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "သ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "သ",
+          "name": "따(tha) 무성 치간 마찰음",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(ye-cha) 아 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-shi",
+      "syl": "ရှိ",
+      "pron": "시",
+      "ipa": "ʃḭ",
+      "tone": "creaky",
+      "structure": "CMV",
+      "rule": "ရ에 하토 ှ가 붙으면 경구개 마찰음 /ʃ/가 되며 짧은 모음 ိ와 결합해 삐걱임성으로 발음한다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "ရ",
+        "right": "",
+        "bottom": "ှ"
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야가욱(ya-gauk) 치조 접근음",
+          "role": "base"
+        },
+        {
+          "glyph": "ှ",
+          "name": "하토(ha-hto) 무성·마찰화 기호",
+          "role": "medial"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤(lon-gyi-tin) 짧은 이 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-be",
+      "syl": "ဘယ်",
+      "pron": "베",
+      "ipa": "bɛ̀",
+      "tone": "low",
+      "structure": "CVC",
+      "rule": "유성 양순음 ဘ와 아삿 운모 ယ်(/ɛ̀/)가 결합한 저성 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤(bha-gon) 유성 양순음",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야껫렛(ya-pet-let) 받침 자음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-lauk",
+      "syl": "လောက်",
+      "pron": "라욱",
+      "ipa": "lauʔ",
+      "tone": "checked",
+      "structure": "CVC",
+      "rule": "모음 조합 ေ...ာ와 파열 아삿 က်이 결합해 /auʔ/로 짧게 끊기며 뒤 자음의 유성음화를 막는다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "လ",
+        "right": "ာက်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(la) 치조 유음",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차(ye-cha) 아 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "က",
+          "name": "까찌(ka-gyi) 받침 자음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-kya",
+      "syl": "ကျ",
+      "pron": "짜",
+      "ipa": "tɕa̰",
+      "tone": "creaky",
+      "structure": "CM",
+      "rule": "평음 က에 야삔 ျ가 결합해 구개 파찰음 /tɕ/가 되고 내재 모음 /a̰/로 끝난다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "က",
+        "right": "ျ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "က",
+          "name": "까찌(ka-gyi) 무기 연구개 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ျ",
+          "name": "야삔(ya-pin) 개음화 기호",
+          "role": "medial"
+        }
+      ]
+    },
+    {
+      "id": "syl-ngwe",
+      "syl": "ငွေ",
+      "pron": "응웨",
+      "ipa": "ŋwè",
+      "tone": "low",
+      "structure": "CMV",
+      "rule": "연구개 비음 င에 와훼 ွ와 모음 ေ가 결합해 /ŋwè/로 발음된다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "င",
+        "right": "",
+        "bottom": "ွ"
+      },
+      "parts": [
+        {
+          "glyph": "င",
+          "name": "응아(nga) 연구개 비음",
+          "role": "base"
+        },
+        {
+          "glyph": "ွ",
+          "name": "와훼(wa-hswe) 원순 개음 기호",
+          "role": "medial"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-shin",
+      "syl": "ရှင်း",
+      "pron": "신",
+      "ipa": "ʃɪ́ɴ",
+      "tone": "high",
+      "structure": "CMVC+T",
+      "rule": "ရ+ှ(/ʃ/)에 모음 ိ, 비음 아삿 င်, 고성 기호 း가 결합해 높은 비음 모음으로 끝난다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "ရ",
+        "right": "င်း",
+        "bottom": "ှ"
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야가욱(ya-gauk) 치조 접근음",
+          "role": "base"
+        },
+        {
+          "glyph": "ှ",
+          "name": "하토(ha-hto) 무성·마찰화 기호",
+          "role": "medial"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤(lon-gyi-tin) 짧은 이 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "င",
+          "name": "응아(nga) 연구개 비음",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿(asat) 모음 제거 기호",
+          "role": "coda"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-da",
+      "syl": "ဒါ",
+      "pron": "다",
+      "ipa": "dà",
+      "tone": "low",
+      "structure": "CV",
+      "rule": "유성 치조음 ဒ와 긴 예차 ါ가 결합한 저성 지시 음절이다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဒ",
+        "right": "ါ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဒ",
+          "name": "다트웨(da-htwe) 유성 치조 파열음",
+          "role": "base"
+        },
+        {
+          "glyph": "ါ",
+          "name": "긴 예차(tall ye-cha) 아 모음",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-le-2",
+      "syl": "လေး",
+      "pron": "레",
+      "ipa": "lé",
+      "tone": "high",
+      "structure": "CV+T",
+      "rule": "유음 လ와 모음 ေ에 고성 기호 း가 결합해 부드러운 강조·축소 뉘앙스를 만든다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "လ",
+        "right": "း",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라(la) 치조 유음",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "떠훼토(tha-hwe-hto) 에 모음",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가(visarga) 고성 기호",
+          "role": "tone"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "id": "sym-asat",
+      "glyph": "်",
+      "name": "아삿(Asat / Killer stroke) ",
+      "category": "종성·운모",
+      "role": "내재 모음을 제거하고 받침이나 이중·변이 운모(/ɛ, auʔ, ɪɴ/)를 형성한다.",
+      "example": "တယ်, သောက်, မင်း"
+    },
+    {
+      "id": "sym-visarga",
+      "glyph": "း",
+      "name": "비사르가(Visarga / Wit-sapaung) ",
+      "category": "성조",
+      "role": "고성(high tone)을 표시해 음절을 높고 길게 발음하게 한다.",
+      "example": "စား, ပေး, လေး"
+    },
+    {
+      "id": "sym-wa-hswe",
+      "glyph": "ွ",
+      "name": "와훼(Wa-hswe) ",
+      "category": "개음(Medial) ",
+      "role": "자음 아래에 붙어 원순 활음 /w/를 첨가한다.",
+      "example": "ငွေ"
+    },
+    {
+      "id": "sym-ya-pin",
+      "glyph": "ျ",
+      "name": "야삔(Ya-pin) ",
+      "category": "개음(Medial) ",
+      "role": "က/ခ 뒤에 결합해 경구개 파찰음 /tɕ, tɕʰ/로 변화시킨다.",
+      "example": "ကျ, ချင်"
+    },
+    {
+      "id": "sym-ha-hto",
+      "glyph": "ှ",
+      "name": "하토(Ha-hto) ",
+      "category": "개음(Medial) ",
+      "role": "ရ와 결합할 때 경구개 마찰음 /ʃ/를 형성한다.",
+      "example": "ရှိ, ရှင်း"
+    },
+    {
+      "id": "sym-ye-cha",
+      "glyph": "ာ",
+      "name": "예차(Ye-cha) ",
+      "category": "모음",
+      "role": "둥근 형태로 오른쪽에 붙어 /a/ 모음을 표기한다.",
+      "example": "ဘာ, စား, သာ"
+    },
+    {
+      "id": "sym-ye-cha-tall",
+      "glyph": "ါ",
+      "name": "긴 예차(Tall Ye-cha) ",
+      "category": "모음",
+      "role": "ပ·ဒ 등 형태 혼동 우려가 있는 자음 옆에서 /a/ 모음을 길게 표기한다.",
+      "example": "ပါ, ဒါ"
+    },
+    {
+      "id": "sym-tha-hwe-hto",
+      "glyph": "ေ",
+      "name": "떠훼토(Tha-hwe-hto) ",
+      "category": "모음",
+      "role": "초성 왼쪽에 놓여 /e/ 모음을 표기하며, ာ와 결합해 /au, ɔ/ 운모를 이룬다.",
+      "example": "ရေ, ပေး, လောက်"
+    },
+    {
+      "id": "sym-naung-pyit",
+      "glyph": "ဲ",
+      "name": "나웅삣(Naung-pyit) ",
+      "category": "모음",
+      "role": "초성 위에 놓여 /ɛ/ 모음을 표기한다.",
+      "example": "လဲ"
+    },
+    {
+      "id": "sym-lon-gyi-tin",
+      "glyph": "ိ",
+      "name": "론지띤(Lon-gyi-tin) ",
+      "category": "모음",
+      "role": "초성 위에 놓여 짧은 /i/ 또는 받침 앞 /ɪ/ 모음을 표기한다.",
+      "example": "မင်း, ရှိ, ရှင်း"
+    },
+    {
+      "id": "sym-lon-gyi-tin-san-khat",
+      "glyph": "ီ",
+      "name": "론지띤산캇(Lon-gyi-tin San-khat) ",
+      "category": "모음",
+      "role": "초성 위에 놓여 긴 /i/ 모음을 표기한다.",
+      "example": "မီ"
+    },
+    {
+      "id": "sym-hnit-chaung-ngin",
+      "glyph": "ူ",
+      "name": "흐닛짜웅응인(Hnit-chaung-ngin) ",
+      "category": "모음",
+      "role": "초성 아래에 놓여 긴 /u/ 모음을 표기한다.",
+      "example": "ဘူး, နူး"
+    }
+  ],
+  "expressions": [
+    {
+      "exprId": "l2-e1",
+      "topicTag": "주문·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-sa"
+      ],
+      "mm": "ဘာစားမလဲ",
+      "pron": "바 싸 머 레",
+      "ipa": "bà sá mə lɛ́",
+      "meaning": "뭐 드실래요? / 뭐 먹을래?",
+      "context": "식당에서 일행이나 직원이 먹을 메뉴를 물을 때 씁니다.",
+      "contrastiveTip": "한국어처럼 의문사(ဘာ)와 동사(စား) 뒤에 의문 어미(မလဲ)가 문장 끝에 옵니다.",
+      "chunks": [
+        {
+          "mm": "ဘာ",
+          "role": "의문사 (무엇)"
+        },
+        {
+          "mm": "စား",
+          "role": "동사 어근 (먹다) ",
+          "rootId": "root-sa"
+        },
+        {
+          "mm": "မလဲ",
+          "role": "미래 의문 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e1-v1",
+          "targetSlot": "목적어(ဘာ) ",
+          "replacedPart": "ထမင်း (밥) ",
+          "mm": "ထမင်းစားမလဲ",
+          "pron": "터 민 싸 머 레",
+          "ipa": "tʰəmɪ́ɴ sá mə lɛ́",
+          "meaning": "밥 먹을래요?",
+          "chunks": [
+            {
+              "mm": "ထမင်း",
+              "role": "명사 (밥) ",
+              "replaced": true
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa"
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래 의문 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e1-v2",
+          "targetSlot": "동사 어근(စား) ",
+          "replacedPart": "သောက် (마시다) ",
+          "mm": "ဘာသောက်မလဲ",
+          "pron": "바 따욱(θ) 머 레",
+          "ipa": "bà θauʔ mə lɛ́",
+          "meaning": "뭐 마실래요?",
+          "chunks": [
+            {
+              "mm": "ဘာ",
+              "role": "의문사 (무엇)"
+            },
+            {
+              "mm": "သောက်",
+              "role": "동사 어근 (마시다) ",
+              "rootId": "root-thauk",
+              "replaced": true
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래 의문 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "대답 예시",
+        "mm": "ထမင်းစားမယ်",
+        "pron": "터 민 싸 메",
+        "ipa": "tʰəmɪ́ɴ sá mɛ̀",
+        "meaning": "밥 먹을래요."
+      },
+      "syllableIds": [
+        "syl-ba",
+        "syl-sa",
+        "syl-ma",
+        "syl-le"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "머",
+          "actualIpa": "mə",
+          "reason": "미래 의문 표지 မ는 구어에서 약음절 /mə/로 축약된다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e2",
+      "topicTag": "주문·희망",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-sa"
+      ],
+      "mm": "ထမင်းစားချင်တယ်",
+      "pron": "터 민 싸 친 데",
+      "ipa": "tʰəmɪ́ɴ sá tɕʰɪ̀ɴ dɛ̀",
+      "meaning": "밥 먹고 싶어요.",
+      "context": "먹고 싶은 메뉴를 편하게 말할 때 사용합니다.",
+      "contrastiveTip": "‘목적어+동사+~고 싶다(ချင်တယ်)’ 순서가 한국어와 완전히 일치합니다.",
+      "chunks": [
+        {
+          "mm": "ထမင်း",
+          "role": "명사 (밥)"
+        },
+        {
+          "mm": "စား",
+          "role": "동사 어근 (먹다) ",
+          "rootId": "root-sa"
+        },
+        {
+          "mm": "ချင်တယ်",
+          "role": "희망 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e2-v1",
+          "targetSlot": "목적어(ထမင်း) ",
+          "replacedPart": "ခေါက်ဆွဲ (국수) ",
+          "mm": "ခေါက်ဆွဲစားချင်တယ်",
+          "pron": "카욱 쉐 싸 친 데",
+          "ipa": "kʰauʔ sʰwɛ́ sá tɕʰɪ̀ɴ dɛ̀",
+          "meaning": "국수 먹고 싶어요.",
+          "chunks": [
+            {
+              "mm": "ခေါက်ဆွဲ",
+              "role": "명사 (국수) ",
+              "replaced": true
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa"
+            },
+            {
+              "mm": "ချင်တယ်",
+              "role": "희망 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e2-v2",
+          "targetSlot": "어미(ချင်တယ်) ",
+          "replacedPart": "မယ် (~할게요) ",
+          "mm": "ထမင်းစားမယ်",
+          "pron": "터 민 싸 메",
+          "ipa": "tʰəmɪ́ɴ sá mɛ̀",
+          "meaning": "밥 먹을게요.",
+          "chunks": [
+            {
+              "mm": "ထမင်း",
+              "role": "명사 (밥)"
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa"
+            },
+            {
+              "mm": "မယ်",
+              "role": "의지·미래 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ဟုတ်ကဲ့၊ စောင့်ပေးပါ",
+        "pron": "혹께 싸웅 빼 바",
+        "ipa": "hoʊʔkɛ̰ saʊ̰ɴ pé bà",
+        "meaning": "네, 잠시만 기다려 주세요."
+      },
+      "syllableIds": [
+        "syl-hta",
+        "syl-min-2",
+        "syl-sa",
+        "syl-chin",
+        "syl-te"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "터",
+          "actualIpa": "tʰə",
+          "reason": "명사 ထမင်း의 첫 음절 ထ는 비강세 약음절 /tʰə/로 축약된다."
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "데",
+          "actualIpa": "dɛ̀",
+          "reason": "비음 받침 ချင်(/tɕʰɪ̀ɴ/) 뒤에서 평음 တ가 유성음 /d/로 변한다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e3",
+      "topicTag": "기호·부정",
+      "register": "구어·친근",
+      "coreRootIds": [
+        "root-sa"
+      ],
+      "mm": "အစပ်မစားဘူး",
+      "pron": "어 싹 머 싸 부",
+      "ipa": "ʔəsaʔ mə sá bú",
+      "meaning": "매운 거 안 먹어요.",
+      "context": "주문할 때 못 먹거나 피하고 싶은 음식을 미리 알릴 때 씁니다.",
+      "contrastiveTip": "부정 표현이 한국어 ‘안 ~하다’와 비슷하게 동사 앞에 မ를 놓고 끝에 ဘူး로 닫아 감쌉니다.",
+      "chunks": [
+        {
+          "mm": "အစပ်",
+          "role": "명사 (매운 음식)"
+        },
+        {
+          "mm": "မ",
+          "role": "부정 접두사"
+        },
+        {
+          "mm": "စား",
+          "role": "동사 어근 (먹다) ",
+          "rootId": "root-sa"
+        },
+        {
+          "mm": "ဘူး",
+          "role": "부정 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e3-v1",
+          "targetSlot": "목적어(အစပ်) ",
+          "replacedPart": "ဝက်သား (돼지고기) ",
+          "mm": "ဝက်သားမစားဘူး",
+          "pron": "웩 다(ð) 머 싸 부",
+          "ipa": "wɛʔ ðá mə sá bú",
+          "meaning": "돼지고기 안 먹어요.",
+          "chunks": [
+            {
+              "mm": "ဝက်သား",
+              "role": "명사 (돼지고기) ",
+              "replaced": true
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사"
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa"
+            },
+            {
+              "mm": "ဘူး",
+              "role": "부정 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e3-v2",
+          "targetSlot": "부정 틀(မ...ဘူး) ",
+          "replacedPart": "တယ် (긍정 평서) ",
+          "mm": "အစပ်စားတယ်",
+          "pron": "어 싹 싸 데",
+          "ipa": "ʔəsaʔ sá dɛ̀",
+          "meaning": "매운 거 먹어요.",
+          "chunks": [
+            {
+              "mm": "အစပ်",
+              "role": "명사 (매운 음식)"
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa"
+            },
+            {
+              "mm": "တယ်",
+              "role": "긍정 평서 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "မစပ်အောင်လုပ်ပေးမယ်",
+        "pron": "머 싹 아웅 록 빼 메",
+        "ipa": "məsaʔ ʔàʊɴ loʊʔ pé mɛ̀",
+        "meaning": "안 맵게 해 드릴게요."
+      },
+      "syllableIds": [
+        "syl-a",
+        "syl-sat",
+        "syl-ma",
+        "syl-sa",
+        "syl-bu"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "어",
+          "actualIpa": "ʔə",
+          "reason": "명사화 접두사 အ는 구어에서 약음절 /ʔə/로 축약된다."
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "머",
+          "actualIpa": "mə",
+          "reason": "부정 접두사 မ는 동사 앞에서 약음절 /mə/로 축약된다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e4",
+      "topicTag": "음료·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-thauk"
+      ],
+      "mm": "ဘာသောက်မလဲ",
+      "pron": "바 따욱(θ) 머 레",
+      "ipa": "bà θauʔ mə lɛ́",
+      "meaning": "뭐 마실래요?",
+      "context": "음식 주문 후나 찻집에 앉았을 때 음료를 묻는 기본 표현입니다.",
+      "contrastiveTip": "သ의 치간 마찰음 /θ/는 한국어 ㄸ과 달리 혀끝을 윗니 사이에 살짝 대고 바람을 내보냅니다.",
+      "chunks": [
+        {
+          "mm": "ဘာ",
+          "role": "의문사 (무엇)"
+        },
+        {
+          "mm": "သောက်",
+          "role": "동사 어근 (마시다) ",
+          "rootId": "root-thauk"
+        },
+        {
+          "mm": "မလဲ",
+          "role": "미래 의문 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e4-v1",
+          "targetSlot": "동사 어근(သောက်) ",
+          "replacedPart": "စား (먹다) ",
+          "mm": "ဘာစားမလဲ",
+          "pron": "바 싸 머 레",
+          "ipa": "bà sá mə lɛ́",
+          "meaning": "뭐 먹을래요?",
+          "chunks": [
+            {
+              "mm": "ဘာ",
+              "role": "의문사 (무엇)"
+            },
+            {
+              "mm": "စား",
+              "role": "동사 어근 (먹다) ",
+              "rootId": "root-sa",
+              "replaced": true
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래 의문 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e4-v2",
+          "targetSlot": "목적어·어미",
+          "replacedPart": "ရေ ... မလား (예/아니오) ",
+          "mm": "ရေသောက်မလား",
+          "pron": "예 따욱(θ) 머 라",
+          "ipa": "jè θauʔ mə lá",
+          "meaning": "물 마실래요?",
+          "chunks": [
+            {
+              "mm": "ရေ",
+              "role": "명사 (물) ",
+              "replaced": true
+            },
+            {
+              "mm": "သောက်",
+              "role": "동사 어근 (마시다) ",
+              "rootId": "root-thauk"
+            },
+            {
+              "mm": "မလား",
+              "role": "예/아니오 의문 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "대답 예시",
+        "mm": "ရေသောက်မယ်",
+        "pron": "예 따욱(θ) 메",
+        "ipa": "jè θauʔ mɛ̀",
+        "meaning": "물 마실래요."
+      },
+      "syllableIds": [
+        "syl-ba",
+        "syl-thauk",
+        "syl-ma",
+        "syl-le"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "머",
+          "actualIpa": "mə",
+          "reason": "미래 의문 표지 မ는 구어에서 약음절 /mə/로 축약된다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e5",
+      "topicTag": "음료·요청",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-thauk"
+      ],
+      "mm": "ရေသောက်ချင်ပါတယ်",
+      "pron": "예 따욱(θ) 친 바 데",
+      "ipa": "jè θauʔ tɕʰɪ̀ɴ bà dɛ̀",
+      "meaning": "물 마시고 싶어요.",
+      "context": "직원이나 상대에게 마실 것을 정중하게 원할 때 사용합니다.",
+      "contrastiveTip": "‘ချင်’과 ‘တယ်’ 사이에 공손 표지 ပါ를 끼워 한국어의 ‘-고 싶습니다’처럼 격식을 높입니다.",
+      "chunks": [
+        {
+          "mm": "ရေ",
+          "role": "명사 (물)"
+        },
+        {
+          "mm": "သောက်",
+          "role": "동사 어근 (마시다) ",
+          "rootId": "root-thauk"
+        },
+        {
+          "mm": "ချင်",
+          "role": "희망 보조어"
+        },
+        {
+          "mm": "ပါတယ်",
+          "role": "정중 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e5-v1",
+          "targetSlot": "목적어(ရေ) ",
+          "replacedPart": "လက်ဖက်ရည် (밀크티) ",
+          "mm": "လက်ဖက်ရည်သောက်ချင်ပါတယ်",
+          "pron": "레 펫 예 따욱(θ) 친 바 데",
+          "ipa": "lɛʔpʰɛʔjè θauʔ tɕʰɪ̀ɴ bà dɛ̀",
+          "meaning": "밀크티 마시고 싶어요.",
+          "chunks": [
+            {
+              "mm": "လက်ဖက်ရည်",
+              "role": "명사 (밀크티) ",
+              "replaced": true
+            },
+            {
+              "mm": "သောက်",
+              "role": "동사 어근 (마시다) ",
+              "rootId": "root-thauk"
+            },
+            {
+              "mm": "ချင်",
+              "role": "희망 보조어"
+            },
+            {
+              "mm": "ပါတယ်",
+              "role": "정중 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e5-v2",
+          "targetSlot": "목적어(ရေ) ",
+          "replacedPart": "ကော်ဖီ (커피) ",
+          "mm": "ကော်ဖီသောက်ချင်ပါတယ်",
+          "pron": "꺼 피 따욱(θ) 친 바 데",
+          "ipa": "kɔ̀pʰì θauʔ tɕʰɪ̀ɴ bà dɛ̀",
+          "meaning": "커피 마시고 싶어요.",
+          "chunks": [
+            {
+              "mm": "ကော်ဖီ",
+              "role": "명사 (커피) ",
+              "replaced": true
+            },
+            {
+              "mm": "သောက်",
+              "role": "동사 어근 (마시다) ",
+              "rootId": "root-thauk"
+            },
+            {
+              "mm": "ချင်",
+              "role": "희망 보조어"
+            },
+            {
+              "mm": "ပါတယ်",
+              "role": "정중 종결 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ဟုတ်ကဲ့၊ ယူလာပေးပါမယ်",
+        "pron": "혹께 유 라 배 바 메",
+        "ipa": "hoʊʔkɛ̰ jù là bé bà mɛ̀",
+        "meaning": "네, 가져다드릴게요."
+      },
+      "syllableIds": [
+        "syl-ye",
+        "syl-thauk",
+        "syl-chin",
+        "syl-pa",
+        "syl-te"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "bà",
+          "reason": "비음 받침 ချင်(/tɕʰɪ̀ɴ/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "데",
+          "actualIpa": "dɛ̀",
+          "reason": "열린 모음 ပါ(/bà/) 뒤에서 평음 တ가 유성음 /d/로 변한다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e6",
+      "topicTag": "주문·요청",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-pe"
+      ],
+      "mm": "မီနူးပေးပါ",
+      "pron": "미 누 빼 바",
+      "ipa": "mì nú pé bà",
+      "meaning": "메뉴판 주세요.",
+      "context": "자리에 앉아 직원을 부르고 메뉴나 물건을 부탁할 때 씁니다.",
+      "contrastiveTip": "‘명사 + ပေး(주다) + ပါ(정중 요청)’ 구조는 한국어 ‘메뉴 주세요’와 어순이 똑같습니다.",
+      "chunks": [
+        {
+          "mm": "မီနူး",
+          "role": "명사 (메뉴판)"
+        },
+        {
+          "mm": "ပေး",
+          "role": "동사 어근 (주다) ",
+          "rootId": "root-pe"
+        },
+        {
+          "mm": "ပါ",
+          "role": "정중 요청 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e6-v1",
+          "targetSlot": "목적어(မီနူး) ",
+          "replacedPart": "ရေ (물) ",
+          "mm": "ရေပေးပါ",
+          "pron": "예 빼 바",
+          "ipa": "jè pé bà",
+          "meaning": "물 주세요.",
+          "chunks": [
+            {
+              "mm": "ရေ",
+              "role": "명사 (물) ",
+              "replaced": true
+            },
+            {
+              "mm": "ပေး",
+              "role": "동사 어근 (주다) ",
+              "rootId": "root-pe"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e6-v2",
+          "targetSlot": "목적어(မီနူး) ",
+          "replacedPart": "ဇွန်း (숟가락) ",
+          "mm": "ဇွန်းပေးပါ",
+          "pron": "준 빼 바",
+          "ipa": "zúɴ pé bà",
+          "meaning": "숟가락 주세요.",
+          "chunks": [
+            {
+              "mm": "ဇွန်း",
+              "role": "명사 (숟가락) ",
+              "replaced": true
+            },
+            {
+              "mm": "ပေး",
+              "role": "동사 어근 (주다) ",
+              "rootId": "root-pe"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ဟုတ်ကဲ့၊ ဒီမှာပါ",
+        "pron": "혹께 디 마(h) 바",
+        "ipa": "hoʊʔkɛ̰ dì m̥à bà",
+        "meaning": "네, 여기 있습니다."
+      },
+      "syllableIds": [
+        "syl-mi",
+        "syl-nu",
+        "syl-pe",
+        "syl-pa"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "bà",
+          "reason": "열린 모음 ပေး(/pé/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e7",
+      "topicTag": "감상·칭찬",
+      "register": "구어·친근",
+      "coreRootIds": [],
+      "mm": "အရသာရှိတယ်",
+      "pron": "어 야 다(ð) 시 데",
+      "ipa": "ʔə ja̰ ðà ʃḭ dɛ̀",
+      "meaning": "맛있어요.",
+      "context": "음식을 먹고 나서 직관적으로 맛을 칭찬할 때 가장 많이 쓰는 말입니다.",
+      "contrastiveTip": "한국어 ‘맛이 있다’와 똑같이 명사 ‘맛(အရသာ)’ 뒤에 ‘있다(ရှိတယ်)’를 붙여 표현합니다.",
+      "chunks": [
+        {
+          "mm": "အရသာ",
+          "role": "명사 (맛)"
+        },
+        {
+          "mm": "ရှိ",
+          "role": "동사 (있다)"
+        },
+        {
+          "mm": "တယ်",
+          "role": "평서 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e7-v1",
+          "targetSlot": "어미(တယ်) ",
+          "replacedPart": "ပါတယ် (정중 평서) ",
+          "mm": "အရသာရှိပါတယ်",
+          "pron": "어 야 다(ð) 시 바 데",
+          "ipa": "ʔə ja̰ ðà ʃḭ bà dɛ̀",
+          "meaning": "맛있습니다.",
+          "chunks": [
+            {
+              "mm": "အရသာ",
+              "role": "명사 (맛)"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "동사 (있다)"
+            },
+            {
+              "mm": "ပါတယ်",
+              "role": "정중 평서 어미",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l2-e7-v2",
+          "targetSlot": "서술부(ရှိတယ်) ",
+          "replacedPart": "မရှိဘူး (없다) ",
+          "mm": "အရသာမရှိဘူး",
+          "pron": "어 야 다(ð) 머 시 부",
+          "ipa": "ʔə ja̰ ðà mə ʃḭ bú",
+          "meaning": "맛이 없어요.",
+          "chunks": [
+            {
+              "mm": "အရသာ",
+              "role": "명사 (맛)"
+            },
+            {
+              "mm": "မရှိဘူး",
+              "role": "부정 서술부",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "상대 응답 예시",
+        "mm": "ကျေးဇူးတင်ပါတယ်",
+        "pron": "쩨 주 띤 바 데",
+        "ipa": "tɕé zú tɪ̀ɴ bà dɛ̀",
+        "meaning": "감사합니다."
+      },
+      "syllableIds": [
+        "syl-a",
+        "syl-ya",
+        "syl-tha",
+        "syl-shi",
+        "syl-te"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 0,
+          "actualPron": "어",
+          "actualIpa": "ʔə",
+          "reason": "명사화 접두사 အ는 구어에서 약음절 /ʔə/로 축약된다."
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "다(ð) ",
+          "actualIpa": "ðà",
+          "reason": "모음 간 위치(ရ 뒤)에서 치간 마찰음 သ(/θ/)가 유성음 /ð/로 변한다."
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "데",
+          "actualIpa": "dɛ̀",
+          "reason": "열린 모음 ရှိ(/ʃḭ/) 뒤에서 평음 တ가 유성음 /d/로 변한다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e8",
+      "topicTag": "계산·질문",
+      "register": "구어·질문",
+      "coreRootIds": [],
+      "mm": "ဘယ်လောက်ကျလဲ",
+      "pron": "베 라욱 짜 레",
+      "ipa": "bɛ̀ lauʔ tɕa̰ lɛ́",
+      "meaning": "얼마 나왔어요? / 얼마예요?",
+      "context": "식사를 마치고 총 금액을 묻거나 메뉴 가격을 확인할 때 씁니다.",
+      "contrastiveTip": "파열 받침 လောက်(/lauʔ/) 뒤에서는 평음 ကျ가 유성음화되지 않고 무성 /tɕa̰/(짜)를 유지합니다.",
+      "chunks": [
+        {
+          "mm": "ဘယ်လောက်",
+          "role": "의문사 (얼마)"
+        },
+        {
+          "mm": "ကျ",
+          "role": "동사 (비용이 나오다)"
+        },
+        {
+          "mm": "လဲ",
+          "role": "의문 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e8-v1",
+          "targetSlot": "어미(လဲ) ",
+          "replacedPart": "ပါလဲ (정중 의문) ",
+          "mm": "ဘယ်လောက်ကျပါလဲ",
+          "pron": "베 라욱 짜 바 레",
+          "ipa": "bɛ̀ lauʔ tɕa̰ bà lɛ́",
+          "meaning": "얼마 나왔습니까?",
+          "chunks": [
+            {
+              "mm": "ဘယ်လောက်",
+              "role": "의문사 (얼마)"
+            },
+            {
+              "mm": "ကျ",
+              "role": "동사 (비용이 나오다)"
+            },
+            {
+              "mm": "ပါလဲ",
+              "role": "정중 의문 어미",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l2-e8-v2",
+          "targetSlot": "주어(생략) ",
+          "replacedPart": "ဒါ (이것) ",
+          "mm": "ဒါဘယ်လောက်ကျလဲ",
+          "pron": "다 베 라욱 짜 레",
+          "ipa": "dà bɛ̀ lauʔ tɕa̰ lɛ́",
+          "meaning": "이건 얼마예요?",
+          "chunks": [
+            {
+              "mm": "ဒါ",
+              "role": "지시 대명사 (이것) ",
+              "replaced": true
+            },
+            {
+              "mm": "ဘယ်လောက်",
+              "role": "의문사 (얼마)"
+            },
+            {
+              "mm": "ကျ",
+              "role": "동사 (비용이 나오다)"
+            },
+            {
+              "mm": "လဲ",
+              "role": "의문 종결 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ငါးထောင်ကျပါတယ်",
+        "pron": "응아 타웅 짜 바 데",
+        "ipa": "ŋá tʰàʊɴ tɕa̰ bà dɛ̀",
+        "meaning": "5,000짯 나왔습니다."
+      },
+      "syllableIds": [
+        "syl-be",
+        "syl-lauk",
+        "syl-kya",
+        "syl-le"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l2-e9",
+      "topicTag": "계산·요청",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-pe"
+      ],
+      "mm": "ငွေရှင်းပေးပါ",
+      "pron": "응웨 신 배 바",
+      "ipa": "ŋwè ʃɪ́ɴ bé bà",
+      "meaning": "계산해 주세요.",
+      "context": "식당 카운터나 자리에서 결제를 요청할 때 쓰는 표준 표현입니다.",
+      "contrastiveTip": "동사 ရှင်း(정산하다) 뒤에 보조동사 ပေး(주다)가 붙어 한국어 ‘정산해 주세요’와 똑같은 구조입니다.",
+      "chunks": [
+        {
+          "mm": "ငွေ",
+          "role": "명사 (돈/금액)"
+        },
+        {
+          "mm": "ရှင်း",
+          "role": "동사 (정산하다)"
+        },
+        {
+          "mm": "ပေး",
+          "role": "보조 동사 (~해 주다) ",
+          "rootId": "root-pe"
+        },
+        {
+          "mm": "ပါ",
+          "role": "정중 요청 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e9-v1",
+          "targetSlot": "어미(ပေးပါ) ",
+          "replacedPart": "မယ် (~할게요) ",
+          "mm": "ငွေရှင်းမယ်",
+          "pron": "응웨 신 메",
+          "ipa": "ŋwè ʃɪ́ɴ mɛ̀",
+          "meaning": "계산할게요.",
+          "chunks": [
+            {
+              "mm": "ငွေ",
+              "role": "명사 (돈/금액)"
+            },
+            {
+              "mm": "ရှင်း",
+              "role": "동사 (정산하다)"
+            },
+            {
+              "mm": "မယ်",
+              "role": "의지·미래 어미",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l2-e9-v2",
+          "targetSlot": "핵심 동사구(ငွေရှင်း) ",
+          "replacedPart": "ကူညီ (돕다) ",
+          "mm": "ကူညီပေးပါ",
+          "pron": "꾸 니 배 바",
+          "ipa": "kù ɲì bé bà",
+          "meaning": "도와주세요.",
+          "chunks": [
+            {
+              "mm": "ကူညီ",
+              "role": "동사 (돕다) ",
+              "replaced": true
+            },
+            {
+              "mm": "ပေး",
+              "role": "보조 동사 (~해 주다) ",
+              "rootId": "root-pe"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ဟုတ်ကဲ့၊ စုစုပေါင်းငါးထောင်ပါ",
+        "pron": "혹께 쑤 쑤 바웅 응아 타웅 바",
+        "ipa": "hoʊʔkɛ̰ sṵ sṵ báʊɴ ŋá tʰàʊɴ bà",
+        "meaning": "네, 총 5,000짯입니다."
+      },
+      "syllableIds": [
+        "syl-ngwe",
+        "syl-shin",
+        "syl-pe",
+        "syl-pa"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "배",
+          "actualIpa": "bé",
+          "reason": "비음 받침 ရှင်း(/ʃɪ́ɴ/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "bà",
+          "reason": "열린 모음 ပေး(/bé/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        }
+      ]
+    },
+    {
+      "exprId": "l2-e10",
+      "topicTag": "주문·부탁",
+      "register": "구어·부드러운 요청",
+      "coreRootIds": [
+        "root-pe"
+      ],
+      "mm": "ဒါလေးပေးပါ",
+      "pron": "다 레 배 바",
+      "ipa": "dà lé bé bà",
+      "meaning": "이것 좀 주세요.",
+      "context": "메뉴판이나 진열된 음식을 가리키며 부드럽게 주문할 때 씁니다.",
+      "contrastiveTip": "명사 뒤 လေး는 한국어 ‘좀’처럼 요청 어조를 부드럽고 친근하게 낮춰 줍니다.",
+      "chunks": [
+        {
+          "mm": "ဒါ",
+          "role": "지시 대명사 (이것)"
+        },
+        {
+          "mm": "လေး",
+          "role": "완화 조사 (좀)"
+        },
+        {
+          "mm": "ပေး",
+          "role": "동사 어근 (주다) ",
+          "rootId": "root-pe"
+        },
+        {
+          "mm": "ပါ",
+          "role": "정중 요청 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l2-e10-v1",
+          "targetSlot": "지시어(ဒါ) ",
+          "replacedPart": "အဲ့ဒါ (저것/그것) ",
+          "mm": "အဲ့ဒါလေးပေးပါ",
+          "pron": "에 다 레 배 바",
+          "ipa": "ʔɛ̰ dà lé bé bà",
+          "meaning": "저것 좀 주세요.",
+          "chunks": [
+            {
+              "mm": "အဲ့ဒါ",
+              "role": "지시 대명사 (저것/그것) ",
+              "replaced": true
+            },
+            {
+              "mm": "လေး",
+              "role": "완화 조사 (좀)"
+            },
+            {
+              "mm": "ပေး",
+              "role": "동사 어근 (주다) ",
+              "rootId": "root-pe"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l2-e10-v2",
+          "targetSlot": "조사(လေး) ",
+          "replacedPart": "တစ်ခု (하나) ",
+          "mm": "ဒါတစ်ခုပေးပါ",
+          "pron": "다 터 쿠 빼 바",
+          "ipa": "dà tə kʰṵ pé bà",
+          "meaning": "이거 하나 주세요.",
+          "chunks": [
+            {
+              "mm": "ဒါ",
+              "role": "지시 대명사 (이것)"
+            },
+            {
+              "mm": "တစ်ခု",
+              "role": "수량사 (하나) ",
+              "replaced": true
+            },
+            {
+              "mm": "ပေး",
+              "role": "동사 어근 (주다) ",
+              "rootId": "root-pe"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "직원 응답 예시",
+        "mm": "ဟုတ်ကဲ့၊ လုပ်ပေးပါမယ်",
+        "pron": "혹께 록 빼 바 메",
+        "ipa": "hoʊʔkɛ̰ loʊʔ pé bà mɛ̀",
+        "meaning": "네, 준비해 드리겠습니다."
+      },
+      "syllableIds": [
+        "syl-da",
+        "syl-le-2",
+        "syl-pe",
+        "syl-pa"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "배",
+          "actualIpa": "bé",
+          "reason": "열린 모음 လေး(/lé/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "bà",
+          "reason": "열린 모음 ပေး(/bé/) 뒤에서 평음 ပ가 유성음 /b/로 변한다."
+        }
+      ]
+    }
+  ],
+  "labs": {
+    "compare": {
+      "title": "의문 어미 မလဲ vs မလား 비교",
+      "description": "의문사 유무에 따라 식당 질문 끝 어미가 어떻게 달라지는지 비교해 보세요.",
+      "options": [
+        {
+          "label": "의문사가 있을 때 (မလဲ) ",
+          "mm": "ဘာစားမလဲ",
+          "pron": "바 싸 머 레",
+          "breakdown": "ဘာ(무엇) + စား(먹다) + မလဲ(미래 의문) ",
+          "note": "무엇·어디·얼마 같은 의문사가 있으면 항상 လဲ 계열로 끝납니다."
+        },
+        {
+          "label": "예/아니오를 물을 때 (မလား) ",
+          "mm": "ထမင်းစားမလား",
+          "pron": "터 민 싸 머 라",
+          "breakdown": "ထမင်း(밥) + စား(먹다) + မလား(예/아니오 의문) ",
+          "note": "‘네/아니오’로 답하는 질문에는 လား 계열 어미를 씁니다."
+        }
+      ]
+    },
+    "builder": {
+      "title": "핵심 어근 × 어미 조합 실험실",
+      "description": "레슨 2의 핵심 동사 3개와 필수 어미 3개를 조합해 유성음화 규칙을 확인하세요.",
+      "roots": [
+        {
+          "rootId": "root-sa",
+          "mm": "စား",
+          "meaning": "먹다"
+        },
+        {
+          "rootId": "root-thauk",
+          "mm": "သောက်",
+          "meaning": "마시다"
+        },
+        {
+          "rootId": "root-pe",
+          "mm": "ပေး",
+          "meaning": "주다"
+        }
+      ],
+      "endings": [
+        {
+          "endingId": "end-chin",
+          "mm": "ချင်တယ်",
+          "role": "희망 (~고 싶다) "
+        },
+        {
+          "endingId": "end-me",
+          "mm": "မယ်",
+          "role": "미래·의지 (~할게요) "
+        },
+        {
+          "endingId": "end-pa",
+          "mm": "ပါ",
+          "role": "정중 요청 (~해 주세요) "
+        }
+      ],
+      "combinations": [
+        {
+          "rootId": "root-sa",
+          "endingId": "end-chin",
+          "mm": "စားချင်တယ်",
+          "pron": "싸 친 데",
+          "meaning": "먹고 싶어요.",
+          "note": "ချင် 비음 뒤 တယ်가 데(/dɛ̀/)로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-sa",
+          "endingId": "end-me",
+          "mm": "စားမယ်",
+          "pron": "싸 메",
+          "meaning": "먹을게요.",
+          "note": "열린 고성 모음 뒤 မယ်가 그대로 메(/mɛ̀/)로 이어집니다."
+        },
+        {
+          "rootId": "root-sa",
+          "endingId": "end-pa",
+          "mm": "စားပါ",
+          "pron": "싸 바",
+          "meaning": "드세요.",
+          "note": "열린 모음 စား 뒤 ပါ가 바(/bà/)로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-thauk",
+          "endingId": "end-chin",
+          "mm": "သောက်ချင်တယ်",
+          "pron": "따욱(θ) 친 데",
+          "meaning": "마시고 싶어요.",
+          "note": "파열음 သောက် 뒤 ချင်은 무성을 유지하고, 비음 ချင် 뒤 တယ်만 유성화됩니다."
+        },
+        {
+          "rootId": "root-thauk",
+          "endingId": "end-me",
+          "mm": "သောက်မယ်",
+          "pron": "따욱(θ) 메",
+          "meaning": "마실게요.",
+          "note": "파열음 /ʔ/로 짧게 끊고 바로 မယ်로 넘어갑니다."
+        },
+        {
+          "rootId": "root-thauk",
+          "endingId": "end-pa",
+          "mm": "သောက်ပါ",
+          "pron": "따욱(θ) 빠",
+          "meaning": "마시세요.",
+          "note": "주의! 파열음 သောက်(/auʔ/) 뒤에서는 ပါ가 유성음화되지 않고 무성 빠(/pà/)를 유지합니다."
+        },
+        {
+          "rootId": "root-pe",
+          "endingId": "end-chin",
+          "mm": "ပေးချင်တယ်",
+          "pron": "빼 친 데",
+          "meaning": "주고 싶어요.",
+          "note": "어두 ပ는 독립 평음 빼(/pé/)로 읽습니다."
+        },
+        {
+          "rootId": "root-pe",
+          "endingId": "end-me",
+          "mm": "ပေးမယ်",
+          "pron": "빼 메",
+          "meaning": "줄게요.",
+          "note": "고성 모음 ပေး 뒤에 의지 어미 မယ်가 결합합니다."
+        },
+        {
+          "rootId": "root-pe",
+          "endingId": "end-pa",
+          "mm": "ပေးပါ",
+          "pron": "빼 바",
+          "meaning": "주세요.",
+          "note": "열린 모음 ပေး 뒤 ပါ가 바(/bà/)로 유성음화됩니다."
+        }
+      ]
+    },
+    "contrast": {
+      "title": "평음 ပ의 발음 대조 (빠 vs 바/배) ",
+      "description": "선행 음절의 끝소리에 따라 ပ(평음)가 무성으로 남는지 유성음화되는지 대조해 보세요.",
+      "options": [
+        {
+          "label": "파열음 뒤 무성 유지",
+          "mm": "သောက်ပါ",
+          "pron": "따욱(θ) 빠",
+          "breakdown": "သောက်(/ʔ/ 단축) + ပါ(무성 /pà/) ",
+          "note": "က်·တ်·ပ် 같은 성문 파열음 뒤에서는 유성음화가 일어나지 않습니다."
+        },
+        {
+          "label": "열린 모음 뒤 유성음화",
+          "mm": "စားပါ",
+          "pron": "싸 바",
+          "breakdown": "စား(열린 모음) + ပါ(유성 /bà/) ",
+          "note": "비파열 열린 음절 뒤에서는 평음이 부드러운 유성음으로 바뀝니다."
+        },
+        {
+          "label": "비음 뒤 연속 유성음화",
+          "mm": "ငွေရှင်းပေးပါ",
+          "pron": "응웨 신 배 바",
+          "breakdown": "ရှင်း(/ɴ/) → ပေး(/bé/) → ပါ(/bà/) ",
+          "note": "비음 받침 뒤의 ပေး와 이어지는 ပါ가 모두 유성음화됩니다."
+        }
+      ]
+    }
+  },
+  "quizItems": [
+    {
+      "quizId": "l2-q1",
+      "type": "decoding",
+      "question": "‘ဘာစားမလဲ’의 정확한 뜻은 무엇인가요?",
+      "options": [
+        "뭐 마실래요?",
+        "뭐 먹을래요?",
+        "얼마 나왔어요?",
+        "맛있어요."
+      ],
+      "answerIndex": 1,
+      "explanation": "ဘာ(무엇) + စား(먹다) + မလဲ(미래 의문) 조합으로 ‘뭐 먹을래요?’라는 뜻입니다.",
+      "relatedExprId": "l2-e1",
+      "relatedRootId": "root-sa"
+    },
+    {
+      "quizId": "l2-q2",
+      "type": "production",
+      "question": "“밥 먹고 싶어요.”를 구어체 미얀마어로 말할 때 가장 자연스러운 문장은?",
+      "options": [
+        "ထမင်းမစားဘူး",
+        "ထမင်းစားမလဲ",
+        "ထမင်းစားချင်တယ်",
+        "ထမင်းပေးပါ"
+      ],
+      "answerIndex": 2,
+      "explanation": "‘목적어(ထမင်း) + 동사(စား) + 희망 어미(ချင်တယ်)’ 순서로 조합합니다.",
+      "relatedExprId": "l2-e2",
+      "relatedRootId": "root-sa"
+    },
+    {
+      "quizId": "l2-q3",
+      "type": "decoding",
+      "question": "‘အစပ်မစားဘူး’의 구어 발음과 의미로 알맞은 것은?",
+      "options": [
+        "어 싹 머 싸 부 — 매운 거 안 먹어요.",
+        "아 쌉 마 싸 부 — 매운 거 맛있어요.",
+        "어 싹 싸 데 — 매운 거 먹고 싶어요.",
+        "어 싹 배 바 — 매운 거 주세요."
+      ],
+      "answerIndex": 0,
+      "explanation": "အ와 မ가 약음절 /ə/로 축약되어 ‘어 싹 머 싸 부’로 발음하며, မ...ဘူး가 부정 틀을 만듭니다.",
+      "relatedExprId": "l2-e3",
+      "relatedRootId": "root-sa"
+    },
+    {
+      "quizId": "l2-q4",
+      "type": "pragmatics",
+      "question": "찻집 직원이 ‘ဘာသောက်မလဲ’라고 물었을 때 가장 적절한 대답은?",
+      "options": [
+        "အရသာရှိတယ်",
+        "ဘယ်လောက်ကျလဲ",
+        "ငွေရှင်းပေးပါ",
+        "ရေသောက်မယ်"
+      ],
+      "answerIndex": 3,
+      "explanation": "음료를 묻는 질문(သောက်)이므로 마실 음료로 답하는 ‘ရေသောက်မယ်(물 마실래요)’가 적절합니다.",
+      "relatedExprId": "l2-e4",
+      "relatedRootId": "root-thauk"
+    },
+    {
+      "quizId": "l2-q5",
+      "type": "production",
+      "question": "“물 마시고 싶어요.”를 정중하게 표현한 문장은?",
+      "options": [
+        "ရေပေးပါ",
+        "ရေသောက်ချင်ပါတယ်",
+        "ရေသောက်မလား",
+        "မီနူးပေးပါ"
+      ],
+      "answerIndex": 1,
+      "explanation": "희망 보조어 ချင်과 평서 어미 တယ် 사이에 정중 표지 ပါ를 넣어 공손함을 높입니다.",
+      "relatedExprId": "l2-e5",
+      "relatedRootId": "root-thauk"
+    },
+    {
+      "quizId": "l2-q6",
+      "type": "pragmatics",
+      "question": "식당에 막 앉았을 때 직원에게 메뉴판을 정중하게 요청하는 말은?",
+      "options": [
+        "ဒါဘယ်လောက်ကျလဲ",
+        "အစပ်မစားဘူး",
+        "မီနူးပေးပါ",
+        "ငွေရှင်းမယ်"
+      ],
+      "answerIndex": 2,
+      "explanation": "요청할 대상 명사(မီနူး) 뒤에 ပေးပါ(주세요)를 붙이면 정중한 요청이 됩니다.",
+      "relatedExprId": "l2-e6",
+      "relatedRootId": "root-pe"
+    },
+    {
+      "quizId": "l2-q7",
+      "type": "decoding",
+      "question": "‘အရသာရှိတယ်’에서 세 번째 음절 သာ가 ‘다(ð)’로 유성음화되는 이유와 문장 뜻은?",
+      "options": [
+        "모음 간 위치에 놓였기 때문 — 맛있어요.",
+        "파열음 받침 뒤이기 때문 — 맛없어요.",
+        "고성 기호 း가 붙었기 때문 — 계산해 주세요.",
+        "하토 ှ와 결합했기 때문 — 물 주세요."
+      ],
+      "answerIndex": 0,
+      "explanation": "무성 치간 마찰음 သ(/θ/)는 모음 사이에서 유성 치간 마찰음 /ð/로 변합니다.",
+      "relatedExprId": "l2-e7",
+      "relatedRootId": ""
+    },
+    {
+      "quizId": "l2-q8",
+      "type": "decoding",
+      "question": "‘ဘယ်လောက်ကျလဲ’에서 ကျ가 유성음화되지 않고 무성 ‘짜(/tɕa̰/)’로 발음되는 이유는?",
+      "options": [
+        "문장의 첫 음절이기 때문이다.",
+        "고성 기호 း가 붙어 있기 때문이다.",
+        "약음절 /ə/로 축약되었기 때문이다.",
+        "앞 음절 လောက်이 파열음(/ʔ/)으로 끝나는 단축 음절이기 때문이다."
+      ],
+      "answerIndex": 3,
+      "explanation": "က် 아삿으로 끝나는 파열성(checked) 음절 뒤에서는 모음 간 유성음화가 차단됩니다.",
+      "relatedExprId": "l2-e8",
+      "relatedRootId": ""
+    },
+    {
+      "quizId": "l2-q9",
+      "type": "production",
+      "question": "식사를 마친 뒤 직원에게 “계산해 주세요.”라고 말할 때 쓰는 표현은?",
+      "options": [
+        "ဘာစားမလဲ",
+        "ငွေရှင်းပေးပါ",
+        "ဒါလေးပေးပါ",
+        "အရသာရှိပါတယ်"
+      ],
+      "answerIndex": 1,
+      "explanation": "ငွေ(돈) + ရှင်း(정산하다) + ပေးပါ(해 주세요)를 이어 붙여 결제를 요청합니다.",
+      "relatedExprId": "l2-e9",
+      "relatedRootId": "root-pe"
+    },
+    {
+      "quizId": "l2-q10",
+      "type": "pragmatics",
+      "question": "‘ဒါလေးပေးပါ’에 들어간 ‘လေး’의 대화상 역할로 가장 알맞은 것은?",
+      "options": [
+        "부정의 의미를 추가한다.",
+        "질문 문장으로 바꾼다.",
+        "요청 어조를 ‘좀’처럼 부드럽고 친근하게 완화한다.",
+        "복수형(이것들)을 반드시 뜻한다."
+      ],
+      "answerIndex": 2,
+      "explanation": "လေး는 명령이나 부탁 표현에서 딱딱함을 줄여 주는 부드러운 강조 조사입니다.",
+      "relatedExprId": "l2-e10",
+      "relatedRootId": "root-pe"
+    }
+  ]
+}
