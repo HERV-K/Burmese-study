@@ -1,0 +1,2327 @@
+{
+  "schemaVersion": "16.0",
+  "lesson": {
+    "lessonId": "l3",
+    "lessonNumber": 3,
+    "title": "이동·교통·길 찾기·장소 문의",
+    "topic": "길 찾기·교통·위치·이동",
+    "summary": "핵심 어근 'သွား(가다)', 'ရှိ(있다)', 'လာ(오다)'와 레슨 1 재출현 어근 'နေ(살다/지내다)'를 중심으로 길 안내, 교통수단, 장소 위치, 방문 일정을 묻고 답하는 실용 회화를 익힙니다.",
+    "recycledFromPrev": [
+      "root-ne"
+    ]
+  },
+  "coreRoots": [
+    {
+      "id": "root-thwa",
+      "mm": "သွား",
+      "pron": "뜨(θ)와",
+      "ipa": "[θwá]",
+      "meaning": "가다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-shi",
+      "mm": "ရှိ",
+      "pron": "시",
+      "ipa": "[ʃḭ]",
+      "meaning": "있다 / 계시다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-la",
+      "mm": "လာ",
+      "pron": "라",
+      "ipa": "[là]",
+      "meaning": "오다",
+      "pos": "동사"
+    },
+    {
+      "id": "root-ne",
+      "mm": "နေ",
+      "pron": "네",
+      "ipa": "[nè]",
+      "meaning": "살다 / 지내다",
+      "pos": "동사"
+    }
+  ],
+  "syllables": [
+    {
+      "id": "syl-be",
+      "syl": "ဘယ်",
+      "pron": "베",
+      "ipa": "[bɛ̀]",
+      "tone": "low",
+      "structure": "초성 + 아삿 운모(ယ် → /ɛ̀/)",
+      "rule": "받침 ယ်(ယ+်)가 선행 기본 모음과 결합해 열린 모음 /ɛ̀/(저성)로 변이한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야뼐렛",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-thwa",
+      "syl": "သွား",
+      "pron": "뜨(θ)와",
+      "ipa": "[θwá]",
+      "tone": "high",
+      "structure": "초성 + 하단 매개자음(ွ) + 우측 모음(ာ) + 고성(း)`",
+      "rule": "와훼(ွ)가 /w/ 반모음을 더하고, 예차(ာ)와 비사르가(း)가 고성 장모음 /á/를 만든다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "သ",
+        "right": "ား",
+        "bottom": "ွ"
+      },
+      "parts": [
+        {
+          "glyph": "သ",
+          "name": "따(치간 마찰음 /θ/)",
+          "role": "base"
+        },
+        {
+          "glyph": "ွ",
+          "name": "와훼",
+          "role": "medial"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ma",
+      "syl": "မ",
+      "pron": "마",
+      "ipa": "[ma̰]",
+      "tone": "creaky",
+      "structure": "단일 초성 자음 + 기본 모음 /a/",
+      "rule": "독립 시 기본 발음은 마[ma̰]이며, 접두사·어미 속에서는 약음절화되어 머[mə]로 축약된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-le",
+      "syl": "လဲ",
+      "pron": "레",
+      "ipa": "[lɛ́]",
+      "tone": "high",
+      "structure": "초성 + 상단 모음(ဲ) (고성 의문 어미 용법)`",
+      "rule": "나웅삣(ဲ)이 /ɛ/ 모음을 표기하며, 의문 종결 조사 လဲ는 고성 /lɛ́/로 발음한다.",
+      "slots": {
+        "top": "ဲ",
+        "left": "",
+        "center": "လ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라",
+          "role": "base"
+        },
+        {
+          "glyph": "ဲ",
+          "name": "나웅삣",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ka-2",
+      "syl": "ကား",
+      "pron": "까",
+      "ipa": "[ká]",
+      "tone": "high",
+      "structure": "초성 + 우측 모음(ာ) + 고성(း)`",
+      "rule": "무성 무기음 က는 까[k]로 읽으며 예차(ာ)와 비사르가(း) 결합으로 고성 /ká/가 된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "က",
+        "right": "ား",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "က",
+          "name": "까찌",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ne-2",
+      "syl": "နဲ့",
+      "pron": "네",
+      "ipa": "[nɛ̰]",
+      "tone": "creaky",
+      "structure": "초성 + 상단 모음(ဲ) + 우측 삐걱임성(့)`",
+      "rule": "나웅삣(ဲ) 모음에 아웃뮛(့)이 더해져 삐걱임성 단모음 /ɛ̰/가 되며 구어 조사 ‘~로/~와’로 쓰인다.",
+      "slots": {
+        "top": "ဲ",
+        "left": "",
+        "center": "န",
+        "right": "့",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "န",
+          "name": "나응애",
+          "role": "base"
+        },
+        {
+          "glyph": "ဲ",
+          "name": "나웅삣",
+          "role": "vowel"
+        },
+        {
+          "glyph": "့",
+          "name": "아웃뮛",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-me",
+      "syl": "မယ်",
+      "pron": "메",
+      "ipa": "[mɛ̀]",
+      "tone": "low",
+      "structure": "초성 + 아삿 운모(ယ် → /ɛ̀/)",
+      "rule": "아삿 운모 ယ်가 결합하여 저성 /mɛ̀/로 변이하며 구어 미래·의지 어미로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야뼐렛",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-te-2",
+      "syl": "တည့်",
+      "pron": "떼",
+      "ipa": "[tɛ̰]",
+      "tone": "creaky",
+      "structure": "초성 + 구개음 아삿 운모(ည်) + 우측 삐걱임성(့)`",
+      "rule": "운모 ည်는 구어에서 /ɛ/로 변이하고 아웃뮛(့)과 만나 삐걱임성 /tɛ̰/가 되며, 첩어 뒤에서 데[dɛ̰]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "ည့်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부",
+          "role": "base"
+        },
+        {
+          "glyph": "ည",
+          "name": "냐지",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿",
+          "role": "coda"
+        },
+        {
+          "glyph": "့",
+          "name": "아웃뮛",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-pa",
+      "syl": "ပါ",
+      "pron": "빠",
+      "ipa": "[pà]",
+      "tone": "low",
+      "structure": "초성 + 우측 장모음(ါ)`",
+      "rule": "무성 무기음 ပ는 독립 시 반드시 빠[pà]로 읽으며, 모음 간 연결 시 바[bà]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ပ",
+        "right": "ါ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ပ",
+          "name": "빠싸웃",
+          "role": "base"
+        },
+        {
+          "glyph": "ါ",
+          "name": "예차(높은형 ါ)`",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ein",
+      "syl": "အိမ်",
+      "pron": "에잉",
+      "ipa": "[ʔèɪɴ]",
+      "tone": "low",
+      "structure": "초성 + 상단 모음(ိ) + 우측 비음 아삿 운모(မ်)`",
+      "rule": "론지띤(ိ)과 비음 아삿 받침(မ်)이 결합해 이중모음 비음 운모 /èɪɴ/으로 변이한다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "အ",
+        "right": "မ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "အ",
+          "name": "아",
+          "role": "base"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤",
+          "role": "vowel"
+        },
+        {
+          "glyph": "မ",
+          "name": "마",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-tha",
+      "syl": "သာ",
+      "pron": "뜨(θ)아",
+      "ipa": "[θà]",
+      "tone": "low",
+      "structure": "초성 + 우측 모음(ာ)`",
+      "rule": "치간 마찰음 သ는 독립 시 뜨(θ)아[θà]이며, 비파열 음절 뒤에서 드(ð)아[ðà]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "သ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "သ",
+          "name": "따(치간 마찰음 /θ/)",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-hma-2",
+      "syl": "မှာ",
+      "pron": "마(h)`",
+      "ipa": "[m̥à]",
+      "tone": "low",
+      "structure": "초성 + 하단 무성화 기호(ှ) + 우측 모음(ာ)`",
+      "rule": "하토(ှ)가 비음 မ를 무성 비음 /m̥/로 만들며 예차(ာ)와 결합해 위치 조사 ‘~에’를 표기한다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "မ",
+        "right": "ာ",
+        "bottom": "ှ"
+      },
+      "parts": [
+        {
+          "glyph": "မ",
+          "name": "마",
+          "role": "base"
+        },
+        {
+          "glyph": "ှ",
+          "name": "하토",
+          "role": "medial"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-shi",
+      "syl": "ရှိ",
+      "pron": "시",
+      "ipa": "[ʃḭ]",
+      "tone": "creaky",
+      "structure": "초성 + 하단 무성화 기호(ှ) + 상단 모음(ိ)`",
+      "rule": "ရ와 하토(ှ)의 결합 ရှ는 구어에서 마찰음 /ʃ/가 되며 론지띤(ိ)과 만나 삐걱임성 /ʃḭ/가 된다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "ရ",
+        "right": "",
+        "bottom": "ှ"
+      },
+      "parts": [
+        {
+          "glyph": "ရ",
+          "name": "야가웃",
+          "role": "base"
+        },
+        {
+          "glyph": "ှ",
+          "name": "하토",
+          "role": "medial"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-di",
+      "syl": "ဒီ",
+      "pron": "디",
+      "ipa": "[dì]",
+      "tone": "low",
+      "structure": "초성 + 상단 장모음(ီ)`",
+      "rule": "유성음 ဒ에 론지띤산캇(ီ)이 결합해 저성 장모음 /dì/(이/여기)를 만든다.",
+      "slots": {
+        "top": "ီ",
+        "left": "",
+        "center": "ဒ",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဒ",
+          "name": "다두에",
+          "role": "base"
+        },
+        {
+          "glyph": "ီ",
+          "name": "론지띤산캇",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-na-2",
+      "syl": "နား",
+      "pron": "나",
+      "ipa": "[ná]",
+      "tone": "high",
+      "structure": "초성 + 우측 모음(ာ) + 고성(း)`",
+      "rule": "예차(ာ)와 비사르가(း)가 결합해 고성 /ná/가 되며 위치 명사 ‘근처/옆’으로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "န",
+        "right": "ား",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "န",
+          "name": "나응애",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-te",
+      "syl": "တယ်",
+      "pron": "떼",
+      "ipa": "[tɛ̀]",
+      "tone": "low",
+      "structure": "초성 + 아삿 운모(ယ် → /ɛ̀/)",
+      "rule": "독립 시 무성 무기음 떼[tɛ̀]이며, 비파열 음절 뒤에 연결될 때 데[dɛ̀]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "တ",
+        "right": "ယ်",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부",
+          "role": "base"
+        },
+        {
+          "glyph": "ယ",
+          "name": "야뼐렛",
+          "role": "coda"
+        },
+        {
+          "glyph": "်",
+          "name": "아삿",
+          "role": "coda"
+        }
+      ]
+    },
+    {
+      "id": "syl-bu",
+      "syl": "ဘူး",
+      "pron": "부",
+      "ipa": "[bú]",
+      "tone": "high",
+      "structure": "초성 + 하단 장모음(ူ) + 고성(း)`",
+      "rule": "유성음 ဘ와 흐닛차웅응인(ူ), 비사르가(း)가 결합해 고성 /bú/를 만들며 부정 종결 어미로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "ဘ",
+        "right": "း",
+        "bottom": "ူ"
+      },
+      "parts": [
+        {
+          "glyph": "ဘ",
+          "name": "바곤",
+          "role": "base"
+        },
+        {
+          "glyph": "ူ",
+          "name": "흐닛차웅응인",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ko",
+      "syl": "ကို",
+      "pron": "꼬",
+      "ipa": "[kò]",
+      "tone": "low",
+      "structure": "초성 + 상단 모음(ိ) + 하단 모음(ု)`",
+      "rule": "론지띤(ိ)과 따차웅응인(ု)이 동시에 결합해 원순 모음 /o/가 되며, 조사 위치에서는 고[ɡò]로 유성음화된다.",
+      "slots": {
+        "top": "ိ",
+        "left": "",
+        "center": "က",
+        "right": "",
+        "bottom": "ု"
+      },
+      "parts": [
+        {
+          "glyph": "က",
+          "name": "까찌",
+          "role": "base"
+        },
+        {
+          "glyph": "ိ",
+          "name": "론지띤",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ု",
+          "name": "따차웅응인",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-la",
+      "syl": "လာ",
+      "pron": "라",
+      "ipa": "[là]",
+      "tone": "low",
+      "structure": "초성 + 우측 모음(ာ)`",
+      "rule": "유음 လ에 예차(ာ)가 결합한 저성 기본 음절 /là/로 동사 ‘오다’로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "လ",
+        "right": "ာ",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "လ",
+          "name": "라",
+          "role": "base"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-taw-c",
+      "syl": "တော့",
+      "pron": "또",
+      "ipa": "[tɔ̰]",
+      "tone": "creaky",
+      "structure": "좌측 모음(ေ) + 초성 + 우측 모음(ာ) + 우측 삐걱임성(့)`",
+      "rule": "ေ와 ာ가 결합해 /ɔ/ 모음이 되고 아웃뮛(့)이 더해져 삐걱임성 /tɔ̰/를 만들며, 모음 간에서 도[dɔ̰]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "တ",
+        "right": "ာ့",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "တ",
+          "name": "따운부",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "따웨토",
+          "role": "vowel"
+        },
+        {
+          "glyph": "ာ",
+          "name": "예차",
+          "role": "vowel"
+        },
+        {
+          "glyph": "့",
+          "name": "아웃뮛",
+          "role": "tone"
+        }
+      ]
+    },
+    {
+      "id": "syl-ne",
+      "syl": "နေ",
+      "pron": "네",
+      "ipa": "[nè]",
+      "tone": "low",
+      "structure": "좌측 모음(ေ) + 초성",
+      "rule": "따웨토(ေ)가 초성 왼쪽에 배치되어 저성 장모음 /è/를 표기하며 동사 ‘살다/지내다’로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "န",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "န",
+          "name": "나응애",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "따웨토",
+          "role": "vowel"
+        }
+      ]
+    },
+    {
+      "id": "syl-ka",
+      "syl": "က",
+      "pron": "까",
+      "ipa": "[ka̰]",
+      "tone": "creaky",
+      "structure": "단일 초성 자음 + 기본 모음 /a/",
+      "rule": "독립 시 무기음 까[ka̰]이며, 출발 조사로 모음 뒤에 연결되면 가[ɡa̰]로 유성음화된다.",
+      "slots": {
+        "top": "",
+        "left": "",
+        "center": "က",
+        "right": "",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "က",
+          "name": "까찌",
+          "role": "base"
+        }
+      ]
+    },
+    {
+      "id": "syl-we",
+      "syl": "ဝေး",
+      "pron": "웨",
+      "ipa": "[wé]",
+      "tone": "high",
+      "structure": "좌측 모음(ေ) + 초성 + 우측 고성(း)`",
+      "rule": "따웨토(ေ)와 비사르가(း)가 결합해 고성 /wé/를 만들며 형용사 ‘멀다’로 쓰인다.",
+      "slots": {
+        "top": "",
+        "left": "ေ",
+        "center": "ဝ",
+        "right": "း",
+        "bottom": ""
+      },
+      "parts": [
+        {
+          "glyph": "ဝ",
+          "name": "와",
+          "role": "base"
+        },
+        {
+          "glyph": "ေ",
+          "name": "따웨토",
+          "role": "vowel"
+        },
+        {
+          "glyph": "း",
+          "name": "비사르가",
+          "role": "tone"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "id": "sym-asat",
+      "glyph": "်",
+      "name": "아삿 (Asat / Tat)`",
+      "category": "종성·모음 소거 부호",
+      "role": "자음의 기본 모음 /a/를 제거하고 앞 모음 운모 음가를 변이시킴",
+      "example": "ဘယ် ([bɛ̀], 어디)`"
+    },
+    {
+      "id": "sym-visarga",
+      "glyph": "း",
+      "name": "비사르가 (Visarga / Wit-sa-paung)`",
+      "category": "성조 부호",
+      "role": "음절을 고성(high tone)으로 표시",
+      "example": "သွား ([θwá], 가다)`"
+    },
+    {
+      "id": "sym-auk-myit",
+      "glyph": "့",
+      "name": "아웃뮛 (Auk-myit)`",
+      "category": "성조 부호",
+      "role": "음절을 삐걱임성(creaky tone)으로 표시하며 슬롯 right에 배치",
+      "example": "နဲ့ ([nɛ̰], ~로/~와)`"
+    },
+    {
+      "id": "sym-wa-hswe",
+      "glyph": "ွ",
+      "name": "와훼 (Wa-hswe)`",
+      "category": "매개자음 부호",
+      "role": "초성 자음 아래에 붙어 /w/ 반모음을 추가",
+      "example": "သွား ([θwá], 가다)`"
+    },
+    {
+      "id": "sym-ha-hto",
+      "glyph": "ှ",
+      "name": "하토 (Ha-hto)`",
+      "category": "매개자음 부호",
+      "role": "비음·유음을 무성화하거나 ရ를 /ʃ/로 변이시킴",
+      "example": "မှာ ([m̥à], ~에) / ရှိ ([ʃḭ], 있다)`"
+    },
+    {
+      "id": "sym-ye-cha",
+      "glyph": "ာ",
+      "name": "예차 (Ye-cha)`",
+      "category": "모음 부호",
+      "role": "장모음 /a/를 표기하며 ေ와 함께 /ɔ/를 형성",
+      "example": "လာ ([là], 오다)`"
+    },
+    {
+      "id": "sym-ye-cha-tall",
+      "glyph": "ါ",
+      "name": "예차(높은형, Mauk-cha)`",
+      "category": "모음 부호",
+      "role": "ပ 등 일부 자음 뒤에서 /a/ 장모음을 표기해 오독 방지",
+      "example": "ပါ ([pà], 정중 어미)`"
+    },
+    {
+      "id": "sym-tha-hwe-hto",
+      "glyph": "ေ",
+      "name": "따웨토 (Tha-hwe-hto)`",
+      "category": "모음 부호",
+      "role": "초성 왼쪽에 놓여 /e/ 모음을 표기",
+      "example": "နေ ([nè], 살다/지내다)`"
+    },
+    {
+      "id": "sym-naung-pyit",
+      "glyph": "ဲ",
+      "name": "나웅삣 (Naung-pyit)`",
+      "category": "모음 부호",
+      "role": "초성 위에 놓여 열린 전설 모음 /ɛ/를 표기",
+      "example": "လဲ ([lɛ́], 의문 조사)`"
+    },
+    {
+      "id": "sym-lon-gyi-tin",
+      "glyph": "ိ",
+      "name": "론지띤 (Lon-gyi-tin)`",
+      "category": "모음 부호",
+      "role": "단모음 /i/를 표기하며 ု와 결합해 /o/ 운모를 형성",
+      "example": "ရှိ ([ʃḭ], 있다)`"
+    },
+    {
+      "id": "sym-lon-gyi-tin-san-khat",
+      "glyph": "ီ",
+      "name": "론지띤산캇 (Lon-gyi-tin-san-khat)`",
+      "category": "모음 부호",
+      "role": "장모음 /i/를 표기",
+      "example": "ဒီ ([dì], 이/여기)`"
+    },
+    {
+      "id": "sym-hnit-chaung-ngin",
+      "glyph": "ူ",
+      "name": "흐닛차웅응인 (Hnit-chaung-ngin)`",
+      "category": "모음 부호",
+      "role": "장모음 /u/를 표기",
+      "example": "ဘူး ([bú], 부정 어미)`"
+    },
+    {
+      "id": "sym-ta-chaung-ngin",
+      "glyph": "ု",
+      "name": "따차웅응인 (Ta-chaung-ngin)`",
+      "category": "모음 부호",
+      "role": "단모음 /u/를 표기하며 상단 ိ와 결합해 -ို([o]) 운모를 형성",
+      "example": "ကို ([kò], ~로/~에게)`"
+    }
+  ],
+  "expressions": [
+    {
+      "exprId": "l3-e1",
+      "topicTag": "이동·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-thwa"
+      ],
+      "mm": "ဘယ်သွားမလဲ",
+      "pron": "베 뜨(θ)와 머 레",
+      "ipa": "[bɛ̀ θwá mə lɛ́]",
+      "meaning": "어디 가세요? / 어디 갈 거예요?",
+      "context": "길에서 지인을 만나거나 동행에게 목적지를 물을 때 쓰는 가장 기본적인 인사 겸 질문 표현입니다.",
+      "contrastiveTip": "한국어 ‘어디 갈래요?’와 똑같이 ‘의문사(ဘယ်) + 동사(သွား) + 의문 어미(မလဲ)’ SOV 어순으로 배열됩니다.",
+      "chunks": [
+        {
+          "mm": "ဘယ်",
+          "role": "의문사 (어디)"
+        },
+        {
+          "mm": "သွား",
+          "role": "핵심 어근 (가다)`",
+          "rootId": "root-thwa"
+        },
+        {
+          "mm": "မလဲ",
+          "role": "미래·의향 의문 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e1-v1",
+          "targetSlot": "의문사/장소",
+          "replacedPart": "ဘယ် → ဈေး",
+          "mm": "ဈေးသွားမလဲ",
+          "pron": "제 뜨(θ)와 머 레",
+          "ipa": "[zé θwá mə lɛ́]",
+          "meaning": "시장 가실래요?",
+          "chunks": [
+            {
+              "mm": "ဈေး",
+              "role": "장소 명사 (시장)`",
+              "replaced": true
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래·의향 의문 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e1-v2",
+          "targetSlot": "시제·의문 어미",
+          "replacedPart": "မလဲ → လဲ",
+          "mm": "ဘယ်သွားလဲ",
+          "pron": "베 뜨(θ)와 레",
+          "ipa": "[bɛ̀ θwá lɛ́]",
+          "meaning": "어디 가요? / 어디 다녀왔어요?",
+          "chunks": [
+            {
+              "mm": "ဘယ်",
+              "role": "의문사 (어디)"
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "လဲ",
+              "role": "현재·과거 의문 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "짧은 응답",
+        "mm": "အိမ်သွားမယ်",
+        "pron": "에잉 뜨(θ)와 메",
+        "ipa": "[ʔèɪɴ θwá mɛ̀]",
+        "meaning": "집에 갈 거예요."
+      },
+      "syllableIds": [
+        "syl-be",
+        "syl-thwa",
+        "syl-ma",
+        "syl-le"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "미래·의문 어미 မလဲ의 접사 မ가 강세를 잃고 슈와([ə])로 약음절화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e2",
+      "topicTag": "교통·이동",
+      "register": "구어·설명",
+      "coreRootIds": [
+        "root-thwa"
+      ],
+      "mm": "ကားနဲ့သွားမယ်",
+      "pron": "까 네 뜨(θ)와 메",
+      "ipa": "[ká nɛ̰ θwá mɛ̀]",
+      "meaning": "차(버스)로 갈 거예요.",
+      "context": "이동할 때 이용할 교통수단을 말할 때 사용하며, 미얀마에서 ကား는 승용차와 버스를 두루 가리킵니다.",
+      "contrastiveTip": "한국어 수단 조사 ‘~(으)로’와 똑같은 위치인 교통수단 명사 바로 뒤에 နဲ့가 붙습니다.",
+      "chunks": [
+        {
+          "mm": "ကား",
+          "role": "명사 (차/버스)"
+        },
+        {
+          "mm": "နဲ့",
+          "role": "수단 조사 (~로)"
+        },
+        {
+          "mm": "သွား",
+          "role": "핵심 어근 (가다)`",
+          "rootId": "root-thwa"
+        },
+        {
+          "mm": "မယ်",
+          "role": "미래·의지 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e2-v1",
+          "targetSlot": "교통수단 명사",
+          "replacedPart": "ကား → ရထား",
+          "mm": "ရထားနဲ့သွားမယ်",
+          "pron": "여 타 네 뜨(θ)와 메",
+          "ipa": "[jətʰá nɛ̰ θwá mɛ̀]",
+          "meaning": "기차로 갈 거예요.",
+          "chunks": [
+            {
+              "mm": "ရထား",
+              "role": "명사 (기차)`",
+              "replaced": true
+            },
+            {
+              "mm": "နဲ့",
+              "role": "수단 조사 (~로)"
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "မယ်",
+              "role": "미래·의지 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e2-v2",
+          "targetSlot": "종결 어미",
+          "replacedPart": "မယ် → ချင်တယ်",
+          "mm": "ကားနဲ့သွားချင်တယ်",
+          "pron": "까 네 뜨(θ)와 친 데",
+          "ipa": "[ká nɛ̰ θwá tʃʰɪ̀ɴ dɛ̀]",
+          "meaning": "차(버스)로 가고 싶어요.",
+          "chunks": [
+            {
+              "mm": "ကား",
+              "role": "명사 (차/버스)"
+            },
+            {
+              "mm": "နဲ့",
+              "role": "수단 조사 (~로)"
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "ချင်တယ်",
+              "role": "희망 종결 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "맞장구",
+        "mm": "ကောင်းပါပြီ",
+        "pron": "까웅 바 비",
+        "ipa": "[káʊɴ bà bì]",
+        "meaning": "좋습니다 / 알겠습니다."
+      },
+      "syllableIds": [
+        "syl-ka-2",
+        "syl-ne-2",
+        "syl-thwa",
+        "syl-me"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l3-e3",
+      "topicTag": "길안내·요청",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-thwa"
+      ],
+      "mm": "တည့်တည့်သွားပါ",
+      "pron": "떼 데 뜨(θ)와 바",
+      "ipa": "[tɛ̰ dɛ̰ θwá bà]",
+      "meaning": "쭉 직진해서 가세요.",
+      "context": "택시를 탔거나 행인에게 길을 알려 줄 때 가장 자주 쓰는 실전 길 안내 표현입니다.",
+      "contrastiveTip": "방향 부사(တည့်တည့်)가 동사(သွား) 앞에 놓이고, 정중 요청 어미 ပါ는 문장 끝에서 유성음(바)으로 변합니다.",
+      "chunks": [
+        {
+          "mm": "တည့်တည့်",
+          "role": "부사 (똑바로/직진으로)"
+        },
+        {
+          "mm": "သွား",
+          "role": "핵심 어근 (가다)`",
+          "rootId": "root-thwa"
+        },
+        {
+          "mm": "ပါ",
+          "role": "정중 요청 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e3-v1",
+          "targetSlot": "방향 표현",
+          "replacedPart": "တည့်တည့် → ဘယ်ဘက်",
+          "mm": "ဘယ်ဘက်သွားပါ",
+          "pron": "베 벡 뜨(θ)와 바",
+          "ipa": "[bɛ̀ bɛʔ θwá bà]",
+          "meaning": "왼쪽으로 가세요.",
+          "chunks": [
+            {
+              "mm": "ဘယ်ဘက်",
+              "role": "명사 (왼쪽)`",
+              "replaced": true
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e3-v2",
+          "targetSlot": "종결 어미",
+          "replacedPart": "ပါ → မလား",
+          "mm": "တည့်တည့်သွားမလား",
+          "pron": "떼 데 뜨(θ)와 머 라",
+          "ipa": "[tɛ̰ dɛ̰ θwá mə lá]",
+          "meaning": "직진해서 갈까요?",
+          "chunks": [
+            {
+              "mm": "တည့်တည့်",
+              "role": "부사 (똑바로/직진으로)"
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "မလား",
+              "role": "제안·확인 의문 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "수락 응답",
+        "mm": "ဟုတ်ကဲ့၊ နားလည်ပါပြီ",
+        "pron": "호우 께, 나 레 바 비",
+        "ipa": "[hoʊʔ kɛ̰ ná lɛ̀ bà bì]",
+        "meaning": "네, 알겠습니다."
+      },
+      "syllableIds": [
+        "syl-te-2",
+        "syl-te-2",
+        "syl-thwa",
+        "syl-pa"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̰]",
+          "reason": "비파열 음절 တည့် 반복 뒤 초성 무성 무기음 /t/가 유성음 /d/로 변함"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "열린 고성 음절 သွား 뒤 정중 요청 어미 ပါ의 /p/가 유성음 /b/로 변함"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e4",
+      "topicTag": "장소·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-shi"
+      ],
+      "mm": "အိမ်သာဘယ်မှာရှိလဲ",
+      "pron": "에잉 드(ð)아 베 마(h) 시 레",
+      "ipa": "[ʔèɪɴ ðà bɛ̀ m̥à ʃḭ lɛ́]",
+      "meaning": "화장실이 어디에 있어요?",
+      "context": "식당·카페·터미널 등에서 화장실이나 주요 편의시설 위치를 물을 때 쓰는 필수 문형입니다.",
+      "contrastiveTip": "‘명사 + 어디에(ဘယ်မှာ) + 있어요(ရှိလဲ)’의 어순과 조사의 위치가 한국어와 1:1로 대응합니다.",
+      "chunks": [
+        {
+          "mm": "အိမ်သာ",
+          "role": "명사 (화장실)"
+        },
+        {
+          "mm": "ဘယ်မှာ",
+          "role": "의문사+위치 조사 (어디에)"
+        },
+        {
+          "mm": "ရှိ",
+          "role": "핵심 어근 (있다)`",
+          "rootId": "root-shi"
+        },
+        {
+          "mm": "လဲ",
+          "role": "의문 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e4-v1",
+          "targetSlot": "장소 명사",
+          "replacedPart": "အိမ်သာ → ဆိုင်",
+          "mm": "ဆိုင်ဘယ်မှာရှိလဲ",
+          "pron": "사(h)잉 베 마(h) 시 레",
+          "ipa": "[sʰàɪɴ bɛ̀ m̥à ʃḭ lɛ́]",
+          "meaning": "가게가 어디에 있어요?",
+          "chunks": [
+            {
+              "mm": "ဆိုင်",
+              "role": "명사 (가게)`",
+              "replaced": true
+            },
+            {
+              "mm": "ဘယ်မှာ",
+              "role": "의문사+위치 조사 (어디에)"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "လဲ",
+              "role": "의문 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e4-v2",
+          "targetSlot": "장소 명사",
+          "replacedPart": "အိမ်သာ → ဘူတာရုံ",
+          "mm": "ဘူတာရုံဘယ်မှာရှိလဲ",
+          "pron": "부 따 용 베 마(h) 시 레",
+          "ipa": "[bù tà jòʊɴ bɛ̀ m̥à ʃḭ lɛ́]",
+          "meaning": "기차역이 어디에 있어요?",
+          "chunks": [
+            {
+              "mm": "ဘူတာရုံ",
+              "role": "명사 (기차역)`",
+              "replaced": true
+            },
+            {
+              "mm": "ဘယ်မှာ",
+              "role": "의문사+위치 조사 (어디에)"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "လဲ",
+              "role": "의문 종결 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "위치 안내",
+        "mm": "ဟိုမှာရှိတယ်",
+        "pron": "호 마(h) 시 데",
+        "ipa": "[hò m̥à ʃḭ dɛ̀]",
+        "meaning": "저기에 있어요."
+      },
+      "syllableIds": [
+        "syl-ein",
+        "syl-tha",
+        "syl-be",
+        "syl-hma-2",
+        "syl-shi",
+        "syl-le"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "드(ð)아",
+          "actualIpa": "[ðà]",
+          "reason": "비파열 비음 운모 အိမ် 뒤 치간 마찰음 သ([θ])가 유성음 [ð]로 변함"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e5",
+      "topicTag": "장소·응답",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-shi"
+      ],
+      "mm": "ဒီနားမှာရှိပါတယ်",
+      "pron": "디 나 마(h) 시 바 데",
+      "ipa": "[dì ná m̥à ʃḭ bà dɛ̀]",
+      "meaning": "이 근처에 있습니다.",
+      "context": "상대방이 찾는 장소가 가까운 거리에 있다고 친절하게 알려 줄 때 쓰는 표현입니다.",
+      "contrastiveTip": "위치 조사 မှာ의 무성 비음(/m̥/)을 뚜렷하게 발음하면 부정 접사 မ([mə])와 명확히 구별됩니다.",
+      "chunks": [
+        {
+          "mm": "ဒီနား",
+          "role": "명사구 (이 근처)"
+        },
+        {
+          "mm": "မှာ",
+          "role": "위치 조사 (~에)"
+        },
+        {
+          "mm": "ရှိ",
+          "role": "핵심 어근 (있다)`",
+          "rootId": "root-shi"
+        },
+        {
+          "mm": "ပါတယ်",
+          "role": "정중 현재 평서 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e5-v1",
+          "targetSlot": "지시어",
+          "replacedPart": "ဒီနား → ဟိုနား",
+          "mm": "ဟိုနားမှာရှိပါတယ်",
+          "pron": "호 나 마(h) 시 바 데",
+          "ipa": "[hò ná m̥à ʃḭ bà dɛ̀]",
+          "meaning": "저 근처에 있습니다.",
+          "chunks": [
+            {
+              "mm": "ဟိုနား",
+              "role": "명사구 (저 근처)`",
+              "replaced": true
+            },
+            {
+              "mm": "မှာ",
+              "role": "위치 조사 (~에)"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "ပါတယ်",
+              "role": "정중 현재 평서 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e5-v2",
+          "targetSlot": "명사구",
+          "replacedPart": "ဒီနား → ဒီ",
+          "mm": "ဒီမှာရှိပါတယ်",
+          "pron": "디 마(h) 시 바 데",
+          "ipa": "[dì m̥à ʃḭ bà dɛ̀]",
+          "meaning": "여기에 있습니다.",
+          "chunks": [
+            {
+              "mm": "ဒီ",
+              "role": "지시 대명사 (여기)`",
+              "replaced": true
+            },
+            {
+              "mm": "မှာ",
+              "role": "위치 조사 (~에)"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "ပါတယ်",
+              "role": "정중 현재 평서 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "감사 응답",
+        "mm": "ကျေးဇူးပါပဲ",
+        "pron": "졔 주 바 베",
+        "ipa": "[tʃézú bà bɛ́]",
+        "meaning": "감사합니다."
+      },
+      "syllableIds": [
+        "syl-di",
+        "syl-na-2",
+        "syl-hma-2",
+        "syl-shi",
+        "syl-pa",
+        "syl-te"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 4,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "비파열 음절 ရှိ 뒤 정중 접미사 ပါ의 /p/가 유성음 /b/로 변함"
+        },
+        {
+          "sylIndex": 5,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "열린 음절 ပါ 뒤 종결 어미 တယ်의 /t/가 유성음 /d/로 변함"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e6",
+      "topicTag": "장소·부정",
+      "register": "구어·부정",
+      "coreRootIds": [
+        "root-shi"
+      ],
+      "mm": "ဒီမှာမရှိဘူး",
+      "pron": "디 마(h) 머 시 부",
+      "ipa": "[dì m̥à mə ʃḭ bú]",
+      "meaning": "여기에는 없어요.",
+      "context": "찾는 물건이나 시설, 사람이 해당 장소에 없다고 간단히 알려 줄 때 사용합니다.",
+      "contrastiveTip": "부정 표현은 ‘မ + 어근 + ဘူး’ 틀로 어근을 감싸며, 접두사 မ는 항상 약한 ‘머([mə])’로 축약됩니다.",
+      "chunks": [
+        {
+          "mm": "ဒီ",
+          "role": "지시 대명사 (여기)"
+        },
+        {
+          "mm": "မှာ",
+          "role": "위치 조사 (~에)"
+        },
+        {
+          "mm": "မ",
+          "role": "부정 접두사"
+        },
+        {
+          "mm": "ရှိ",
+          "role": "핵심 어근 (있다)`",
+          "rootId": "root-shi"
+        },
+        {
+          "mm": "ဘူး",
+          "role": "부정 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e6-v1",
+          "targetSlot": "지시 대명사",
+          "replacedPart": "ဒီ → ဟို",
+          "mm": "ဟိုမှာမရှိဘူး",
+          "pron": "호 마(h) 머 시 부",
+          "ipa": "[hò m̥à mə ʃḭ bú]",
+          "meaning": "저기에는 없어요.",
+          "chunks": [
+            {
+              "mm": "ဟို",
+              "role": "지시 대명사 (저기)`",
+              "replaced": true
+            },
+            {
+              "mm": "မှာ",
+              "role": "위치 조사 (~에)"
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "ဘူး",
+              "role": "부정 종결 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e6-v2",
+          "targetSlot": "장소 명사구",
+          "replacedPart": "ဒီ → ဒီနား",
+          "mm": "ဒီနားမှာမရှိဘူး",
+          "pron": "디 나 마(h) 머 시 부",
+          "ipa": "[dì ná m̥à mə ʃḭ bú]",
+          "meaning": "이 근처에는 없어요.",
+          "chunks": [
+            {
+              "mm": "ဒီနား",
+              "role": "명사구 (이 근처)`",
+              "replaced": true
+            },
+            {
+              "mm": "မှာ",
+              "role": "위치 조사 (~에)"
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사"
+            },
+            {
+              "mm": "ရှိ",
+              "role": "핵심 어근 (있다)`",
+              "rootId": "root-shi"
+            },
+            {
+              "mm": "ဘူး",
+              "role": "부정 종결 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "양해 응답",
+        "mm": "ဟုတ်ကဲ့၊ ရပါတယ်",
+        "pron": "호우 께, 야 바 데",
+        "ipa": "[hoʊʔ kɛ̰ ja̰ bà dɛ̀]",
+        "meaning": "네, 괜찮습니다."
+      },
+      "syllableIds": [
+        "syl-di",
+        "syl-hma-2",
+        "syl-ma",
+        "syl-shi",
+        "syl-bu"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "부정 접두사 မ가 강세를 잃고 슈와([ə])로 약음절화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e7",
+      "topicTag": "이동·요청",
+      "register": "구어·정중",
+      "coreRootIds": [
+        "root-la"
+      ],
+      "mm": "ဒီကိုလာပါ",
+      "pron": "디 고 라 바",
+      "ipa": "[dì ɡò là bà]",
+      "meaning": "이쪽으로 오세요.",
+      "context": "상대방이나 일행을 자신의 위치로 부르거나 안내할 때 쓰는 정중한 표현입니다.",
+      "contrastiveTip": "이동 목표를 뜻하는 ကို는 열린 음절 뒤에서 무성음 꼬([kò])가 아니라 유성음 고([ɡò])로 발음합니다.",
+      "chunks": [
+        {
+          "mm": "ဒီ",
+          "role": "지시 대명사 (여기/이쪽)"
+        },
+        {
+          "mm": "ကို",
+          "role": "방향·목적지 조사 (~로)"
+        },
+        {
+          "mm": "လာ",
+          "role": "핵심 어근 (오다)`",
+          "rootId": "root-la"
+        },
+        {
+          "mm": "ပါ",
+          "role": "정중 요청 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e7-v1",
+          "targetSlot": "목적지 명사",
+          "replacedPart": "ဒီ → အထဲ",
+          "mm": "အထဲကိုလာပါ",
+          "pron": "어 테 고 라 바",
+          "ipa": "[ʔətʰɛ́ ɡò là bà]",
+          "meaning": "안으로 들어오세요.",
+          "chunks": [
+            {
+              "mm": "အထဲ",
+              "role": "명사 (안/내부)`",
+              "replaced": true
+            },
+            {
+              "mm": "ကို",
+              "role": "방향·목적지 조사 (~로)"
+            },
+            {
+              "mm": "လာ",
+              "role": "핵심 어근 (오다)`",
+              "rootId": "root-la"
+            },
+            {
+              "mm": "ပါ",
+              "role": "정중 요청 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e7-v2",
+          "targetSlot": "긍정/부정 명령",
+          "replacedPart": "လာပါ → မလာပါနဲ့",
+          "mm": "ဒီကိုမလာပါနဲ့",
+          "pron": "디 고 머 라 바 네",
+          "ipa": "[dì ɡò mə là bà nɛ̰]",
+          "meaning": "이쪽으로 오지 마세요.",
+          "chunks": [
+            {
+              "mm": "ဒီ",
+              "role": "지시 대명사 (여기/이쪽)"
+            },
+            {
+              "mm": "ကို",
+              "role": "방향·목적지 조사 (~로)"
+            },
+            {
+              "mm": "မ",
+              "role": "부정 접두사",
+              "replaced": true
+            },
+            {
+              "mm": "လာ",
+              "role": "핵심 어근 (오다)`",
+              "rootId": "root-la"
+            },
+            {
+              "mm": "ပါနဲ့",
+              "role": "정중 금지 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "이동 응답",
+        "mm": "ဟုတ်ကဲ့၊ လာနေပါပြီ",
+        "pron": "호우 께, 라 네 바 비",
+        "ipa": "[hoʊʔ kɛ̰ là nè bà bì]",
+        "meaning": "네, 가고 있습니다."
+      },
+      "syllableIds": [
+        "syl-di",
+        "syl-ko",
+        "syl-la",
+        "syl-pa"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "고",
+          "actualIpa": "[ɡò]",
+          "reason": "열린 음절 ဒီ 뒤 방향 조사 ကို의 무기음 /k/가 유성음 /ɡ/로 변함"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "열린 음절 လာ 뒤 정중 요청 어미 ပါ의 /p/가 유성음 /b/로 변함"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e8",
+      "topicTag": "약속·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-la"
+      ],
+      "mm": "ဘယ်တော့လာမလဲ",
+      "pron": "베 도 라 머 레",
+      "ipa": "[bɛ̀ dɔ̰ là mə lɛ́]",
+      "meaning": "언제 오실 거예요? / 언제 올래요?",
+      "context": "만날 약속 시간이나 상대방의 방문 시점을 물어볼 때 유용한 핵심 회화입니다.",
+      "contrastiveTip": "시간 의문사 ဘယ်တော့(언제)의 둘째 음절 တော့는 모음 뒤에서 또([tɔ̰])가 아닌 도([dɔ̰])로 유성음화됩니다.",
+      "chunks": [
+        {
+          "mm": "ဘယ်တော့",
+          "role": "의문사 (언제)"
+        },
+        {
+          "mm": "လာ",
+          "role": "핵심 어근 (오다)`",
+          "rootId": "root-la"
+        },
+        {
+          "mm": "မလဲ",
+          "role": "미래·의향 의문 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e8-v1",
+          "targetSlot": "동사 어근",
+          "replacedPart": "လာ → သွား",
+          "mm": "ဘယ်တော့သွားမလဲ",
+          "pron": "베 도 뜨(θ)와 머 레",
+          "ipa": "[bɛ̀ dɔ̰ θwá mə lɛ́]",
+          "meaning": "언제 가실 거예요?",
+          "chunks": [
+            {
+              "mm": "ဘယ်တော့",
+              "role": "의문사 (언제)"
+            },
+            {
+              "mm": "သွား",
+              "role": "핵심 어근 (가다)`",
+              "rootId": "root-thwa"
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래·의향 의문 어미"
+            }
+          ]
+        },
+        {
+          "varId": "l3-e8-v2",
+          "targetSlot": "의문사",
+          "replacedPart": "ဘယ်တော့ → ဘယ်နေ့",
+          "mm": "ဘယ်နေ့လာမလဲ",
+          "pron": "베 네 라 머 레",
+          "ipa": "[bɛ̀ nɛ̰ là mə lɛ́]",
+          "meaning": "어느 날(무슨 요일)에 오실 거예요?",
+          "chunks": [
+            {
+              "mm": "ဘယ်နေ့",
+              "role": "의문사구 (어느 날)`",
+              "replaced": true
+            },
+            {
+              "mm": "လာ",
+              "role": "핵심 어근 (오다)`",
+              "rootId": "root-la"
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래·의향 의문 어미"
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "일정 응답",
+        "mm": "မနက်ဖြန်လာမယ်",
+        "pron": "머 네 푠 라 메",
+        "ipa": "[mənɛʔ pʰjàɴ là mɛ̀]",
+        "meaning": "내일 올 거예요."
+      },
+      "syllableIds": [
+        "syl-be",
+        "syl-taw-c",
+        "syl-la",
+        "syl-ma",
+        "syl-le"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "도",
+          "actualIpa": "[dɔ̰]",
+          "reason": "열린 음절 ဘယ် 뒤 တော့의 /t/가 모음 간 유성음화로 /d/로 변함"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "미래·의문 어미 မလဲ의 접사 မ가 강세를 잃고 슈와([ə])로 약음절화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l3-e9",
+      "topicTag": "거주·질문",
+      "register": "구어·질문",
+      "coreRootIds": [
+        "root-ne"
+      ],
+      "mm": "ဘယ်မှာနေလဲ",
+      "pron": "베 마(h) 네 레",
+      "ipa": "[bɛ̀ m̥à nè lɛ́]",
+      "meaning": "어디에 사세요? / 어디 살아?",
+      "context": "레슨 1에서 배운 어근 နေ(지내다/살다)를 재활용해 상대방의 거주지나 숙소 위치를 묻는 표현입니다.",
+      "contrastiveTip": "위치 조사 မှာ가 붙은 ဘယ်မှာ 뒤에 နေ를 두어 한국어 ‘어디에 살아요?’와 똑같은 구조로 말합니다.",
+      "chunks": [
+        {
+          "mm": "ဘယ်မှာ",
+          "role": "의문사+위치 조사 (어디에)"
+        },
+        {
+          "mm": "နေ",
+          "role": "핵심 어근 (살다/지내다)`",
+          "rootId": "root-ne"
+        },
+        {
+          "mm": "လဲ",
+          "role": "의문 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e9-v1",
+          "targetSlot": "장소/의문사",
+          "replacedPart": "ဘယ်မှာ ... လဲ → ရန်ကုန်မှာ ... လား",
+          "mm": "ရန်ကုန်မှာနေလား",
+          "pron": "얀 공 마(h) 네 라",
+          "ipa": "[jàɴ ɡòʊɴ m̥à nè lá]",
+          "meaning": "양곤에 사세요?",
+          "chunks": [
+            {
+              "mm": "ရန်ကုန်မှာ",
+              "role": "명사+위치 조사 (양곤에)`",
+              "replaced": true
+            },
+            {
+              "mm": "နေ",
+              "role": "핵심 어근 (살다/지내다)`",
+              "rootId": "root-ne"
+            },
+            {
+              "mm": "လား",
+              "role": "예/아니오 의문 어미",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l3-e9-v2",
+          "targetSlot": "시제·의문 어미",
+          "replacedPart": "လဲ → မလဲ",
+          "mm": "ဘယ်မှာနေမလဲ",
+          "pron": "베 마(h) 네 머 레",
+          "ipa": "[bɛ̀ m̥à nè mə lɛ́]",
+          "meaning": "어디에서 사실(머무실) 거예요?",
+          "chunks": [
+            {
+              "mm": "ဘယ်မှာ",
+              "role": "의문사+위치 조사 (어디에)"
+            },
+            {
+              "mm": "နေ",
+              "role": "핵심 어근 (살다/지내다)`",
+              "rootId": "root-ne"
+            },
+            {
+              "mm": "မလဲ",
+              "role": "미래·의향 의문 어미",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "거주 응답",
+        "mm": "ရန်ကုန်မှာနေပါတယ်",
+        "pron": "얀 공 마(h) 네 바 데",
+        "ipa": "[jàɴ ɡòʊɴ m̥à nè bà dɛ̀]",
+        "meaning": "양곤에 삽니다."
+      },
+      "syllableIds": [
+        "syl-be",
+        "syl-hma-2",
+        "syl-ne",
+        "syl-le"
+      ],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l3-e10",
+      "topicTag": "거리·설명",
+      "register": "구어·설명",
+      "coreRootIds": [],
+      "mm": "ဒီကနေမဝေးဘူး",
+      "pron": "디 가 네 머 웨 부",
+      "ipa": "[dì ɡa̰ nè mə wé bú]",
+      "meaning": "여기서 멀지 않아요.",
+      "context": "걸어서 갈 만한 거리인지 묻는 사람에게 안심시키며 거리를 설명할 때 자주 쓰입니다.",
+      "contrastiveTip": "복합 출발 조사 ကနေ의 첫 음절 က는 유성음(가)으로 울리고, 부정 접사 မ는 약음절(머)로 줄어듭니다.",
+      "chunks": [
+        {
+          "mm": "ဒီ",
+          "role": "지시 대명사 (여기)"
+        },
+        {
+          "mm": "ကနေ",
+          "role": "출발 조사 (~에서)"
+        },
+        {
+          "mm": "မ",
+          "role": "부정 접두사"
+        },
+        {
+          "mm": "ဝေး",
+          "role": "형용사 (멀다)"
+        },
+        {
+          "mm": "ဘူး",
+          "role": "부정 종결 어미"
+        }
+      ],
+      "variations": [
+        {
+          "varId": "l3-e10-v1",
+          "targetSlot": "형용사·어미",
+          "replacedPart": "မဝေးဘူး → နီးတယ်",
+          "mm": "ဒီကနေနီးတယ်",
+          "pron": "디 가 네 니 데",
+          "ipa": "[dì ɡa̰ nè ní dɛ̀]",
+          "meaning": "여기서 가까워요.",
+          "chunks": [
+            {
+              "mm": "ဒီ",
+              "role": "지시 대명사 (여기)"
+            },
+            {
+              "mm": "ကနေ",
+              "role": "출발 조사 (~에서)"
+            },
+            {
+              "mm": "နီးတယ်",
+              "role": "형용사+평서 어미 (가깝다)`",
+              "replaced": true
+            }
+          ]
+        },
+        {
+          "varId": "l3-e10-v2",
+          "targetSlot": "형용사·어미",
+          "replacedPart": "မဝေးဘူး → အရမ်းဝေးတယ်",
+          "mm": "ဒီကနေအရမ်းဝေးတယ်",
+          "pron": "디 가 네 어 얀 웨 데",
+          "ipa": "[dì ɡa̰ nè ʔəjáɴ wé dɛ̀]",
+          "meaning": "여기서 아주 멀어요.",
+          "chunks": [
+            {
+              "mm": "ဒီ",
+              "role": "지시 대명사 (여기)"
+            },
+            {
+              "mm": "ကနေ",
+              "role": "출발 조사 (~에서)"
+            },
+            {
+              "mm": "အရမ်း",
+              "role": "강조 부사 (아주)`",
+              "replaced": true
+            },
+            {
+              "mm": "ဝေးတယ်",
+              "role": "형용사+평서 어미 (멀다)`",
+              "replaced": true
+            }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "반응",
+        "mm": "ဟုတ်လား၊ ကောင်းတယ်",
+        "pron": "호우 라, 까웅 데",
+        "ipa": "[hoʊʔ lá káʊɴ dɛ̀]",
+        "meaning": "그래요? 좋네요."
+      },
+      "syllableIds": [
+        "syl-di",
+        "syl-ka",
+        "syl-ne",
+        "syl-ma",
+        "syl-we",
+        "syl-bu"
+      ],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "가",
+          "actualIpa": "[ɡa̰]",
+          "reason": "열린 음절 ဒီ 뒤 출발 조사 က의 무기음 /k/가 유성음 /ɡ/로 변함"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "머",
+          "actualIpa": "[mə]",
+          "reason": "부정 접두사 မ가 강세를 잃고 슈와([ə])로 약음절화됨"
+        }
+      ]
+    }
+  ],
+  "labs": {
+    "compare": {
+      "title": "위치·방향·출발 조사 3종 비교 (မှာ · ကို · ကနေ)`",
+      "description": "동사의 성격(정지/존재, 이동 목표, 출발점)에 따라 지시 대명사 ဒီ 뒤에 어떤 조사가 결합하는지 비교해 보세요.",
+      "options": [
+        {
+          "label": "မှာ (정지·존재 위치 ‘~에’)`",
+          "mm": "ဒီမှာရှိတယ်",
+          "pron": "디 마(h) 시 데",
+          "breakdown": "ဒီ + မှာ + ရှိ + တယ်",
+          "note": "‘~에(있다/살다)’를 나타내며 ရှိ, နေ 같은 정지·존재 동사와 결합합니다."
+        },
+        {
+          "label": "ကို (이동·목적지 ‘~로’)`",
+          "mm": "ဒီကိုလာပါ",
+          "pron": "디 고 라 바",
+          "breakdown": "ဒီ + ကို + လာ + ပါ",
+          "note": "‘~로/~에(가다/오다)’를 나타내며 열린 음절 뒤에서 고([ɡò])로 유성음화됩니다."
+        },
+        {
+          "label": "ကနေ (출발점 ‘~에서’)`",
+          "mm": "ဒီကနေမဝေးဘူး",
+          "pron": "디 가 네 머 웨 부",
+          "breakdown": "ဒီ + ကနေ + မ + ဝေး + ဘူး",
+          "note": "거리나 이동의 출발 지점을 나타내며 က는 가([ɡa̰])로 유성음화됩니다."
+        }
+      ]
+    },
+    "builder": {
+      "title": "이동·존재 어근 + 종결·의문 어미 조립기",
+      "description": "핵심 어근(သွား·လာ·ရှိ)에 정중 평서(ပါတယ်), 의문(လဲ), 요청(ပါ) 어미를 조합해 실용 문장을 완성해 보세요. (상태동사 ရှိ는 명령형 ပါ와 결합하지 않습니다.)`",
+      "roots": [
+        {
+          "rootId": "root-thwa",
+          "mm": "သွား",
+          "meaning": "가다"
+        },
+        {
+          "rootId": "root-la",
+          "mm": "လာ",
+          "meaning": "오다"
+        },
+        {
+          "rootId": "root-shi",
+          "mm": "ရှိ",
+          "meaning": "있다"
+        }
+      ],
+      "endings": [
+        {
+          "endingId": "end-pate",
+          "mm": "ပါတယ်",
+          "role": "정중 현재 평서"
+        },
+        {
+          "endingId": "end-le",
+          "mm": "လဲ",
+          "role": "의문사 의문 종결"
+        },
+        {
+          "endingId": "end-pa",
+          "mm": "ပါ",
+          "role": "정중 요청/명령"
+        }
+      ],
+      "combinations": [
+        {
+          "rootId": "root-thwa",
+          "endingId": "end-pate",
+          "mm": "သွားပါတယ်",
+          "pron": "뜨(θ)와 바 데",
+          "meaning": "갑니다",
+          "note": "ပါ와 တယ်가 각각 바·데로 연쇄 유성음화됩니다."
+        },
+        {
+          "rootId": "root-thwa",
+          "endingId": "end-le",
+          "mm": "သွားလဲ",
+          "pron": "뜨(θ)와 레",
+          "meaning": "가요? (의문사 뒤 결합)`",
+          "note": "ဘယ်သွားလဲ(어디 가요?)처럼 의문사와 함께 씁니다."
+        },
+        {
+          "rootId": "root-thwa",
+          "endingId": "end-pa",
+          "mm": "သွားပါ",
+          "pron": "뜨(θ)와 바",
+          "meaning": "가세요",
+          "note": "열린 음절 뒤 ပါ가 바([bà])로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-la",
+          "endingId": "end-pate",
+          "mm": "လာပါတယ်",
+          "pron": "라 바 데",
+          "meaning": "옵니다",
+          "note": "ပါ와 တယ်가 각각 바·데로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-la",
+          "endingId": "end-le",
+          "mm": "လာလဲ",
+          "pron": "라 레",
+          "meaning": "와요? (의문사 뒤 결합)`",
+          "note": "ဘယ်ကလာလဲ(어디서 왔어요?)처럼 활용합니다."
+        },
+        {
+          "rootId": "root-la",
+          "endingId": "end-pa",
+          "mm": "လာပါ",
+          "pron": "라 바",
+          "meaning": "오세요",
+          "note": "상대방을 부를 때 자주 쓰이는 정중 요청형입니다."
+        },
+        {
+          "rootId": "root-shi",
+          "endingId": "end-pate",
+          "mm": "ရှိပါတယ်",
+          "pron": "시 바 데",
+          "meaning": "있습니다",
+          "note": "비파열 음절 ရှိ 뒤에서 ပါတယ်가 바 데로 유성음화됩니다."
+        },
+        {
+          "rootId": "root-shi",
+          "endingId": "end-le",
+          "mm": "ရှိလဲ",
+          "pron": "시 레",
+          "meaning": "있어요? (의문사 뒤 결합)`",
+          "note": "ဘယ်မှာရှိလဲ(어디 있어요?)의 핵심 결합입니다."
+        }
+      ]
+    },
+    "contrast": {
+      "title": "구어 3대 음운 대비 (유성음화 · 약음절화 · 무성 비음)`",
+      "description": "글자 그대로 읽을 때와 실제 미얀마 구어에서 들리는 소리가 어떻게 달라지는지 대조해 보세요.",
+      "options": [
+        {
+          "label": "모음 간 유성음화 (ကို · တော့ · က)`",
+          "mm": "ဒီကို / ဘယ်တော့ / ဒီကနေ",
+          "pron": "디 고 / 베 도 / 디 가 네",
+          "breakdown": "꼬→고([ɡò]) / 또→도([dɔ̰]) / 까→가([ɡa̰])",
+          "note": "비파열 음절 뒤의 무성 무기음(k, t, p)은 대부분 유성음(ɡ, d, b)으로 부드럽게 울립니다."
+        },
+        {
+          "label": "약음절화 (부정·미래 접사 မ)`",
+          "mm": "မလဲ / မရှိဘူး / မဝေးဘူး",
+          "pron": "머 레 / 머 시 부 / 머 웨 부",
+          "breakdown": "မ 독립 마([ma̰]) → 문장 내 머([mə])",
+          "note": "어근 앞뒤 문법 요소에 놓인 မ는 강세를 잃고 짧은 슈와([ə])로 축약됩니다."
+        },
+        {
+          "label": "무성 비음 မှာ vs 약음절 မ",
+          "mm": "ဘယ်မှာ / မရှိဘူး",
+          "pron": "베 마(h) / 머 시 부",
+          "breakdown": "မှာ([m̥à]) vs မ([mə])",
+          "note": "하토(ှ)가 붙은 မှာ는 숨결을 섞는 무성 비음으로 또렷하게 발음해 의미를 구분합니다."
+        }
+      ]
+    }
+  },
+  "quizItems": [
+    {
+      "quizId": "l3-q1",
+      "type": "decoding",
+      "question": "다음 미얀마어 문장 ‘ဘယ်သွားမလဲ’의 뜻과 올바른 구어 발음은?",
+      "options": [
+        "어디 가세요? — 베 뜨(θ)와 머 레",
+        "어디 사세요? — 베 마(h) 네 레",
+        "언제 오세요? — 베 도 라 머 레",
+        "화장실 어디 있어요? — 에잉 드(ð)아 베 마(h) 시 레"
+      ],
+      "answerIndex": 0,
+      "explanation": "ဘယ်(어디) + သွား(가다) + မလဲ(미래·의향 의문 어미)로 ‘어디 가세요?’이며, မ가 약음절화되어 ‘베 뜨(θ)와 머 레’로 발음됩니다.",
+      "relatedExprId": "l3-e1",
+      "relatedRootId": "root-thwa"
+    },
+    {
+      "quizId": "l3-q2",
+      "type": "decoding",
+      "question": "‘အိမ်သာဘယ်မှာရှိလဲ’에서 ‘သာ’가 실제 구어에서 어떻게 발음되며, 그 이유는?",
+      "options": [
+        "싸 — 무성 무기음 규칙 때문",
+        "머 — 약음절화 때문",
+        "드(ð)아 — 앞 음절 အိမ် 뒤 모음 간 유성음화 때문",
+        "타 — 유기음화 때문"
+      ],
+      "answerIndex": 2,
+      "explanation": "비파열 비음 운모 အိမ် 뒤에서 치간 마찰음 သ([θ])가 유성음 [ð]로 변해 ‘드(ð)아’로 발음됩니다.",
+      "relatedExprId": "l3-e4",
+      "relatedRootId": "root-shi"
+    },
+    {
+      "quizId": "l3-q3",
+      "type": "decoding",
+      "question": "‘ဒီကနေမဝေးဘူး’의 정확한 의미는?",
+      "options": [
+        "여기에서 아주 가까워요.",
+        "여기에서 멀지 않아요.",
+        "저기에는 없어요.",
+        "이 근처에 있습니다."
+      ],
+      "answerIndex": 1,
+      "explanation": "ဒီကနေ(여기에서) + မ...ဘူး(부정 틀) + ဝေး(멀다)로 ‘여기에서 멀지 않아요’라는 뜻입니다.",
+      "relatedExprId": "l3-e10",
+      "relatedRootId": ""
+    },
+    {
+      "quizId": "l3-q4",
+      "type": "production",
+      "question": "“차(버스)로 갈 거예요”를 미얀마어로 가장 자연스럽게 말한 것은?",
+      "options": [
+        "ဒီကိုလာပါ",
+        "ဒီမှာမရှိဘူး",
+        "ဘယ်သွားမလဲ",
+        "ကားနဲ့သွားမယ်"
+      ],
+      "answerIndex": 3,
+      "explanation": "교통수단 ကား(차/버스) 뒤에 수단 조사 နဲ့(~로)를 붙인 뒤 သွားမယ်(갈 거예요)로 마무리합니다.",
+      "relatedExprId": "l3-e2",
+      "relatedRootId": "root-thwa"
+    },
+    {
+      "quizId": "l3-q5",
+      "type": "production",
+      "question": "“이 근처에 있습니다”를 표현할 때 ‘ဒီ___မှာရှိပါတယ်’의 빈칸에 알맞은 명사는?",
+      "options": [
+        "နား",
+        "ကို",
+        "နဲ့",
+        "တော့"
+      ],
+      "answerIndex": 0,
+      "explanation": "နား는 위치 명사 ‘근처/옆’으로 ဒီနားမှာ(이 근처에)로 결합합니다.",
+      "relatedExprId": "l3-e5",
+      "relatedRootId": "root-shi"
+    },
+    {
+      "quizId": "l3-q6",
+      "type": "production",
+      "question": "“언제 오실 거예요?”를 미얀마어로 표현한 것은?",
+      "options": [
+        "ဘယ်မှာနေလဲ",
+        "တည့်တည့်သွားပါ",
+        "ဘယ်တော့လာမလဲ",
+        "ကားနဲ့သွားမယ်"
+      ],
+      "answerIndex": 2,
+      "explanation": "시간 의문사 ဘယ်တော့(언제) + 핵심 어근 လာ(오다) + 의문 어미 မလဲ의 조합입니다.",
+      "relatedExprId": "l3-e8",
+      "relatedRootId": "root-la"
+    },
+    {
+      "quizId": "l3-q7",
+      "type": "production",
+      "question": "“여기에는 없어요”를 부정형(မ ... ဘူး)으로 바르게 배열한 것은?",
+      "options": [
+        "ဒီမှာရှိမဘူး",
+        "ဒီမှာမရှိဘူး",
+        "ဒီကိုမရှိဘူး",
+        "ဒီမမှာရှိဘူး"
+      ],
+      "answerIndex": 1,
+      "explanation": "부정 접두사 မ는 동사 어근 ရှိ 바로 앞에 붙고 ဘူး가 문장 끝에 옵니다. 정지 위치이므로 조사는 မှာ를 씁니다.",
+      "relatedExprId": "l3-e6",
+      "relatedRootId": "root-shi"
+    },
+    {
+      "quizId": "l3-q8",
+      "type": "pragmatics",
+      "question": "택시 기사님에게 “쭉 직진해서 가세요”라고 정중히 길 안내할 때 알맞은 표현은?",
+      "options": [
+        "ဘယ်တော့လာမလဲ",
+        "ဒီကနေမဝေးဘူး",
+        "ဘယ်မှာနေလဲ",
+        "တည့်တည့်သွားပါ"
+      ],
+      "answerIndex": 3,
+      "explanation": "တည့်တည့်(똑바로/직진으로) + သွား(가다) + ပါ(정중 요청)로 실전 길 안내에 가장 자주 쓰입니다.",
+      "relatedExprId": "l3-e3",
+      "relatedRootId": "root-thwa"
+    },
+    {
+      "quizId": "l3-q9",
+      "type": "pragmatics",
+      "question": "상대방을 자기 쪽으로 부르며 “이쪽으로 오세요”라고 말할 때 ‘ဒီ___လာပါ’의 빈칸에 알맞은 조사는?",
+      "options": [
+        "ကို",
+        "မှာ",
+        "နဲ့",
+        "ကနေ"
+      ],
+      "answerIndex": 0,
+      "explanation": "이동 목표·방향을 가리킬 때는 목적지 조사 ကို를 사용하며 발음은 유성음화되어 ‘고([ɡò])’로 소리 납니다.",
+      "relatedExprId": "l3-e7",
+      "relatedRootId": "root-la"
+    },
+    {
+      "quizId": "l3-q10",
+      "type": "pragmatics",
+      "question": "새로 만난 친구에게 ‘ဘယ်မှာနေလဲ’라고 물었을 때 가장 자연스러운 대답은?",
+      "options": [
+        "ကားနဲ့သွားမယ်",
+        "တည့်တည့်သွားပါ",
+        "ရန်ကုန်မှာနေပါတယ်",
+        "ဒီမှာမရှိဘူး"
+      ],
+      "answerIndex": 2,
+      "explanation": "‘어디에 사세요?’라는 질문에 대해 거주지 + မှာ + နေပါတယ်(삽니다)로 답하는 것이 자연스럽습니다.",
+      "relatedExprId": "l3-e9",
+      "relatedRootId": "root-ne"
+    }
+  ]
+}
