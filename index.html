@@ -1,0 +1,1909 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4a5d46">
+<title>미얀마어 문자·회화 워크북</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" href="./icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --card: #ebe6db;
+    --card-2: #e3ddd0;
+    --card-3: #d9d1c2;
+    --border: #d2cbbd;
+    --ink: #1c1b18;
+    --muted: #5e5a51;
+    --moss: #4a5d46;
+    --moss-soft: rgba(74, 93, 70, 0.13);
+    --terra: #9e3b2b;
+    --terra-soft: rgba(158, 59, 43, 0.12);
+    --ochre: #8a6f48;
+    --ochre-soft: rgba(138, 111, 72, 0.14);
+    --font-mm: 'Noto Sans Myanmar', 'Myanmar Text', 'Padauk', sans-serif;
+    --font-ui: system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif;
+    --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-ui);
+    line-height: 1.55;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 56px;
+  }
+  .mm { font-family: var(--font-mm); line-height: 1.75; }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+  .app-shell {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 14px 18px 24px;
+  }
+  @media (max-width: 640px) {
+    .app-shell { padding: 12px 13px 24px; }
+  }
+
+  /* Loading / Notice Banner */
+  .state-banner {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin: 18px 0;
+  }
+  .state-banner h2 { font-size: 1.05rem; margin-bottom: 6px; }
+  .state-banner p { font-size: 0.86rem; color: var(--muted); margin-bottom: 10px; }
+
+  /* Header */
+  .app-header {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 12px;
+  }
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .header-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .lesson-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--moss);
+    color: #fff;
+  }
+  .app-header h1 { font-size: 1.24rem; font-weight: 700; letter-spacing: -0.02em; }
+  .lesson-select {
+    min-height: 36px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 240px;
+  }
+  .tool-btn {
+    min-height: 36px;
+    padding: 5px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tool-btn:hover { background: var(--card-2); }
+  .tool-btn-primary { background: var(--moss); color: #fff; border-color: var(--moss); }
+  .tool-btn-primary:hover { filter: brightness(0.95); background: var(--moss); }
+  .tool-btn-dark { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .tool-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .header-summary { margin-top: 5px; font-size: 0.87rem; color: var(--muted); }
+  .header-meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .header-roots { display: flex; flex-wrap: wrap; gap: 6px; }
+  .root-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--moss-soft);
+    color: var(--moss);
+    border: 1px solid rgba(74, 93, 70, 0.25);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .root-pill.recycled {
+    background: var(--ochre-soft);
+    color: var(--ochre);
+    border-color: rgba(138, 111, 72, 0.3);
+  }
+  .progress-pill {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--moss);
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  /* Chapter Tabs */
+  .chapter-nav {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    padding: 4px 0 10px;
+    margin-bottom: 12px;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 20;
+    border-bottom: 1px solid var(--border);
+  }
+  .chapter-nav::-webkit-scrollbar { display: none; }
+  .nav-chapter-btn {
+    min-height: 40px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    flex: 0 0 auto;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .nav-chapter-btn.is-active {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .chapter-panel { display: none; }
+  .chapter-panel.is-active { display: block; }
+
+  /* Chapter 1 Layout */
+  .ch1-grid { display: block; }
+  .desktop-sidebar { display: none; }
+  @media (min-width: 900px) {
+    .ch1-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .desktop-sidebar {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px;
+      position: sticky;
+      top: 64px;
+      max-height: calc(100vh - 84px);
+      overflow-y: auto;
+    }
+    .mobile-selector-bar { display: none !important; }
+  }
+
+  .sidebar-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    padding: 9px 10px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    color: var(--ink);
+    min-height: 44px;
+  }
+  .sidebar-item:hover { background: var(--card-2); }
+  .sidebar-item.is-active {
+    background: var(--bg);
+    border-color: var(--moss);
+    box-shadow: inset 3px 0 0 var(--moss);
+  }
+  .sidebar-num {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--muted);
+    padding-top: 2px;
+    flex-shrink: 0;
+  }
+  .sidebar-item.is-learned .sidebar-num { color: var(--moss); }
+  .sidebar-item.is-learned .sidebar-num::after { content: " ✓"; }
+  .sidebar-mm { font-size: 0.96rem; font-weight: 600; line-height: 1.45; }
+  .sidebar-meaning { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+
+  /* Mobile Selector Bar */
+  .mobile-selector-bar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 8px 10px;
+    margin-bottom: 12px;
+  }
+  .mobile-bar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .mobile-current-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .drawer-toggle-btn {
+    min-height: 38px;
+    padding: 6px 11px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .mobile-drawer {
+    display: none;
+    margin: 8px 0;
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+    max-height: 280px;
+    overflow-y: auto;
+  }
+  .mobile-drawer.is-open { display: block; }
+  .rail-scroll {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .rail-scroll::-webkit-scrollbar { display: none; }
+  .rail-chip {
+    min-width: 44px;
+    min-height: 40px;
+    padding: 6px 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex: 0 0 auto;
+    position: relative;
+  }
+  .rail-chip.is-learned { border-color: rgba(74, 93, 70, 0.45); color: var(--moss); }
+  .rail-chip.is-learned::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--moss);
+  }
+  .rail-chip.is-active { background: var(--moss); border-color: var(--moss); color: #fff; }
+  .rail-chip.is-active.is-learned::after { background: #fff; }
+
+  /* Main Analysis Card */
+  .main-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  @media (max-width: 640px) { .main-card { padding: 13px; } }
+  .card-nav-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .meta-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+  }
+  .badge-num { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .badge-reg { background: var(--ochre-soft); color: var(--ochre); border-color: rgba(138, 111, 72, 0.3); }
+  .badge-root { background: var(--moss-soft); color: var(--moss); border-color: rgba(74, 93, 70, 0.3); }
+  .stepper-group { display: flex; gap: 6px; }
+  .stepper-btn {
+    min-width: 42px;
+    min-height: 40px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .stepper-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+
+  .recall-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+  .recall-chip {
+    min-height: 38px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .recall-chip.is-on { background: var(--terra); color: #fff; border-color: var(--terra); }
+  .recall-chip.is-done { background: var(--moss); color: #fff; border-color: var(--moss); }
+
+  .mask-pron .hideable-pron,
+  .mask-meaning .hideable-meaning {
+    background: var(--card-3);
+    color: transparent !important;
+    border-radius: 5px;
+    user-select: none;
+    cursor: pointer;
+    transition: color 0.15s, background 0.15s;
+  }
+  .mask-pron .hideable-pron.is-peeked,
+  .mask-meaning .hideable-meaning.is-peeked {
+    background: transparent;
+    color: inherit !important;
+  }
+
+  .tts-row { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .tts-btn {
+    min-height: 32px;
+    padding: 3px 9px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--ink);
+    font-size: 0.76rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .tts-btn:hover { background: var(--card-2); }
+
+  .hero-block {
+    margin-top: 12px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px;
+  }
+  .hero-top-line { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+  .hero-mm-text { font-size: clamp(1.6rem, 4.8vw, 2.1rem); font-weight: 600; line-height: 1.7; color: var(--ink); }
+  .hero-pron-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+  .hero-pron { font-size: 1rem; font-weight: 600; color: var(--moss); }
+  .hero-ipa { font-size: 0.85rem; color: var(--muted); }
+  .hero-meaning { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+  .hero-context { font-size: 0.84rem; color: var(--muted); }
+
+  .chunks-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .chunk-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 6px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .chunk-card.is-root { background: var(--moss-soft); border-color: rgba(74, 93, 70, 0.45); }
+  .chunk-card.is-replaced { background: var(--terra-soft); border-color: rgba(158, 59, 43, 0.45); }
+  .chunk-mm { font-size: 1.05rem; font-weight: 600; line-height: 1.5; }
+  .chunk-role { font-size: 0.74rem; color: var(--muted); }
+  .chunk-card.is-root .chunk-role { color: var(--moss); font-weight: 600; }
+  .chunk-card.is-replaced .chunk-role { color: var(--terra); font-weight: 600; }
+
+  .contrastive-tip {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: var(--ochre-soft);
+    border-left: 3px solid var(--ochre);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 0.84rem;
+    color: var(--ink);
+  }
+  .contrastive-tip strong { color: var(--ochre); }
+
+  .syllable-section { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+  .section-label { font-size: 0.78rem; font-weight: 700; color: var(--muted); letter-spacing: 0.03em; margin-bottom: 8px; }
+  .syllable-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .syl-btn {
+    min-width: 48px;
+    min-height: 44px;
+    padding: 5px 11px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    cursor: pointer;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .syl-btn.is-active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .syl-btn .syl-glyph { font-size: 1.15rem; line-height: 1.4; }
+  .syl-btn .syl-sub { font-size: 0.7rem; opacity: 0.78; }
+  .syl-btn.has-override::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--terra);
+  }
+
+  .inspector-tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+  }
+  .inspector-tabs::-webkit-scrollbar { display: none; }
+  .insp-btn {
+    min-height: 40px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--card-2);
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .insp-btn.is-active { background: var(--moss); color: #fff; border-color: var(--moss); }
+  .inspector-body { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px; }
+
+  .syl-detail-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .tone-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--card-2);
+    color: var(--ink);
+    border: 1px solid var(--border);
+  }
+  .tone-high { background: var(--terra-soft); color: var(--terra); border-color: rgba(158, 59, 43, 0.3); }
+  .tone-creaky { background: var(--ochre-soft); color: var(--ochre); border-color: rgba(138, 111, 72, 0.35); }
+  .tone-checked { background: var(--moss-soft); color: var(--moss); border-color: rgba(74, 93, 70, 0.35); }
+  .override-alert {
+    margin-bottom: 12px;
+    padding: 9px 11px;
+    border-radius: var(--radius-sm);
+    background: var(--terra-soft);
+    border: 1px solid rgba(158, 59, 43, 0.3);
+    font-size: 0.82rem;
+  }
+  .override-alert strong { color: var(--terra); }
+  .five-way-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(72px, 1fr));
+    grid-template-rows: auto auto auto;
+    gap: 6px;
+    max-width: 310px;
+    margin: 0 auto 14px;
+  }
+  .slot-cell {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 6px 4px;
+    text-align: center;
+    min-height: 54px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .slot-cell.is-center { background: var(--moss-soft); border-color: var(--moss); }
+  .slot-cell.is-empty { opacity: 0.48; }
+  .slot-pos { font-size: 0.66rem; color: var(--muted); margin-bottom: 2px; }
+  .slot-val { font-size: 1.05rem; font-weight: 600; line-height: 1.35; }
+  .slot-top { grid-column: 2; grid-row: 1; }
+  .slot-left { grid-column: 1; grid-row: 2; }
+  .slot-center { grid-column: 2; grid-row: 2; }
+  .slot-right { grid-column: 3; grid-row: 2; }
+  .slot-bottom { grid-column: 2; grid-row: 3; }
+
+  .parts-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .part-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 9px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--card);
+    font-size: 0.8rem;
+  }
+  .part-role { font-size: 0.68rem; font-weight: 700; padding: 1px 5px; border-radius: 4px; }
+  .role-base { background: var(--moss-soft); color: var(--moss); }
+  .role-vowel { background: var(--ochre-soft); color: var(--ochre); }
+  .role-medial { background: var(--card-3); color: var(--ink); }
+  .role-coda { background: var(--terra-soft); color: var(--terra); }
+  .role-tone { background: #1c1b18; color: #f4f1ea; }
+  .syl-rule-box { font-size: 0.85rem; background: var(--card); border-radius: var(--radius-sm); padding: 9px 11px; }
+
+  .var-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 11px; margin-bottom: 10px; }
+  .var-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; }
+  .var-slot-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--terra); background: var(--terra-soft); padding: 2px 7px; border-radius: 5px; margin-bottom: 5px; }
+  .var-replaced-desc { font-size: 0.78rem; color: var(--muted); margin-bottom: 6px; }
+  .var-mm { font-size: 1.25rem; font-weight: 600; }
+  .var-pron { font-size: 0.86rem; color: var(--moss); font-weight: 600; margin-top: 2px; }
+  .var-meaning { font-size: 0.9rem; font-weight: 600; margin-top: 2px; }
+  .response-card { margin-top: 12px; padding: 12px; border-radius: var(--radius-sm); background: var(--moss-soft); border: 1px solid rgba(74, 93, 70, 0.35); }
+  .response-label { font-size: 0.76rem; font-weight: 700; color: var(--moss); margin-bottom: 4px; }
+
+  .table-wrap { overflow-x: auto; }
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  table.data-table th, table.data-table td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  table.data-table th { background: var(--card-2); font-size: 0.76rem; color: var(--muted); font-weight: 700; }
+
+  .lab-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px; margin-bottom: 14px; }
+  .lab-mode-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 5px; background: var(--ochre-soft); color: var(--ochre); margin-bottom: 6px; }
+  .lab-title { font-size: 1.02rem; font-weight: 700; margin-bottom: 4px; }
+  .lab-desc { font-size: 0.84rem; color: var(--muted); margin-bottom: 12px; }
+  .lab-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .lab-pill { min-height: 40px; padding: 6px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+  .lab-pill.is-active { background: var(--moss); color: #fff; border-color: var(--moss); }
+  .lab-pill.is-ending.is-active { background: var(--terra); border-color: var(--terra); }
+  .lab-pill.is-dim { opacity: 0.45; }
+  .lab-output { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 13px; }
+  .lab-out-mm { font-size: 1.45rem; font-weight: 600; }
+  .lab-out-pron { font-size: 0.92rem; font-weight: 600; color: var(--moss); margin-top: 3px; }
+  .lab-out-break { font-size: 0.84rem; color: var(--ochre); margin-top: 4px; }
+  .lab-out-note { font-size: 0.84rem; margin-top: 6px; }
+
+  .sub-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .filter-btn { min-height: 38px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--muted); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+  .filter-btn.is-active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .symbols-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
+
+  .quiz-toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .quiz-score { font-size: 0.9rem; font-weight: 700; }
+  .quiz-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+  .quiz-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .quiz-q { font-size: 0.96rem; font-weight: 700; margin-bottom: 10px; line-height: 1.6; }
+  .quiz-options { display: grid; gap: 7px; }
+  .quiz-opt { min-height: 42px; text-align: left; padding: 9px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--bg); color: var(--ink); font-size: 0.88rem; cursor: pointer; line-height: 1.5; }
+  .quiz-opt.is-correct { background: var(--moss-soft); border-color: var(--moss); color: var(--moss); font-weight: 700; }
+  .quiz-opt.is-wrong { background: var(--terra-soft); border-color: var(--terra); color: var(--terra); }
+  .quiz-exp { margin-top: 10px; padding: 10px 12px; background: var(--bg); border-left: 3px solid var(--moss); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.84rem; display: none; }
+  .quiz-exp.is-visible { display: block; }
+  .jump-link-btn { margin-top: 8px; min-height: 36px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--card); color: var(--ink); font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+
+  /* Admin / AI Studio Helper Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(28, 27, 24, 0.55);
+    z-index: 60;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.is-open { display: flex; }
+  .modal-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    width: 100%;
+    max-width: 720px;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 18px;
+  }
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+  .modal-head h2 { font-size: 1.05rem; }
+  .modal-section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 12px;
+  }
+  .modal-section h3 { font-size: 0.92rem; margin-bottom: 6px; }
+  .modal-section p { font-size: 0.8rem; color: var(--muted); margin-bottom: 8px; }
+  .modal-textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    resize: vertical;
+  }
+  .report-list { list-style: none; display: grid; gap: 5px; margin-top: 8px; max-height: 160px; overflow-y: auto; }
+  .report-item { padding: 7px 9px; border-radius: 7px; font-size: 0.8rem; border: 1px solid var(--border); background: var(--bg); }
+  .report-item.err { background: var(--terra-soft); border-color: rgba(158, 59, 43, 0.35); color: var(--terra); }
+  .report-item.warn { background: var(--ochre-soft); border-color: rgba(138, 111, 72, 0.35); color: var(--ochre); }
+  .report-item.ok { background: var(--moss-soft); border-color: rgba(74, 93, 70, 0.35); color: var(--moss); }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    background: var(--ink);
+    color: var(--bg);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    max-width: 92vw;
+    z-index: 99;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .toast.is-show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <header class="app-header" id="app-header">
+    <div class="header-row">
+      <div class="header-top">
+        <span class="lesson-badge mono">LOADING</span>
+        <h1>미얀마어 문자·회화 워크북</h1>
+      </div>
+    </div>
+  </header>
+
+  <div id="boot-banner"></div>
+
+  <nav class="chapter-nav" id="chapter-nav" role="tablist" aria-label="학습 챕터" style="display:none;">
+    <button type="button" class="nav-chapter-btn is-active" role="tab" aria-selected="true" data-chapter="chapter-analysis">1. 문장·음절 분석</button>
+    <button type="button" class="nav-chapter-btn" role="tab" aria-selected="false" data-chapter="chapter-lab">2. 문자·문법 실험실</button>
+    <button type="button" class="nav-chapter-btn" role="tab" aria-selected="false" data-chapter="chapter-symbols">3. 기호·어근 사전</button>
+    <button type="button" class="nav-chapter-btn" role="tab" aria-selected="false" data-chapter="chapter-quiz">4. 복습 퀴즈</button>
+  </nav>
+
+  <main id="app-main" style="display:none;">
+    <section id="chapter-analysis" class="chapter-panel is-active" role="tabpanel"></section>
+    <section id="chapter-lab" class="chapter-panel" role="tabpanel"></section>
+    <section id="chapter-symbols" class="chapter-panel" role="tabpanel"></section>
+    <section id="chapter-quiz" class="chapter-panel" role="tabpanel"></section>
+  </main>
+</div>
+
+<!-- AI Studio & GitHub Upload Helper Modal -->
+<div class="modal-backdrop" id="tools-modal" role="dialog" aria-modal="true" aria-label="AI Studio 및 새 레슨 업로드 도우미">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2>⚙️ AI Studio 연계 · 새 레슨 업로드 도우미</h2>
+      <button type="button" class="tool-btn" id="close-modal-btn">닫기 ✕</button>
+    </div>
+
+    <div class="modal-section">
+      <h3>1. 다음 레슨 생성용 프롬프트 복사</h3>
+      <p>현재 GitHub에 올라온 모든 레슨을 바탕으로 <code>CURRICULUM_INDEX</code>와 다음 레슨 요청 프롬프트를 자동 생성합니다. 그대로 Google AI Studio에 붙여넣으세요.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="tool-btn tool-btn-primary" id="copy-aistudio-prompt-btn">AI Studio 다음 레슨 프롬프트 복사</button>
+        <button type="button" class="tool-btn" id="copy-index-md-btn">인덱스 MD만 복사</button>
+        <button type="button" class="tool-btn" id="dl-index-md-btn">CURRICULUM_INDEX.md 저장</button>
+      </div>
+    </div>
+
+    <div class="modal-section">
+      <h3>2. 새 레슨 JSON 사전 검증 &amp; GitHub 업로드 파일 준비</h3>
+      <p>AI Studio가 출력한 JSON을 붙여넣어 검증하세요. 오류가 없으면 GitHub <code>lessons/</code> 폴더에 올릴 <strong>레슨 파일</strong>과 <strong>갱신된 <code>index.json</code></strong>을 바로 다운로드할 수 있습니다.</p>
+      <textarea class="modal-textarea" id="validator-input" placeholder="Google AI Studio에서 받은 v16(또는 v15) JSON을 붙여넣으세요..."></textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="tool-btn tool-btn-primary" id="run-validate-btn">검증 및 업로드 파일 생성</button>
+        <button type="button" class="tool-btn tool-btn-dark" id="dl-new-lesson-btn" disabled>l0X.json 다운로드</button>
+        <button type="button" class="tool-btn" id="dl-updated-manifest-btn" disabled>lessons/index.json 다운로드</button>
+        <button type="button" class="tool-btn" id="preview-temp-lesson-btn" disabled>지금 화면에서 임시 미리보기</button>
+      </div>
+      <ul class="report-list" id="validator-report"></ul>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  const STORAGE_KEY = 'burmese_ghpages_progress_v16';
+
+  /* Master state populated from ./lessons/index.json + ./lessons/*.json */
+  const DB = {
+    lessonFiles: [],
+    lessons: [],
+    coreRoots: {},
+    syllables: {},
+    symbols: {}
+  };
+
+  let validatedPending = null;
+
+  function loadSaved() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+    catch (e) { return {}; }
+  }
+  function persistSaved() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        lessonId: currentLesson() ? currentLesson().lesson.lessonId : '',
+        exprIndexByLesson: state.exprIndexByLesson,
+        maskPron: state.maskPron,
+        maskMeaning: state.maskMeaning,
+        learnedExprIds: Array.from(state.learnedExprIds),
+        quizAnswers: state.quizAnswers
+      }));
+    } catch (e) {}
+  }
+
+  const saved = loadSaved();
+  const state = {
+    lessonIndex: 0,
+    chapter: 'chapter-analysis',
+    exprIndexByLesson: saved.exprIndexByLesson || {},
+    sylIndex: 0,
+    inspectorTab: 'decompose',
+    maskPron: Boolean(saved.maskPron),
+    maskMeaning: Boolean(saved.maskMeaning),
+    drawerOpen: false,
+    learnedExprIds: new Set(Array.isArray(saved.learnedExprIds) ? saved.learnedExprIds : []),
+    dictTab: 'symbols',
+    dictScope: 'lesson',
+    symbolFilter: '전체',
+    labState: {},
+    quizScope: 'lesson',
+    quizDeck: [],
+    quizAnswers: saved.quizAnswers || {}
+  };
+
+  const TONE_META = {
+    low: { label: '저성 (Low)', cls: '' },
+    high: { label: '고성 (High)', cls: 'tone-high' },
+    creaky: { label: '삐걱임성 (Creaky)', cls: 'tone-creaky' },
+    checked: { label: '파열성 (Checked)', cls: 'tone-checked' }
+  };
+  const ROLE_META = { base: '자음', vowel: '모음', medial: '중간자음', coda: '받침·운모', tone: '성조기호' };
+  const QUIZ_TYPE_LABEL = { decoding: '문자 해독', production: '산출·치환', pragmatics: '화용·레지스터' };
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function pad2(n) { return String(n).padStart(2, '0'); }
+  function isPlainObject(v) { return v !== null && typeof v === 'object' && !Array.isArray(v); }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('app-toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('is-show'), 3200);
+  }
+
+  function sanitizeRawJson(raw) {
+    let s = (raw || '').trim();
+    const fence = s.match(/```(?:json|javascript|js)?\s*([\s\S]*?)```/i);
+    if (fence) s = fence[1].trim();
+    s = s.replace(/^(?:window\.LESSON_DB|const\s+LESSON_DB|let\s+LESSON_DB|var\s+LESSON_DB)\s*=\s*/i, '');
+    return s.replace(/;\s*$/, '').trim();
+  }
+
+  /* Accepts both v16 (AI Studio arrays + labs object) and v15 (maps + labSandboxes array) */
+  function normalizeLessonInput(raw) {
+    const dupErrors = [];
+    if (!isPlainObject(raw)) return { normalized: null, dupErrors: ['최상위 JSON은 객체({ ... })여야 합니다.'] };
+
+    function toMap(input, idField, fallbackIdField, section) {
+      if (Array.isArray(input)) {
+        const out = {};
+        input.forEach((item, idx) => {
+          if (!isPlainObject(item)) { dupErrors.push(`${section}[${idx}]가 객체가 아닙니다.`); return; }
+          const id = item[idField] || item[fallbackIdField];
+          if (!id) { dupErrors.push(`${section}[${idx}]에 '${idField}'가 없습니다.`); return; }
+          if (out[id]) { dupErrors.push(`${section} 내부에 중복 ID '${id}'가 있습니다.`); return; }
+          out[id] = { ...item, id, [fallbackIdField]: id };
+        });
+        return out;
+      }
+      if (isPlainObject(input)) {
+        const out = {};
+        Object.entries(input).forEach(([k, v]) => {
+          if (isPlainObject(v)) out[k] = { ...v, id: k, [fallbackIdField]: k };
+        });
+        return out;
+      }
+      return null;
+    }
+
+    const coreRoots = toMap(raw.coreRoots, 'id', 'rootId', 'coreRoots');
+    const syllables = toMap(raw.syllables, 'id', 'syllableId', 'syllables');
+    const symbols = toMap(raw.symbols, 'id', 'symbolId', 'symbols');
+
+    let labSandboxes = null;
+    if (Array.isArray(raw.labSandboxes)) {
+      labSandboxes = raw.labSandboxes;
+    } else if (isPlainObject(raw.labs)) {
+      labSandboxes = [];
+      const lid = (raw.lesson && raw.lesson.lessonId) || 'l';
+      if (isPlainObject(raw.labs.compare)) labSandboxes.push({ labId: `${lid}-lab-1`, mode: 'compare', ...raw.labs.compare });
+      if (isPlainObject(raw.labs.builder)) {
+        const b = raw.labs.builder;
+        const results = isPlainObject(b.results) ? { ...b.results } : {};
+        if (Array.isArray(b.combinations)) {
+          b.combinations.forEach(c => {
+            if (c && c.rootId && c.endingId) {
+              results[`${c.rootId}__${c.endingId}`] = { mm: c.mm, pron: c.pron, meaning: c.meaning, note: c.note || '' };
+            }
+          });
+        }
+        labSandboxes.push({ labId: `${lid}-lab-2`, mode: 'builder', title: b.title, description: b.description, roots: b.roots || [], endings: b.endings || [], results });
+      }
+      if (isPlainObject(raw.labs.contrast)) labSandboxes.push({ labId: `${lid}-lab-3`, mode: 'contrast', ...raw.labs.contrast });
+    }
+
+    return {
+      normalized: {
+        lesson: raw.lesson,
+        coreRoots,
+        syllables,
+        symbols,
+        coreRootIds: coreRoots ? Object.keys(coreRoots) : [],
+        symbolIds: symbols ? Object.keys(symbols) : [],
+        expressions: raw.expressions,
+        labSandboxes,
+        quizItems: raw.quizItems
+      },
+      dupErrors
+    };
+  }
+
+  function addLessonToDB(norm, filename) {
+    const lid = norm.lesson.lessonId;
+    const existingIdx = DB.lessons.findIndex(l => l.lesson.lessonId === lid);
+    const entry = {
+      filename: filename || `${lid}.json`,
+      lesson: norm.lesson,
+      coreRootIds: norm.coreRootIds,
+      symbolIds: norm.symbolIds,
+      expressions: norm.expressions || [],
+      labSandboxes: norm.labSandboxes || [],
+      quizItems: norm.quizItems || []
+    };
+    if (existingIdx >= 0) DB.lessons[existingIdx] = entry;
+    else DB.lessons.push(entry);
+
+    Object.entries(norm.coreRoots || {}).forEach(([k, v]) => { DB.coreRoots[k] = v; });
+    Object.entries(norm.syllables || {}).forEach(([k, v]) => { DB.syllables[k] = v; });
+    Object.entries(norm.symbols || {}).forEach(([k, v]) => { DB.symbols[k] = v; });
+
+    DB.lessons.sort((a, b) => (a.lesson.lessonNumber || 0) - (b.lesson.lessonNumber || 0));
+  }
+
+  function validateAgainstDB(data, dupErrors) {
+    const errors = [...(dupErrors || [])];
+    const warnings = [];
+    if (!data) return { errors, warnings };
+    if (!isPlainObject(data.lesson) || !data.lesson.lessonId) errors.push('lesson.lessonId가 누락되었습니다.');
+    if (!isPlainObject(data.coreRoots)) errors.push('coreRoots 형식이 잘못되었습니다.');
+    if (!isPlainObject(data.syllables)) errors.push('syllables 형식이 잘못되었습니다.');
+    if (!isPlainObject(data.symbols)) errors.push('symbols 형식이 잘못되었습니다.');
+    if (!Array.isArray(data.expressions)) errors.push('expressions는 배열이어야 합니다.');
+    if (!Array.isArray(data.labSandboxes)) errors.push('labs(v16) 또는 labSandboxes(v15)가 누락되었습니다.');
+    if (!Array.isArray(data.quizItems)) errors.push('quizItems는 배열이어야 합니다.');
+    if (errors.length) return { errors, warnings };
+
+    const { coreRoots: roots, syllables: syls, symbols: syms, expressions: exprs, quizItems: quizzes } = data;
+    if (exprs.length !== 10) warnings.push(`표현 개수가 ${exprs.length}개입니다. (권장: 10개)`);
+
+    const exprById = {};
+    exprs.forEach((e, idx) => {
+      const tag = e.exprId || `expressions[${idx}]`;
+      if (e.exprId) exprById[e.exprId] = e;
+      (e.syllableIds || []).forEach(sid => {
+        if (!syls[sid]) errors.push(`${tag}: 음절 ID '${sid}'가 syllables에 없습니다.`);
+      });
+      (e.coreRootIds || []).forEach(rid => {
+        if (!roots[rid]) errors.push(`${tag}: 어근 ID '${rid}'가 coreRoots에 없습니다.`);
+      });
+      (e.phonologyOverrides || []).forEach((ov, oIdx) => {
+        if (typeof ov.sylIndex !== 'number' || ov.sylIndex < 0 || ov.sylIndex >= (e.syllableIds || []).length) {
+          errors.push(`${tag}.phonologyOverrides[${oIdx}]: sylIndex 범위 초과`);
+        }
+      });
+    });
+
+    Object.entries(syls).forEach(([sid, s]) => {
+      if (s.syl === 'ပါ' && s.pron === '파') warnings.push("전사 규칙 확인: 'ပါ'의 독립 발음은 '빠 [pà]'를 권장합니다.");
+      if (DB.syllables[sid] && DB.syllables[sid].syl !== s.syl) {
+        errors.push(`치명적 ID 충돌(음절): '${sid}'는 기존 DB에서 '${DB.syllables[sid].syl}'로 쓰입니다. 새 음절 '${s.syl}'에 다른 ID('${sid}-2' 등)를 쓰세요.`);
+      }
+    });
+    const existingSylByGlyph = {};
+    Object.entries(DB.syllables).forEach(([id, s]) => { if (s.syl) existingSylByGlyph[s.syl] = id; });
+    Object.entries(syls).forEach(([sid, s]) => {
+      if (s.syl && existingSylByGlyph[s.syl] && existingSylByGlyph[s.syl] !== sid) {
+        warnings.push(`ID 계승 권고(음절 '${s.syl}'): 기존 ID='${existingSylByGlyph[s.syl]}' vs 신규='${sid}'`);
+      }
+    });
+
+    Object.entries(syms).forEach(([sid, s]) => {
+      if (DB.symbols[sid] && DB.symbols[sid].glyph !== s.glyph) {
+        errors.push(`치명적 ID 충돌(기호): '${sid}'는 기존 DB에서 '${DB.symbols[sid].glyph}'로 쓰입니다.`);
+      }
+    });
+    Object.entries(roots).forEach(([rid, r]) => {
+      if (DB.coreRoots[rid] && DB.coreRoots[rid].mm !== r.mm) {
+        errors.push(`치명적 ID 충돌(어근): '${rid}'는 기존 DB에서 '${DB.coreRoots[rid].mm}'로 쓰입니다.`);
+      }
+    });
+
+    quizzes.forEach((q, qIdx) => {
+      if (!Array.isArray(q.options) || q.answerIndex < 0 || q.answerIndex >= q.options.length) {
+        errors.push(`quizItems[${qIdx}]: answerIndex 범위 오류`);
+      }
+      if (q.relatedRootId && q.relatedExprId && exprById[q.relatedExprId]) {
+        const er = exprById[q.relatedExprId].coreRootIds || [];
+        if (!er.includes(q.relatedRootId)) {
+          warnings.push(`quizItems[${qIdx}]: '${q.relatedExprId}'에 쓰이지 않은 어근 '${q.relatedRootId}'가 연결됨`);
+        }
+      }
+    });
+
+    return { errors, warnings };
+  }
+
+  function escapeMdCell(str) { return String(str == null ? '' : str).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim(); }
+
+  function buildCurriculumIndexMd() {
+    const sorted = DB.lessons;
+    const minNum = sorted.length ? (sorted[0].lesson.lessonNumber || 1) : 1;
+    const maxNum = sorted.length ? (sorted[sorted.length - 1].lesson.lessonNumber || 1) : 1;
+    const rangeTag = sorted.length > 1 ? `L${minNum}~L${maxNum}` : `L${maxNum}`;
+
+    const rootStats = {};
+    Object.entries(DB.coreRoots).forEach(([id, r]) => {
+      rootStats[id] = { id, mm: r.mm, meaning: r.meaning, lessons: new Set(), count: 0 };
+    });
+    const covered = [];
+    sorted.forEach(entry => {
+      const lid = entry.lesson.lessonId;
+      (entry.expressions || []).forEach(ex => {
+        covered.push({ exprId: ex.exprId, topicTag: ex.topicTag || '', mm: ex.mm, meaning: ex.meaning });
+        (ex.coreRootIds || []).forEach(rid => {
+          if (rootStats[rid]) { rootStats[rid].lessons.add(lid); rootStats[rid].count++; }
+        });
+      });
+    });
+
+    const lines = [];
+    lines.push(`# 미얀마어 커리큘럼 경량 인덱스 (v16 · ${rangeTag})`, '');
+    lines.push('## 1. 누적 레슨 목록', '| lessonId | 번호 | 주제 | 요약 |', '| :--- | :--- | :--- | :--- |');
+    sorted.forEach(e => {
+      const l = e.lesson;
+      lines.push(`| ${escapeMdCell(l.lessonId)} | ${l.lessonNumber || ''} | ${escapeMdCell(l.topic || l.title || '')} | ${escapeMdCell(l.summary || '')} |`);
+    });
+    lines.push('', '## 2. 핵심 어근 누적 현황 (Spiral Recycling 참조)', '| rootId | 미얀마어 | 뜻 | 등장 레슨 | 누적 횟수 |', '| :--- | :--- | :--- | :--- | :--- |');
+    Object.values(rootStats).forEach(r => {
+      lines.push(`| ${escapeMdCell(r.id)} | ${escapeMdCell(r.mm)} | ${escapeMdCell(r.meaning)} | ${Array.from(r.lessons).join(', ') || '-'} | ${r.count} |`);
+    });
+    lines.push('', '## 3. 기학습 표현 목록 (중복 방지용)');
+    covered.forEach(ex => lines.push(`- \`[${ex.exprId}]\`${ex.topicTag ? ` (${ex.topicTag})` : ''} **${ex.mm}** — ${ex.meaning}`));
+    lines.push('', '## 4. 기등록 음절 ID 맵 (ID 계승 및 충돌 금지 필수)');
+    Object.entries(DB.syllables).forEach(([id, s]) => lines.push(`- \`${id}\`: ${s.syl}`));
+    lines.push('', '## 5. 기등록 기호 ID 맵 (ID 계승 및 충돌 금지 필수)');
+    Object.entries(DB.symbols).forEach(([id, s]) => lines.push(`- \`${id}\`: ${s.glyph}`));
+    lines.push('');
+
+    return { md: lines.join('\n'), rangeTag, nextNum: maxNum + 1 };
+  }
+
+  function downloadFile(filename, content, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function currentLesson() { return DB.lessons[state.lessonIndex] || DB.lessons[0] || null; }
+  function getExprIndex() {
+    const cur = currentLesson();
+    if (!cur) return 0;
+    const idx = Number(state.exprIndexByLesson[cur.lesson.lessonId] || 0);
+    return Math.min(Math.max(0, idx), Math.max(0, cur.expressions.length - 1));
+  }
+  function setExprIndex(idx) {
+    const cur = currentLesson();
+    if (!cur) return;
+    state.exprIndexByLesson[cur.lesson.lessonId] = Math.min(Math.max(0, idx), Math.max(0, cur.expressions.length - 1));
+    state.sylIndex = 0;
+    persistSaved();
+  }
+
+  function speakBurmese(text) {
+    if (!text) return;
+    if (!('speechSynthesis' in window)) {
+      showToast('이 브라우저는 TTS를 지원하지 않습니다. [발음↗] 버튼을 이용해 주세요.');
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      const voices = window.speechSynthesis.getVoices() || [];
+      const mmVoice = voices.find(v => /^my(-|_|$)/i.test(v.lang));
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = mmVoice ? mmVoice.lang : 'my-MM';
+      if (mmVoice) utter.voice = mmVoice;
+      utter.rate = 0.88;
+      if (!mmVoice) showToast('기기에 미얀마어 TTS 음성이 없을 수 있습니다. 소리가 안 나면 [발음↗]을 눌러 주세요.');
+      window.speechSynthesis.speak(utter);
+    } catch (e) {
+      showToast('음성 재생에 실패했습니다. [발음↗] 버튼을 이용해 주세요.');
+    }
+  }
+  function translateUrl(text) {
+    return 'https://translate.google.com/?sl=my&tl=ko&text=' + encodeURIComponent(text || '') + '&op=translate';
+  }
+  function renderTtsButtons(mmText) {
+    return `<span class="tts-row"><button type="button" class="tts-btn" data-speak="${esc(mmText)}">🔊 듣기</button><a class="tts-btn" href="${translateUrl(mmText)}" target="_blank" rel="noopener noreferrer">발음↗</a></span>`;
+  }
+
+  function shuffleArray(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function prepareQuizDeck(resetAnswers) {
+    const cur = currentLesson();
+    if (!cur) { state.quizDeck = []; return; }
+    let src = [];
+    if (state.quizScope === 'all' && DB.lessons.length > 1) {
+      DB.lessons.forEach((l, lIdx) => {
+        (l.quizItems || []).forEach((q, qIdx) => {
+          src.push({ q, lessonIndex: lIdx, lessonNum: l.lesson.lessonNumber, key: q.quizId || `l${lIdx}-q${qIdx}` });
+        });
+      });
+      src = shuffleArray(src).slice(0, 10);
+    } else {
+      (cur.quizItems || []).forEach((q, qIdx) => {
+        src.push({ q, lessonIndex: state.lessonIndex, lessonNum: cur.lesson.lessonNumber, key: q.quizId || `l${state.lessonIndex}-q${qIdx}` });
+      });
+    }
+    if (resetAnswers) {
+      src.forEach(item => { delete state.quizAnswers[item.key]; });
+      persistSaved();
+    }
+    state.quizDeck = src.map(item => {
+      const opts = shuffleArray((item.q.options || []).map((text, idx) => ({ text, ok: idx === item.q.answerIndex })));
+      return {
+        key: item.key, lessonIndex: item.lessonIndex, lessonNum: item.lessonNum, q: item.q,
+        options: opts.map(o => o.text),
+        answerIndex: Math.max(0, opts.findIndex(o => o.ok))
+      };
+    });
+  }
+
+  function renderHeader() {
+    const cur = currentLesson();
+    if (!cur) return;
+    const lesson = cur.lesson || {};
+    const recycled = new Set(Array.isArray(lesson.recycledFromPrev) ? lesson.recycledFromPrev : []);
+    const rootPills = (cur.coreRootIds || []).map(rid => DB.coreRoots[rid]).filter(Boolean).map(r => {
+      const isRec = recycled.has(r.id || r.rootId);
+      return `<span class="root-pill ${isRec ? 'recycled' : ''}"><span class="mm">${esc(r.mm)}</span><span>${esc(r.meaning)}${isRec ? ' · 복습' : ''}</span></span>`;
+    }).join('');
+
+    const done = cur.expressions.filter(e => state.learnedExprIds.has(e.exprId)).length;
+    const selectHtml = DB.lessons.length > 1 ? `
+      <select class="lesson-select" id="lesson-switcher" aria-label="레슨 선택">
+        ${DB.lessons.map((l, idx) => `<option value="${idx}" ${idx === state.lessonIndex ? 'selected' : ''}>L${pad2(l.lesson.lessonNumber || idx + 1)} · ${esc(l.lesson.title)}</option>`).join('')}
+      </select>
+    ` : '';
+
+    document.getElementById('app-header').innerHTML = `
+      <div class="header-row">
+        <div class="header-top">
+          <span class="lesson-badge mono">L${pad2(lesson.lessonNumber || state.lessonIndex + 1)}</span>
+          <h1>${esc(lesson.title || '미얀마어 학습 워크북')}</h1>
+        </div>
+        <div class="header-controls">
+          ${selectHtml}
+          <button type="button" class="tool-btn" id="open-modal-btn">⚙️ AI Studio · 추가</button>
+        </div>
+      </div>
+      ${lesson.summary ? `<p class="header-summary">${esc(lesson.summary)}</p>` : ''}
+      <div class="header-meta-row">
+        <div class="header-roots">${rootPills}</div>
+        <span class="progress-pill mono" id="header-progress-pill">암기 ${done} / ${cur.expressions.length}</span>
+      </div>
+    `;
+  }
+
+  function updateProgressBadge() {
+    const cur = currentLesson();
+    const el = document.getElementById('header-progress-pill');
+    if (cur && el) {
+      const done = cur.expressions.filter(e => state.learnedExprIds.has(e.exprId)).length;
+      el.textContent = `암기 ${done} / ${cur.expressions.length}`;
+    }
+  }
+
+  function switchChapter(targetId) {
+    state.chapter = targetId;
+    document.querySelectorAll('.nav-chapter-btn').forEach(btn => {
+      const active = btn.dataset.chapter === targetId;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    document.querySelectorAll('.chapter-panel').forEach(p => p.classList.toggle('is-active', p.id === targetId));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function getOverride(expr, idx) {
+    return (expr && Array.isArray(expr.phonologyOverrides))
+      ? expr.phonologyOverrides.find(o => o.sylIndex === idx) || null : null;
+  }
+
+  function renderChunks(chunks) {
+    if (!Array.isArray(chunks) || !chunks.length) return '';
+    return `<div class="chunks-row">` + chunks.map(c => {
+      const cls = c.replaced ? 'is-replaced' : (c.rootId ? 'is-root' : '');
+      return `<div class="chunk-card ${cls}"><span class="chunk-mm mm">${esc(c.mm)}</span><span class="chunk-role hideable-meaning">${esc(c.role)}</span></div>`;
+    }).join('') + `</div>`;
+  }
+
+  function buildInspectorHtml(expr) {
+    const sylIds = Array.isArray(expr.syllableIds) ? expr.syllableIds : [];
+    if (state.sylIndex >= sylIds.length) state.sylIndex = 0;
+
+    if (state.inspectorTab === 'decompose') {
+      const sid = sylIds[state.sylIndex];
+      const s = DB.syllables[sid];
+      if (!s) return `<p style="color:var(--muted);font-size:0.85rem;">음절 데이터가 없습니다. (${esc(sid)})</p>`;
+      const ov = getOverride(expr, state.sylIndex);
+      const toneInfo = TONE_META[s.tone] || { label: s.tone || '기본', cls: '' };
+      const slots = s.slots || {};
+      const slotCell = (pos, label, val, isCenter) => {
+        const empty = !val || val === '—' || val === '-';
+        return `<div class="slot-cell slot-${pos} ${isCenter ? 'is-center' : ''} ${empty ? 'is-empty' : ''}"><span class="slot-pos">${label}</span><span class="slot-val mm">${esc(val || '—')}</span></div>`;
+      };
+      const partsHtml = (s.parts || []).map(p => {
+        const r = p.role || 'base';
+        return `<span class="part-chip"><span class="part-role role-${esc(r)}">${esc(ROLE_META[r] || r)}</span><strong class="mm">${esc(p.glyph)}</strong><span>${esc(p.name)}</span></span>`;
+      }).join('');
+
+      return `
+        <div class="syl-detail-top">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="mm" style="font-size:1.55rem;font-weight:700;">${esc(s.syl)}</span>
+            <span class="hideable-pron" style="font-weight:700;color:var(--moss);">${esc(s.pron)}</span>
+            ${s.ipa ? `<span class="mono hideable-pron" style="font-size:0.82rem;color:var(--muted);">${esc(s.ipa)}</span>` : ''}
+            ${renderTtsButtons(s.syl)}
+          </div>
+          <span class="tone-tag ${toneInfo.cls}">${esc(toneInfo.label)}</span>
+        </div>
+        ${ov ? `<div class="override-alert"><strong>문맥 음운 변동:</strong> 실제 발음 <span class="hideable-pron"><strong>${esc(ov.actualPron)}</strong> ${esc(ov.actualIpa || '')}</span> — ${esc(ov.reason)}</div>` : ''}
+        <div class="five-way-grid" aria-label="5방위 기호 배치도">
+          ${slotCell('top', '위', slots.top, false)}
+          ${slotCell('left', '왼쪽', slots.left, false)}
+          ${slotCell('center', '중심 자음', slots.center, true)}
+          ${slotCell('right', '오른쪽', slots.right, false)}
+          ${slotCell('bottom', '아래', slots.bottom, false)}
+        </div>
+        <div class="parts-list">${partsHtml}</div>
+        <div class="syl-rule-box">
+          <div style="font-size:0.78rem;color:var(--muted);margin-bottom:4px;"><strong>결합 구조:</strong> <span class="mm">${esc(s.structure)}</span></div>
+          <div>${esc(s.rule)}</div>
+        </div>
+      `;
+    }
+
+    if (state.inspectorTab === 'variations') {
+      const vars = expr.variations || [];
+      const varsHtml = vars.length ? vars.map(v => `
+        <div class="var-card">
+          <div class="var-head">
+            <div>
+              ${v.targetSlot ? `<span class="var-slot-tag">${esc(v.targetSlot)}</span>` : ''}
+              ${v.replacedPart ? `<div class="var-replaced-desc mm">${esc(v.replacedPart)}</div>` : ''}
+            </div>
+            ${renderTtsButtons(v.mm)}
+          </div>
+          <div class="var-mm mm">${esc(v.mm)}</div>
+          <div class="var-pron hideable-pron">${esc(v.pron)} ${v.ipa ? `<span class="mono" style="color:var(--muted);font-weight:400;font-size:0.8rem;">${esc(v.ipa)}</span>` : ''}</div>
+          <div class="var-meaning hideable-meaning">${esc(v.meaning)}</div>
+          ${renderChunks(v.chunks)}
+        </div>
+      `).join('') : `<p style="color:var(--muted);font-size:0.85rem;">등록된 응용 표현이 없습니다.</p>`;
+
+      const rp = expr.responsePair;
+      const rpHtml = rp ? `
+        <div class="response-card">
+          <div class="var-head"><div class="response-label">${esc(rp.label || '실전 대화 응답 짝')}</div>${renderTtsButtons(rp.mm)}</div>
+          <div class="var-mm mm">${esc(rp.mm)}</div>
+          <div class="var-pron hideable-pron">${esc(rp.pron)} ${rp.ipa ? `<span class="mono" style="color:var(--muted);font-weight:400;font-size:0.8rem;">${esc(rp.ipa)}</span>` : ''}</div>
+          <div class="var-meaning hideable-meaning">${esc(rp.meaning)}</div>
+        </div>
+      ` : '';
+      return varsHtml + rpHtml;
+    }
+
+    const rows = sylIds.map((sid, idx) => {
+      const s = DB.syllables[sid];
+      if (!s) return `<tr><td>${idx + 1}</td><td colspan="3">누락 (${esc(sid)})</td></tr>`;
+      const ov = getOverride(expr, idx);
+      const toneInfo = TONE_META[s.tone] || { label: s.tone || '—', cls: '' };
+      return `
+        <tr data-jump-syl="${idx}" style="cursor:pointer;">
+          <td class="mm" style="font-size:1.15rem;font-weight:600;white-space:nowrap;">${esc(s.syl)}</td>
+          <td class="hideable-pron" style="white-space:nowrap;"><strong>${esc(ov ? ov.actualPron : s.pron)}</strong>${ov ? `<div style="font-size:0.72rem;color:var(--terra);">기본: ${esc(s.pron)}</div>` : ''}</td>
+          <td><span class="tone-tag ${toneInfo.cls}">${esc(toneInfo.label.split(' ')[0])}</span></td>
+          <td class="mm" style="font-size:0.8rem;">${esc(s.structure)}</td>
+        </tr>
+      `;
+    }).join('');
+
+    return `<div class="table-wrap"><table class="data-table"><thead><tr><th>음절</th><th>발음</th><th>성조</th><th>구조 요약 (클릭 시 분해)</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  }
+
+  function mountChapter1Shell() {
+    const panel = document.getElementById('chapter-analysis');
+    const cur = currentLesson();
+    if (!cur || !cur.expressions.length) {
+      panel.innerHTML = `<div class="main-card">표현 데이터가 없습니다.</div>`;
+      return;
+    }
+    const exprIdx = getExprIndex();
+    const sidebarList = cur.expressions.map((e, idx) => `
+      <button type="button" class="sidebar-item ${idx === exprIdx ? 'is-active' : ''} ${state.learnedExprIds.has(e.exprId) ? 'is-learned' : ''}" data-select-expr="${idx}" data-expr-id="${esc(e.exprId)}">
+        <span class="sidebar-num mono">${pad2(idx + 1)}</span>
+        <div><div class="sidebar-mm mm">${esc(e.mm)}</div><div class="sidebar-meaning">${esc(e.meaning)}</div></div>
+      </button>
+    `).join('');
+    const railChips = cur.expressions.map((e, idx) => `
+      <button type="button" class="rail-chip mono ${idx === exprIdx ? 'is-active' : ''} ${state.learnedExprIds.has(e.exprId) ? 'is-learned' : ''}" data-select-expr="${idx}" data-expr-id="${esc(e.exprId)}">${pad2(idx + 1)}</button>
+    `).join('');
+    const maskCls = `${state.maskPron ? 'mask-pron' : ''} ${state.maskMeaning ? 'mask-meaning' : ''}`;
+
+    panel.innerHTML = `
+      <div class="ch1-grid ${maskCls}" id="ch1-grid">
+        <aside class="desktop-sidebar" id="ch1-desktop-sidebar" aria-label="표현 목록">${sidebarList}</aside>
+        <div>
+          <div class="mobile-selector-bar">
+            <div class="mobile-bar-top">
+              <span class="mobile-current-label" id="mobile-current-label"></span>
+              <button type="button" class="drawer-toggle-btn" id="toggle-drawer-btn">전체 목록 ▼</button>
+            </div>
+            <div class="mobile-drawer" id="mobile-drawer">${sidebarList}</div>
+            <div class="rail-scroll" id="mobile-rail-scroll">${railChips}</div>
+          </div>
+          <div id="ch1-main-mount"></div>
+        </div>
+      </div>
+    `;
+    renderChapter1MainCard();
+    syncChapter1NavState(false);
+  }
+
+  function syncChapter1NavState(shouldScroll) {
+    const cur = currentLesson();
+    if (!cur) return;
+    const exprIdx = getExprIndex();
+    const expr = cur.expressions[exprIdx] || cur.expressions[0];
+    const lbl = document.getElementById('mobile-current-label');
+    if (lbl && expr) lbl.innerHTML = `<span class="mono">${pad2(exprIdx + 1)}/${pad2(cur.expressions.length)}</span> · ${esc(expr.topicTag || '')}`;
+    const dr = document.getElementById('mobile-drawer');
+    const db = document.getElementById('toggle-drawer-btn');
+    if (dr) dr.classList.toggle('is-open', state.drawerOpen);
+    if (db) db.textContent = state.drawerOpen ? '목록 닫기 ▲' : '전체 목록 ▼';
+
+    document.querySelectorAll('#chapter-analysis [data-select-expr]').forEach(btn => {
+      btn.classList.toggle('is-active', Number(btn.dataset.selectExpr) === exprIdx);
+      btn.classList.toggle('is-learned', state.learnedExprIds.has(btn.dataset.exprId));
+    });
+    if (shouldScroll) {
+      const chip = document.querySelector('#mobile-rail-scroll .rail-chip.is-active');
+      if (chip && chip.scrollIntoView) chip.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      const side = document.querySelector('#ch1-desktop-sidebar .sidebar-item.is-active');
+      if (side && side.scrollIntoView) side.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  function renderChapter1MainCard() {
+    const mount = document.getElementById('ch1-main-mount');
+    const cur = currentLesson();
+    if (!mount || !cur || !cur.expressions.length) return;
+    const exprIdx = getExprIndex();
+    const expr = cur.expressions[exprIdx] || cur.expressions[0];
+    const sylIds = expr.syllableIds || [];
+    const isLearned = state.learnedExprIds.has(expr.exprId);
+
+    const rootBadges = (expr.coreRootIds || []).map(rid => {
+      const r = DB.coreRoots[rid];
+      return r ? `<span class="badge badge-root"><span class="mm">${esc(r.mm)}</span> ${esc(r.meaning)}</span>` : '';
+    }).join('');
+    const sylTabsHtml = sylIds.map((sid, idx) => {
+      const s = DB.syllables[sid];
+      const ov = getOverride(expr, idx);
+      return `<button type="button" class="syl-btn ${idx === state.sylIndex ? 'is-active' : ''} ${ov ? 'has-override' : ''}" data-select-syl="${idx}"><span class="syl-glyph mm">${esc(s ? s.syl : sid)}</span><span class="syl-sub hideable-pron">${esc(ov ? ov.actualPron : (s ? s.pron : '?'))}</span></button>`;
+    }).join('');
+
+    mount.innerHTML = `
+      <article class="main-card">
+        <div class="card-nav-header">
+          <div class="meta-badges">
+            <span class="badge badge-num mono">${pad2(exprIdx + 1)} / ${pad2(cur.expressions.length)}</span>
+            ${expr.topicTag ? `<span class="badge">${esc(expr.topicTag)}</span>` : ''}
+            ${expr.register ? `<span class="badge badge-reg">${esc(expr.register)}</span>` : ''}
+            ${rootBadges}
+          </div>
+          <div class="stepper-group">
+            <button type="button" class="stepper-btn" id="prev-expr-btn" ${exprIdx === 0 ? 'disabled' : ''}>‹</button>
+            <button type="button" class="stepper-btn" id="next-expr-btn" ${exprIdx === cur.expressions.length - 1 ? 'disabled' : ''}>›</button>
+          </div>
+        </div>
+        <div class="recall-bar">
+          <button type="button" class="recall-chip ${state.maskPron ? 'is-on' : ''}" id="toggle-mask-pron">${state.maskPron ? '발음 가림 ON (탭하여 보기)' : '발음 가리기'}</button>
+          <button type="button" class="recall-chip ${state.maskMeaning ? 'is-on' : ''}" id="toggle-mask-meaning">${state.maskMeaning ? '뜻 가림 ON (탭하여 보기)' : '뜻 가리기'}</button>
+          <button type="button" class="recall-chip ${isLearned ? 'is-done' : ''}" id="toggle-learned-btn">${isLearned ? '✓ 암기 완료' : '○ 암기 체크'}</button>
+        </div>
+        <div class="hero-block">
+          <div class="hero-top-line">
+            <div class="hero-mm-text mm">${esc(expr.mm)}</div>
+            ${renderTtsButtons(expr.mm)}
+          </div>
+          <div class="hero-pron-row">
+            <span class="hero-pron hideable-pron">${esc(expr.pron)}</span>
+            ${expr.ipa ? `<span class="hero-ipa mono hideable-pron">${esc(expr.ipa)}</span>` : ''}
+          </div>
+          <div class="hero-meaning hideable-meaning">${esc(expr.meaning)}</div>
+          ${expr.context ? `<div class="hero-context">${esc(expr.context)}</div>` : ''}
+          ${renderChunks(expr.chunks)}
+          ${expr.contrastiveTip ? `<div class="contrastive-tip"><strong>한국어 대조 팁:</strong> ${esc(expr.contrastiveTip)}</div>` : ''}
+        </div>
+        <div class="syllable-section">
+          <div class="section-label">음절 선택 <span style="font-weight:400;">(빨간 점 = 문맥 음운 변동)</span></div>
+          <div class="syllable-tabs" id="ch1-syl-tabs">${sylTabsHtml}</div>
+          <div class="inspector-tabs" id="ch1-insp-tabs">
+            <button type="button" class="insp-btn ${state.inspectorTab === 'decompose' ? 'is-active' : ''}" data-insp="decompose">음절 기호 분해</button>
+            <button type="button" class="insp-btn ${state.inspectorTab === 'variations' ? 'is-active' : ''}" data-insp="variations">어휘 교체 · 대화 짝</button>
+            <button type="button" class="insp-btn ${state.inspectorTab === 'table' ? 'is-active' : ''}" data-insp="table">전체 음절표</button>
+          </div>
+          <div class="inspector-body" id="ch1-inspector-mount">${buildInspectorHtml(expr)}</div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderChapter1InspectorOnly() {
+    const cur = currentLesson();
+    const expr = cur && cur.expressions[getExprIndex()];
+    if (!expr) return;
+    document.querySelectorAll('#ch1-syl-tabs .syl-btn').forEach(b => b.classList.toggle('is-active', Number(b.dataset.selectSyl) === state.sylIndex));
+    document.querySelectorAll('#ch1-insp-tabs .insp-btn').forEach(b => b.classList.toggle('is-active', b.dataset.insp === state.inspectorTab));
+    const m = document.getElementById('ch1-inspector-mount');
+    if (m) m.innerHTML = buildInspectorHtml(expr);
+  }
+
+  function updateRecallMaskDom() {
+    const g = document.getElementById('ch1-grid');
+    if (g) { g.classList.toggle('mask-pron', state.maskPron); g.classList.toggle('mask-meaning', state.maskMeaning); }
+    const p = document.getElementById('toggle-mask-pron');
+    if (p) { p.classList.toggle('is-on', state.maskPron); p.textContent = state.maskPron ? '발음 가림 ON (탭하여 보기)' : '발음 가리기'; }
+    const m = document.getElementById('toggle-mask-meaning');
+    if (m) { m.classList.toggle('is-on', state.maskMeaning); m.textContent = state.maskMeaning ? '뜻 가림 ON (탭하여 보기)' : '뜻 가리기'; }
+  }
+
+  function renderChapter2() {
+    const panel = document.getElementById('chapter-lab');
+    const cur = currentLesson();
+    const labs = (cur && cur.labSandboxes) || [];
+    if (!labs.length) { panel.innerHTML = `<div class="lab-card">등록된 실험실 데이터가 없습니다.</div>`; return; }
+    const MODE_LABEL = { compare: '문자 결합 비교', builder: '어근 × 어미 조립', contrast: '음운·운모 대조' };
+    const lid = cur.lesson.lessonId;
+
+    panel.innerHTML = labs.map((lab, lIdx) => {
+      const key = `${lid}__${lab.labId || lIdx}`;
+      if (lab.mode === 'builder') {
+        const roots = lab.roots || [];
+        const endings = lab.endings || [];
+        const results = lab.results || {};
+        if (!state.labState[key]) state.labState[key] = { rootId: roots[0] ? roots[0].rootId : '', endingId: endings[0] ? endings[0].endingId : '' };
+        const st = state.labState[key];
+        let res = results[`${st.rootId}__${st.endingId}`];
+        if (!res) {
+          const fb = endings.find(e => results[`${st.rootId}__${e.endingId}`]);
+          if (fb) { st.endingId = fb.endingId; res = results[`${st.rootId}__${st.endingId}`]; }
+        }
+        return `
+          <div class="lab-card">
+            <span class="lab-mode-tag">${esc(MODE_LABEL.builder)}</span>
+            <h2 class="lab-title">${esc(lab.title)}</h2>
+            <p class="lab-desc">${esc(lab.description)}</p>
+            <div class="section-label">1) 핵심 어근 선택</div>
+            <div class="lab-pills">${roots.map(r => `<button type="button" class="lab-pill ${st.rootId === r.rootId ? 'is-active' : ''}" data-lab-key="${esc(key)}" data-builder-root="${esc(r.rootId)}"><span class="mm">${esc(r.mm)}</span> (${esc(r.meaning)})</button>`).join('')}</div>
+            <div class="section-label">2) 어미·표현 결합</div>
+            <div class="lab-pills">${endings.map(e => `<button type="button" class="lab-pill is-ending ${st.endingId === e.endingId ? 'is-active' : ''} ${results[`${st.rootId}__${e.endingId}`] ? '' : 'is-dim'}" data-lab-key="${esc(key)}" data-builder-ending="${esc(e.endingId)}"><span class="mm">${esc(e.mm)}</span> · ${esc(e.role)}</button>`).join('')}</div>
+            <div class="lab-output">
+              ${res ? `<div class="var-head"><div class="lab-out-mm mm">${esc(res.mm)}</div>${renderTtsButtons(res.mm)}</div><div class="lab-out-pron">${esc(res.pron)}</div><div style="font-weight:700;margin-top:4px;">${esc(res.meaning)}</div>${res.note ? `<div class="lab-out-note">${esc(res.note)}</div>` : ''}` : `<div style="color:var(--muted);font-size:0.85rem;">등록되지 않은 조합입니다.</div>`}
+            </div>
+          </div>
+        `;
+      }
+      const opts = lab.options || [];
+      if (state.labState[key] == null) state.labState[key] = 0;
+      const selIdx = state.labState[key];
+      const opt = opts[selIdx] || opts[0];
+      return `
+        <div class="lab-card">
+          <span class="lab-mode-tag">${esc(MODE_LABEL[lab.mode] || lab.mode)}</span>
+          <h2 class="lab-title">${esc(lab.title)}</h2>
+          <p class="lab-desc">${esc(lab.description)}</p>
+          <div class="lab-pills">${opts.map((o, idx) => `<button type="button" class="lab-pill ${idx === selIdx ? 'is-active' : ''}" data-lab-key="${esc(key)}" data-opt-idx="${idx}">${esc(o.label)}</button>`).join('')}</div>
+          ${opt ? `<div class="lab-output"><div class="lab-out-mm mm">${esc(opt.mm)}</div><div class="lab-out-pron">${esc(opt.pron)}</div>${opt.breakdown ? `<div class="lab-out-break mm">${esc(opt.breakdown)}</div>` : ''}${opt.note ? `<div class="lab-out-note">${esc(opt.note)}</div>` : ''}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderChapter3() {
+    const panel = document.getElementById('chapter-symbols');
+    const cur = currentLesson();
+    const multi = DB.lessons.length > 1;
+    const scopeHtml = multi ? `<div style="display:flex;gap:6px;"><button type="button" class="filter-btn ${state.dictScope === 'lesson' ? 'is-active' : ''}" data-dict-scope="lesson">현재 레슨</button><button type="button" class="filter-btn ${state.dictScope === 'all' ? 'is-active' : ''}" data-dict-scope="all">전체 누적</button></div>` : '';
+    const tabBar = `<div class="sub-toolbar"><div style="display:flex;gap:6px;"><button type="button" class="filter-btn ${state.dictTab === 'symbols' ? 'is-active' : ''}" data-dict-tab="symbols">핵심 기호표</button><button type="button" class="filter-btn ${state.dictTab === 'roots' ? 'is-active' : ''}" data-dict-tab="roots">핵심 어근 사전</button></div>${scopeHtml}</div>`;
+
+    if (state.dictTab === 'roots') {
+      const ids = (multi && state.dictScope === 'lesson' && cur) ? cur.coreRootIds : Object.keys(DB.coreRoots);
+      const list = ids.map(id => DB.coreRoots[id]).filter(Boolean);
+      panel.innerHTML = `${tabBar}<div class="symbols-card"><div class="table-wrap"><table class="data-table"><thead><tr><th>어근</th><th>발음 / IPA</th><th>뜻</th><th>품사</th><th>듣기</th></tr></thead><tbody>${list.length ? list.map(r => `<tr><td class="mm" style="font-size:1.3rem;font-weight:700;">${esc(r.mm)}</td><td><strong>${esc(r.pron)}</strong> <span class="mono" style="font-size:0.78rem;color:var(--muted);">${esc(r.ipa || '')}</span></td><td style="font-weight:600;">${esc(r.meaning)}</td><td><span class="badge">${esc(r.pos || '')}</span></td><td>${renderTtsButtons(r.mm)}</td></tr>`).join('') : `<tr><td colspan="5" style="color:var(--muted);">어근 없음</td></tr>`}</tbody></table></div></div>`;
+      return;
+    }
+
+    const symIds = (multi && state.dictScope === 'lesson' && cur) ? cur.symbolIds : Object.keys(DB.symbols);
+    const symList = symIds.map(id => DB.symbols[id]).filter(Boolean);
+    const cats = ['전체', ...Array.from(new Set(symList.map(s => s.category).filter(Boolean)))];
+    if (!cats.includes(state.symbolFilter)) state.symbolFilter = '전체';
+    const filtered = state.symbolFilter === '전체' ? symList : symList.filter(s => s.category === state.symbolFilter);
+
+    panel.innerHTML = `${tabBar}<div class="filter-bar">${cats.map(c => `<button type="button" class="filter-btn ${state.symbolFilter === c ? 'is-active' : ''}" data-sym-cat="${esc(c)}">${esc(c)}</button>`).join('')}</div><div class="symbols-card"><div class="table-wrap"><table class="data-table"><thead><tr><th>기호</th><th>명칭</th><th>분류</th><th>발음 / 역할</th><th>예시</th></tr></thead><tbody>${filtered.length ? filtered.map(s => `<tr><td class="mm" style="font-size:1.4rem;font-weight:700;text-align:center;">${esc(s.glyph)}</td><td style="font-weight:600;">${esc(s.name)}</td><td><span class="badge">${esc(s.category)}</span></td><td>${esc(s.role)}</td><td class="mm">${esc(s.example)}</td></tr>`).join('') : `<tr><td colspan="5" style="color:var(--muted);">기호 없음</td></tr>`}</tbody></table></div></div>`;
+  }
+
+  function renderChapter4() {
+    const panel = document.getElementById('chapter-quiz');
+    const deck = state.quizDeck || [];
+    let ans = 0, cor = 0;
+    deck.forEach(it => { if (state.quizAnswers[it.key] !== undefined) { ans++; if (state.quizAnswers[it.key] === it.answerIndex) cor++; } });
+    const pct = ans ? Math.round((cor / ans) * 100) : 0;
+    const multi = DB.lessons.length > 1;
+    const scopeBtns = multi ? `<div style="display:flex;gap:6px;"><button type="button" class="filter-btn ${state.quizScope === 'lesson' ? 'is-active' : ''}" data-quiz-scope="lesson">현재 레슨</button><button type="button" class="filter-btn ${state.quizScope === 'all' ? 'is-active' : ''}" data-quiz-scope="all">전체 랜덤 10문항</button></div>` : '';
+    const bar = `<div class="quiz-toolbar"><div class="quiz-score mono">풀이 ${ans}/${deck.length} · 정답 ${cor}개 (${pct}%)</div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">${scopeBtns}<button type="button" class="drawer-toggle-btn" id="reset-quiz-btn">↻ 다시 풀기 (보기 섞기)</button></div></div>`;
+    if (!deck.length) { panel.innerHTML = bar + `<div class="quiz-card">복습 퀴즈가 없습니다.</div>`; return; }
+
+    panel.innerHTML = bar + deck.map((it, qIdx) => {
+      const q = it.q;
+      const picked = state.quizAnswers[it.key];
+      const answered = picked !== undefined;
+      const optsHtml = it.options.map((o, oIdx) => {
+        let cls = '';
+        if (answered) { if (oIdx === it.answerIndex) cls = 'is-correct'; else if (oIdx === picked) cls = 'is-wrong'; }
+        return `<button type="button" class="quiz-opt mm ${cls}" data-quiz-key="${esc(it.key)}" data-opt="${oIdx}">${oIdx + 1}. ${esc(o)}</button>`;
+      }).join('');
+      const tl = DB.lessons[it.lessonIndex];
+      const relIdx = (q.relatedExprId && tl) ? tl.expressions.findIndex(e => e.exprId === q.relatedExprId) : -1;
+      return `
+        <div class="quiz-card">
+          <div class="quiz-head"><span class="badge badge-num mono">${multi && state.quizScope === 'all' ? `L${pad2(it.lessonNum)} · ` : ''}Q${pad2(qIdx + 1)}</span><span class="badge badge-reg">${esc(QUIZ_TYPE_LABEL[q.type] || q.type || '퀴즈')}</span></div>
+          <div class="quiz-q mm">${esc(q.question)}</div>
+          <div class="quiz-options">${optsHtml}</div>
+          <div class="quiz-exp ${answered ? 'is-visible' : ''}">
+            <div style="font-weight:700;margin-bottom:4px;color:${picked === it.answerIndex ? 'var(--moss)' : 'var(--terra)'};">${picked === it.answerIndex ? '정답입니다.' : `오답입니다. 정답은 ${it.answerIndex + 1}번입니다.`}</div>
+            <div class="mm">${esc(q.explanation)}</div>
+            ${relIdx >= 0 ? `<button type="button" class="jump-link-btn" data-jump-lesson="${it.lessonIndex}" data-jump-expr="${relIdx}">관련 문장(${pad2(relIdx + 1)}번) 복습하기 →</button>` : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderAllForCurrentLesson() {
+    document.getElementById('boot-banner').innerHTML = '';
+    document.getElementById('chapter-nav').style.display = 'flex';
+    document.getElementById('app-main').style.display = 'block';
+    renderHeader();
+    mountChapter1Shell();
+    renderChapter2();
+    renderChapter3();
+    prepareQuizDeck(false);
+    renderChapter4();
+  }
+
+  /* Boot: fetch ./lessons/index.json and load all lesson JSON files */
+  async function bootApp() {
+    const banner = document.getElementById('boot-banner');
+    banner.innerHTML = `<div class="state-banner"><h2>레슨 데이터를 불러오는 중...</h2><p><code>./lessons/index.json</code>을 확인하고 있습니다.</p></div>`;
+    try {
+      const idxResp = await fetch('./lessons/index.json', { cache: 'no-cache' });
+      if (!idxResp.ok) throw new Error(`lessons/index.json 로드 실패 (HTTP ${idxResp.status})`);
+      const files = await idxResp.json();
+      if (!Array.isArray(files) || !files.length) throw new Error('lessons/index.json에 등록된 레슨 파일이 없습니다.');
+      DB.lessonFiles = files.slice();
+
+      const results = await Promise.all(files.map(async fname => {
+        const r = await fetch('./lessons/' + fname, { cache: 'no-cache' });
+        if (!r.ok) throw new Error(`lessons/${fname} 로드 실패 (HTTP ${r.status})`);
+        return { fname, raw: await r.json() };
+      }));
+
+      results.forEach(({ fname, raw }) => {
+        const { normalized, dupErrors } = normalizeLessonInput(raw);
+        if (normalized && !dupErrors.length) addLessonToDB(normalized, fname);
+      });
+
+      if (!DB.lessons.length) throw new Error('유효한 레슨 데이터가 없습니다.');
+
+      const savedIdx = DB.lessons.findIndex(l => l.lesson.lessonId === saved.lessonId);
+      state.lessonIndex = savedIdx >= 0 ? savedIdx : (DB.lessons.length - 1);
+      renderAllForCurrentLesson();
+    } catch (err) {
+      const isFileProto = location.protocol === 'file:';
+      banner.innerHTML = `
+        <div class="state-banner">
+          <h2>${isFileProto ? '로컬 파일(file://)로 열렸습니다' : '레슨 데이터를 불러오지 못했습니다'}</h2>
+          <p>${isFileProto
+            ? '브라우저 보안 정책상 <code>index.html</code>을 PC에서 더블클릭하면 <code>lessons/*.json</code> 자동 로딩이 차단됩니다. <strong>GitHub Pages에 업로드</strong>하면 바로 자동 실행되며, 지금 로컬에서 시험해 보려면 아래 버튼으로 <code>lessons/l01.json</code>을 직접 선택해 열 수 있습니다.'
+            : esc(err.message)}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <label class="tool-btn tool-btn-primary" style="display:inline-flex;align-items:center;">
+              로컬 JSON 파일 직접 열어보기
+              <input type="file" id="fallback-local-json" accept=".json" multiple style="display:none;">
+            </label>
+            <button type="button" class="tool-btn" id="retry-boot-btn">다시 시도</button>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  /* Event Delegation */
+  document.addEventListener('change', e => {
+    if (e.target && e.target.id === 'lesson-switcher') {
+      state.lessonIndex = Number(e.target.value) || 0;
+      state.sylIndex = 0;
+      state.drawerOpen = false;
+      persistSaved();
+      renderAllForCurrentLesson();
+      return;
+    }
+    if (e.target && e.target.id === 'fallback-local-json') {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      Promise.all(files.map(f => f.text().then(t => ({ fname: f.name, raw: JSON.parse(sanitizeRawJson(t)) }))))
+        .then(items => {
+          items.forEach(({ fname, raw }) => {
+            const { normalized } = normalizeLessonInput(raw);
+            if (normalized) {
+              addLessonToDB(normalized, fname);
+              if (!DB.lessonFiles.includes(fname)) DB.lessonFiles.push(fname);
+            }
+          });
+          if (DB.lessons.length) { state.lessonIndex = 0; renderAllForCurrentLesson(); }
+        })
+        .catch(err => alert('JSON 로드 오류: ' + err.message));
+    }
+  });
+
+  document.addEventListener('click', async e => {
+    if (e.target.closest('#retry-boot-btn')) { bootApp(); return; }
+    if (e.target.closest('#open-modal-btn')) { document.getElementById('tools-modal').classList.add('is-open'); return; }
+    if (e.target.closest('#close-modal-btn') || e.target.id === 'tools-modal') {
+      document.getElementById('tools-modal').classList.remove('is-open');
+      return;
+    }
+
+    if (e.target.closest('#copy-aistudio-prompt-btn')) {
+      const { md, nextNum } = buildCurriculumIndexMd();
+      const text =
+        `아래 커리큘럼 인덱스를 참고해 **레슨 ${nextNum} (lessonId: "l${nextNum}")** JSON을 v16 스키마에 맞춰 생성해 주세요.\n` +
+        `- 이번 레슨 주제: [여기에 원하는 상황/주제 입력, 예: 식당 주문과 계산]\n` +
+        `- 기존 표현과 중복되지 않게 작성하고, 기등록 음절/기호 ID를 계승하며 ID 충돌(동일 ID·다른 글리프)을 피하세요.\n\n---\n\n` + md;
+      try { await navigator.clipboard.writeText(text); showToast(`L${pad2(nextNum)} 생성용 AI Studio 프롬프트를 복사했습니다!`); }
+      catch (err) { showToast('복사에 실패했습니다. MD 저장 버튼을 이용해 주세요.'); }
+      return;
+    }
+
+    if (e.target.closest('#copy-index-md-btn')) {
+      const { md } = buildCurriculumIndexMd();
+      try { await navigator.clipboard.writeText(md); showToast('CURRICULUM_INDEX를 복사했습니다!'); }
+      catch (err) { showToast('복사에 실패했습니다.'); }
+      return;
+    }
+
+    if (e.target.closest('#dl-index-md-btn')) {
+      const { md, rangeTag } = buildCurriculumIndexMd();
+      downloadFile(`CURRICULUM_INDEX_${rangeTag.replace('~', '-')}.md`, md, 'text/markdown;charset=utf-8');
+      return;
+    }
+
+    if (e.target.closest('#run-validate-btn')) {
+      const raw = document.getElementById('validator-input').value;
+      const reportEl = document.getElementById('validator-report');
+      const dlLessonBtn = document.getElementById('dl-new-lesson-btn');
+      const dlIdxBtn = document.getElementById('dl-updated-manifest-btn');
+      const prevBtn = document.getElementById('preview-temp-lesson-btn');
+      validatedPending = null;
+      dlLessonBtn.disabled = dlIdxBtn.disabled = prevBtn.disabled = true;
+
+      let parsed;
+      try { parsed = JSON.parse(sanitizeRawJson(raw)); }
+      catch (err) {
+        reportEl.innerHTML = `<li class="report-item err"><strong>[문법 오류]</strong> ${esc(err.message)}</li>`;
+        return;
+      }
+      const { normalized, dupErrors } = normalizeLessonInput(parsed);
+      const { errors, warnings } = validateAgainstDB(normalized, dupErrors);
+      const items = [];
+      errors.forEach(m => items.push(`<li class="report-item err"><strong>[오류]</strong> ${esc(m)}</li>`));
+      warnings.forEach(m => items.push(`<li class="report-item warn"><strong>[경고]</strong> ${esc(m)}</li>`));
+
+      if (errors.length === 0) {
+        const fname = `l${pad2(normalized.lesson.lessonNumber || (DB.lessons.length + 1))}.json`;
+        const nextFiles = DB.lessonFiles.includes(fname) ? DB.lessonFiles.slice() : [...DB.lessonFiles, fname];
+        validatedPending = {
+          fname,
+          rawText: JSON.stringify(parsed, null, 2),
+          indexJsonText: JSON.stringify(nextFiles, null, 2),
+          normalized
+        };
+        items.push(`<li class="report-item ok"><strong>[검증 통과]</strong> GitHub <code>lessons/</code> 폴더에 <strong>${esc(fname)}</strong>과 갱신된 <strong>index.json</strong>을 올리면 완료됩니다!</li>`);
+        dlLessonBtn.textContent = `${fname} 다운로드`;
+        dlLessonBtn.disabled = dlIdxBtn.disabled = prevBtn.disabled = false;
+      }
+      reportEl.innerHTML = items.join('');
+      return;
+    }
+
+    if (e.target.closest('#dl-new-lesson-btn') && validatedPending) {
+      downloadFile(validatedPending.fname, validatedPending.rawText, 'application/json;charset=utf-8');
+      return;
+    }
+    if (e.target.closest('#dl-updated-manifest-btn') && validatedPending) {
+      downloadFile('index.json', validatedPending.indexJsonText, 'application/json;charset=utf-8');
+      return;
+    }
+    if (e.target.closest('#preview-temp-lesson-btn') && validatedPending) {
+      addLessonToDB(validatedPending.normalized, validatedPending.fname);
+      if (!DB.lessonFiles.includes(validatedPending.fname)) DB.lessonFiles.push(validatedPending.fname);
+      state.lessonIndex = DB.lessons.findIndex(l => l.lesson.lessonId === validatedPending.normalized.lesson.lessonId);
+      document.getElementById('tools-modal').classList.remove('is-open');
+      renderAllForCurrentLesson();
+      showToast(`${validatedPending.fname}을 임시 미리보기 중입니다. 영구 반영은 GitHub에 업로드하세요.`);
+      return;
+    }
+
+    const speakBtn = e.target.closest('[data-speak]');
+    if (speakBtn) { speakBurmese(speakBtn.dataset.speak); return; }
+
+    const chBtn = e.target.closest('.nav-chapter-btn');
+    if (chBtn) { switchChapter(chBtn.dataset.chapter); return; }
+
+    const selExpr = e.target.closest('[data-select-expr]');
+    if (selExpr) {
+      setExprIndex(Number(selExpr.dataset.selectExpr));
+      state.drawerOpen = false;
+      renderChapter1MainCard();
+      syncChapter1NavState(true);
+      return;
+    }
+    if (e.target.closest('#toggle-drawer-btn')) { state.drawerOpen = !state.drawerOpen; syncChapter1NavState(false); return; }
+    if (e.target.closest('#prev-expr-btn')) {
+      const idx = getExprIndex();
+      if (idx > 0) { setExprIndex(idx - 1); renderChapter1MainCard(); syncChapter1NavState(true); }
+      return;
+    }
+    if (e.target.closest('#next-expr-btn')) {
+      const cur = currentLesson(); const idx = getExprIndex();
+      if (cur && idx < cur.expressions.length - 1) { setExprIndex(idx + 1); renderChapter1MainCard(); syncChapter1NavState(true); }
+      return;
+    }
+    if (e.target.closest('#toggle-mask-pron')) { state.maskPron = !state.maskPron; persistSaved(); updateRecallMaskDom(); return; }
+    if (e.target.closest('#toggle-mask-meaning')) { state.maskMeaning = !state.maskMeaning; persistSaved(); updateRecallMaskDom(); return; }
+    if (e.target.closest('#toggle-learned-btn')) {
+      const cur = currentLesson(); const expr = cur && cur.expressions[getExprIndex()];
+      if (expr) {
+        if (state.learnedExprIds.has(expr.exprId)) state.learnedExprIds.delete(expr.exprId);
+        else state.learnedExprIds.add(expr.exprId);
+        persistSaved();
+        const btn = document.getElementById('toggle-learned-btn');
+        const done = state.learnedExprIds.has(expr.exprId);
+        if (btn) { btn.classList.toggle('is-done', done); btn.textContent = done ? '✓ 암기 완료' : '○ 암기 체크'; }
+        syncChapter1NavState(false);
+        updateProgressBadge();
+      }
+      return;
+    }
+
+    const selSyl = e.target.closest('[data-select-syl]');
+    if (selSyl) { state.sylIndex = Number(selSyl.dataset.selectSyl); state.inspectorTab = 'decompose'; renderChapter1InspectorOnly(); return; }
+    const inspBtn = e.target.closest('[data-insp]');
+    if (inspBtn) { state.inspectorTab = inspBtn.dataset.insp; renderChapter1InspectorOnly(); return; }
+    const jumpSyl = e.target.closest('[data-jump-syl]');
+    if (jumpSyl) { state.sylIndex = Number(jumpSyl.dataset.jumpSyl); state.inspectorTab = 'decompose'; renderChapter1InspectorOnly(); return; }
+
+    const peekEl = e.target.closest('.hideable-pron, .hideable-meaning');
+    if (peekEl) {
+      if ((peekEl.classList.contains('hideable-pron') && state.maskPron) || (peekEl.classList.contains('hideable-meaning') && state.maskMeaning)) {
+        peekEl.classList.toggle('is-peeked');
+        return;
+      }
+    }
+
+    const labOpt = e.target.closest('[data-lab-key][data-opt-idx]');
+    if (labOpt) { state.labState[labOpt.dataset.labKey] = Number(labOpt.dataset.optIdx); renderChapter2(); return; }
+    const bRoot = e.target.closest('[data-lab-key][data-builder-root]');
+    if (bRoot) { state.labState[bRoot.dataset.labKey].rootId = bRoot.dataset.builderRoot; renderChapter2(); return; }
+    const bEnd = e.target.closest('[data-lab-key][data-builder-ending]');
+    if (bEnd) { state.labState[bEnd.dataset.labKey].endingId = bEnd.dataset.builderEnding; renderChapter2(); return; }
+
+    const dTab = e.target.closest('[data-dict-tab]');
+    if (dTab) { state.dictTab = dTab.dataset.dictTab; renderChapter3(); return; }
+    const dScope = e.target.closest('[data-dict-scope]');
+    if (dScope) { state.dictScope = dScope.dataset.dictScope; renderChapter3(); return; }
+    const sCat = e.target.closest('[data-sym-cat]');
+    if (sCat) { state.symbolFilter = sCat.dataset.symCat; renderChapter3(); return; }
+
+    const qScope = e.target.closest('[data-quiz-scope]');
+    if (qScope) { state.quizScope = qScope.dataset.quizScope; prepareQuizDeck(false); renderChapter4(); return; }
+    if (e.target.closest('#reset-quiz-btn')) { prepareQuizDeck(true); renderChapter4(); showToast('퀴즈를 초기화하고 보기를 다시 섞었습니다.'); return; }
+    const qOpt = e.target.closest('[data-quiz-key][data-opt]');
+    if (qOpt) { state.quizAnswers[qOpt.dataset.quizKey] = Number(qOpt.dataset.opt); persistSaved(); renderChapter4(); return; }
+
+    const jumpExpr = e.target.closest('[data-jump-expr]');
+    if (jumpExpr) {
+      const lIdx = Number(jumpExpr.dataset.jumpLesson);
+      const eIdx = Number(jumpExpr.dataset.jumpExpr);
+      if (!Number.isNaN(lIdx) && lIdx !== state.lessonIndex) {
+        state.lessonIndex = lIdx; renderHeader(); mountChapter1Shell(); renderChapter2(); renderChapter3();
+      }
+      setExprIndex(eIdx); renderChapter1MainCard(); syncChapter1NavState(true); switchChapter('chapter-analysis');
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    if (state.chapter !== 'chapter-analysis' || !currentLesson()) return;
+    const cur = currentLesson();
+    if (e.key === 'ArrowLeft') {
+      const idx = getExprIndex();
+      if (idx > 0) { setExprIndex(idx - 1); renderChapter1MainCard(); syncChapter1NavState(true); }
+    } else if (e.key === 'ArrowRight') {
+      const idx = getExprIndex();
+      if (idx < cur.expressions.length - 1) { setExprIndex(idx + 1); renderChapter1MainCard(); syncChapter1NavState(true); }
+    } else if (e.key === 'p' || e.key === 'P') {
+      state.maskPron = !state.maskPron; persistSaved(); updateRecallMaskDom();
+    } else if (e.key === 'm' || e.key === 'M') {
+      state.maskMeaning = !state.maskMeaning; persistSaved(); updateRecallMaskDom();
+    }
+  });
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+
+  bootApp();
+})();
+</script>
+</body>
+</html>

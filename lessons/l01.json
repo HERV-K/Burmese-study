@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": "16.0",
+  "lesson": {
+    "lessonId": "l1",
+    "lessonNumber": 1,
+    "title": "첫 만남과 기본 인사",
+    "topic": "인사·안부·자기소개",
+    "summary": "핵심 어근 'နေ(지내다)', 'ကောင်း(좋다)', 'တွေ့(만나다)'를 중심으로 첫 만남 인사와 기본 예절 표현을 익힙니다.",
+    "recycledFromPrev": []
+  },
+  "coreRoots": [
+    {
+      "id": "root-ne",
+      "mm": "နေ",
+      "pron": "네",
+      "ipa": "[nè]",
+      "meaning": "지내다 / 살다",
+      "pos": "동사 어근"
+    },
+    {
+      "id": "root-kaung",
+      "mm": "ကောင်း",
+      "pron": "까웅",
+      "ipa": "[káuɴ]",
+      "meaning": "좋다 / 괜찮다",
+      "pos": "형용사 어근"
+    },
+    {
+      "id": "root-twe",
+      "mm": "တွေ့",
+      "pron": "뛔",
+      "ipa": "[twḛ]",
+      "meaning": "만나다",
+      "pos": "동사 어근"
+    }
+  ],
+  "syllables": [
+    {
+      "id": "syl-min",
+      "syl": "မင်",
+      "pron": "민",
+      "ipa": "[mɪ̀ɴ]",
+      "tone": "low",
+      "structure": "မ (마) + င် (아삿 비음 운모 /ɪɴ/)",
+      "rule": "자음 မ 뒤에 င와 아삿(်)이 결합한 င်이 붙어 비음 운모 ‘민’ 소리를 냅니다. ‘မင်္ဂလာ’에서는 표기상 받침 င်이 다음 자음 ဂ 위로 올라가는 킨지(င်္) 형태로 합쳐집니다.",
+      "slots": { "top": "—", "left": "—", "center": "မ", "right": "င်", "bottom": "—" },
+      "parts": [
+        { "glyph": "မ", "name": "자음 마 (/m/)", "role": "base" },
+        { "glyph": "င်", "name": "아삿 비음 운모 (/ɪɴ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-ga",
+      "syl": "ဂ",
+      "pron": "가",
+      "ipa": "[ɡa̰]",
+      "tone": "creaky",
+      "structure": "ဂ (유성 자음 가 + 내재 모음 아)",
+      "rule": "유성음 ဂ의 기본 음가는 ‘가’이지만, 복합어 중간에서는 약음절화되어 ‘거(/ɡə/)’로 가볍게 발음됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "ဂ", "right": "—", "bottom": "—" },
+      "parts": [
+        { "glyph": "ဂ", "name": "자음 가 (/ɡ/)", "role": "base" }
+      ]
+    },
+    {
+      "id": "syl-la",
+      "syl": "လာ",
+      "pron": "라",
+      "ipa": "[là]",
+      "tone": "low",
+      "structure": "လ (라) + ာ (모음 아)",
+      "rule": "자음 လ 오른쪽에 모음 ာ가 붙어 길고 낮은 저성 ‘라’를 만듭니다.",
+      "slots": { "top": "—", "left": "—", "center": "လ", "right": "ာ", "bottom": "—" },
+      "parts": [
+        { "glyph": "လ", "name": "자음 라 (/l/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-pa",
+      "syl": "ပါ",
+      "pron": "빠",
+      "ipa": "[pà]",
+      "tone": "low",
+      "structure": "ပ (빠) + ာ (모음 아)",
+      "rule": "단독 기본 발음은 무성 무기음 ‘빠(/pà/)’이지만, 모음이나 비음 뒤 정중 어미로 쓰일 때 유성음화되어 ‘바(/bà/)’로 발음됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "ပ", "right": "ာ", "bottom": "—" },
+      "parts": [
+        { "glyph": "ပ", "name": "자음 빠 (/p/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-ne",
+      "syl": "နေ",
+      "pron": "네",
+      "ipa": "[nè]",
+      "tone": "low",
+      "structure": "ေ (모음 에) + န (나)",
+      "rule": "모음 ေ가 자음 န의 왼쪽에 먼저 배치되어 저성 ‘네’ 소리를 냅니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "န", "right": "—", "bottom": "—" },
+      "parts": [
+        { "glyph": "န", "name": "자음 나 (/n/)", "role": "base" },
+        { "glyph": "ေ", "name": "모음 에 (/e/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-kaung",
+      "syl": "ကောင်း",
+      "pron": "까웅",
+      "ipa": "[káuɴ]",
+      "tone": "high",
+      "structure": "ေ + က + ာ + င် + း (복합모음·비음 운모 + 고성)",
+      "rule": "좌측 ေ와 우측 ာ가 결합하고 비음 운모 င်과 고성 기호 း가 더해져 ‘까웅’으로 발음됩니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "က", "right": "ာင်း", "bottom": "—" },
+      "parts": [
+        { "glyph": "က", "name": "자음 까 (/k/)", "role": "base" },
+        { "glyph": "ော", "name": "복합모음 (/ɔ/, 운모 결합 시 /au/)", "role": "vowel" },
+        { "glyph": "င်", "name": "아삿 비음 운모 (/ɴ/)", "role": "coda" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-la-2",
+      "syl": "လား",
+      "pron": "라",
+      "ipa": "[lá]",
+      "tone": "high",
+      "structure": "လ (라) + ာ (모음 아) + း (고성 기호)",
+      "rule": "‘လာ’에 고성 기호 း가 붙어 높게 발음되며, 예/아니오 의문 종결어미로 쓰입니다.",
+      "slots": { "top": "—", "left": "—", "center": "လ", "right": "ား", "bottom": "—" },
+      "parts": [
+        { "glyph": "လ", "name": "자음 라 (/l/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-te",
+      "syl": "တယ်",
+      "pron": "떼",
+      "ipa": "[tɛ̀]",
+      "tone": "low",
+      "structure": "တ (따) + ယ် (아삿 운모 /ɛ/)",
+      "rule": "자음 တ 뒤에 아삿 운모 ယ်이 결합해 ‘떼’로 읽으며, 모음 뒤 어미로 쓰이면 유성음화되어 ‘데(/dɛ̀/)’가 됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "တ", "right": "ယ်", "bottom": "—" },
+      "parts": [
+        { "glyph": "တ", "name": "자음 따 (/t/)", "role": "base" },
+        { "glyph": "ယ်", "name": "아삿 운모 (/ɛ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-kye",
+      "syl": "ကျေး",
+      "pron": "쪠",
+      "ipa": "[tɕé]",
+      "tone": "high",
+      "structure": "ေ + က + ျ (야삔) + း (고성 기호)",
+      "rule": "자음 က에 중간자음 ျ(야삔)가 붙으면 구개음화되어 /tɕ/ 소리가 나고, 모음 ေ와 고성 း가 결합합니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "က", "right": "ျး", "bottom": "—" },
+      "parts": [
+        { "glyph": "က", "name": "자음 까 (/k/)", "role": "base" },
+        { "glyph": "ျ", "name": "중간자음 야삔 (/j/ 구개음화)", "role": "medial" },
+        { "glyph": "ေ", "name": "모음 에 (/e/)", "role": "vowel" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-zu",
+      "syl": "ဇူး",
+      "pron": "주",
+      "ipa": "[zú]",
+      "tone": "high",
+      "structure": "ဇ (자) + ူ (장모음 우) + း (고성 기호)",
+      "rule": "자음 ဇ 아래에 긴 모음 ူ가 붙고 오른쪽에 고성 기호 း가 결합해 높은 ‘주’ 소리를 냅니다.",
+      "slots": { "top": "—", "left": "—", "center": "ဇ", "right": "း", "bottom": "ူ" },
+      "parts": [
+        { "glyph": "ဇ", "name": "자음 자 (/z/)", "role": "base" },
+        { "glyph": "ူ", "name": "모음 우 (/u/)", "role": "vowel" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-tin",
+      "syl": "တင်",
+      "pron": "띤",
+      "ipa": "[tɪ̀ɴ]",
+      "tone": "low",
+      "structure": "တ (따) + င် (아삿 비음 운모 /ɪɴ/)",
+      "rule": "자음 တ 뒤에 င်이 붙어 파열 없이 코울림으로 끝나는 비음 운모 ‘띤’이 됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "တ", "right": "င်", "bottom": "—" },
+      "parts": [
+        { "glyph": "တ", "name": "자음 따 (/t/)", "role": "base" },
+        { "glyph": "င်", "name": "아삿 비음 운모 (/ɪɴ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-ya",
+      "syl": "ရ",
+      "pron": "야",
+      "ipa": "[ja̰]",
+      "tone": "creaky",
+      "structure": "ရ (자음 야 + 내재 모음 아)",
+      "rule": "자음 단독 음절로 삐걱임성(creaky)을 동반한 짧은 ‘야’로 발음됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "ရ", "right": "—", "bottom": "—" },
+      "parts": [
+        { "glyph": "ရ", "name": "자음 야 (/j/)", "role": "base" }
+      ]
+    },
+    {
+      "id": "syl-taung",
+      "syl": "တောင်း",
+      "pron": "따웅",
+      "ipa": "[táuɴ]",
+      "tone": "high",
+      "structure": "ေ + တ + ာ + င် + း",
+      "rule": "자음 တ에 복합모음 ော, 비음 운모 င်, 고성 기호 း가 결합해 ‘따웅’으로 발음됩니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "တ", "right": "ာင်း", "bottom": "—" },
+      "parts": [
+        { "glyph": "တ", "name": "자음 따 (/t/)", "role": "base" },
+        { "glyph": "ော", "name": "복합모음 (/au/)", "role": "vowel" },
+        { "glyph": "င်", "name": "아삿 비음 운모 (/ɴ/)", "role": "coda" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-pan",
+      "syl": "ပန်",
+      "pron": "빤",
+      "ipa": "[pàɴ]",
+      "tone": "low",
+      "structure": "ပ (빠) + န် (아삿 비음 운모 /àɴ/)",
+      "rule": "자음 ပ 뒤에 န်이 붙어 비음 운모 ‘빤’이 되며, 복합어 모음 뒤에서는 ‘반(/bàɴ/)’으로 유성음화됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "ပ", "right": "န်", "bottom": "—" },
+      "parts": [
+        { "glyph": "ပ", "name": "자음 빠 (/p/)", "role": "base" },
+        { "glyph": "န်", "name": "아삿 비음 운모 (/ɴ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-na",
+      "syl": "နာ",
+      "pron": "나",
+      "ipa": "[nà]",
+      "tone": "low",
+      "structure": "န (나) + ာ (모음 아)",
+      "rule": "자음 န 오른쪽에 모음 ာ가 결합해 길고 낮은 ‘나’ 소리를 냅니다.",
+      "slots": { "top": "—", "left": "—", "center": "န", "right": "ာ", "bottom": "—" },
+      "parts": [
+        { "glyph": "န", "name": "자음 나 (/n/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-myi",
+      "syl": "မည်",
+      "pron": "미",
+      "ipa": "[mjì]",
+      "tone": "low",
+      "structure": "မ (마) + ည် (아삿 운모)",
+      "rule": "문어 기본 발음은 ‘미(/mjì/)’이지만, ‘နာမည်(이름)’ 같은 구어 명사에서는 ‘메(/mɛ̀/)’로 변이합니다.",
+      "slots": { "top": "—", "left": "—", "center": "မ", "right": "ည်", "bottom": "—" },
+      "parts": [
+        { "glyph": "မ", "name": "자음 마 (/m/)", "role": "base" },
+        { "glyph": "ည်", "name": "아삿 운모 (/ì/ 또는 /ɛ̀/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-be",
+      "syl": "ဘယ်",
+      "pron": "베",
+      "ipa": "[bɛ̀]",
+      "tone": "low",
+      "structure": "ဘ (바) + ယ် (아삿 운모 /ɛ/)",
+      "rule": "자음 ဘ 뒤에 ယ와 아삿(်)이 결합한 ယ်이 붙으면 모음이 /ɛ/(에)로 변이합니다.",
+      "slots": { "top": "—", "left": "—", "center": "ဘ", "right": "ယ်", "bottom": "—" },
+      "parts": [
+        { "glyph": "ဘ", "name": "자음 바 (/b/)", "role": "base" },
+        { "glyph": "ယ်", "name": "아삿 운모 (/ɛ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-lo",
+      "syl": "လို",
+      "pron": "로",
+      "ipa": "[lò]",
+      "tone": "low",
+      "structure": "လ (라) + ို (복합모음 오)",
+      "rule": "자음 위(ိ)와 아래(ု) 모음 기호가 함께 붙어 저성 ‘로(/lò/)’ 소리를 냅니다.",
+      "slots": { "top": "ိ", "left": "—", "center": "လ", "right": "—", "bottom": "ု" },
+      "parts": [
+        { "glyph": "လ", "name": "자음 라 (/l/)", "role": "base" },
+        { "glyph": "ို", "name": "복합모음 오 (/o/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-khaw",
+      "syl": "ခေါ်",
+      "pron": "커",
+      "ipa": "[kʰɔ̀]",
+      "tone": "low",
+      "structure": "ေ + ခ + ာ + ် (아삿 운모)",
+      "rule": "거센소리 ခ에 복합모음 ော와 아삿(်)이 결합하면 길고 낮은 ‘커(/kʰɔ̀/)’로 발음됩니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "ခ", "right": "ာ်", "bottom": "—" },
+      "parts": [
+        { "glyph": "ခ", "name": "자음 카 (/kʰ/)", "role": "base" },
+        { "glyph": "ော", "name": "복합모음 (/ɔ/)", "role": "vowel" },
+        { "glyph": "်", "name": "아삿 (Asat)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-le",
+      "syl": "လဲ",
+      "pron": "레",
+      "ipa": "[lɛ́]",
+      "tone": "high",
+      "structure": "လ (라) + ဲ (고성 모음 에)",
+      "rule": "자음 위에 ဲ가 붙어 높은 ‘레’ 소리를 내며, 의문사가 있는 문장의 의문 종결어미로 쓰입니다.",
+      "slots": { "top": "ဲ", "left": "—", "center": "လ", "right": "—", "bottom": "—" },
+      "parts": [
+        { "glyph": "လ", "name": "자음 라 (/l/)", "role": "base" },
+        { "glyph": "ဲ", "name": "고성 모음 에 (/ɛ́/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-twe",
+      "syl": "တွေ့",
+      "pron": "뛔",
+      "ipa": "[twḛ]",
+      "tone": "creaky",
+      "structure": "ေ + တ + ွ (와쒜) + ့ (삐걱임성 기호)",
+      "rule": "자음 တ 아래에 중간자음 ွ(/w/)가 붙고 왼쪽 모음 ေ와 오른쪽 아래 점 ့가 결합해 짧은 ‘뛔’가 됩니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "တ", "right": "့", "bottom": "ွ" },
+      "parts": [
+        { "glyph": "တ", "name": "자음 따 (/t/)", "role": "base" },
+        { "glyph": "ွ", "name": "중간자음 와쒜 (/w/)", "role": "medial" },
+        { "glyph": "ေ", "name": "모음 에 (/e/)", "role": "vowel" },
+        { "glyph": "့", "name": "삐걱임성 기호 (Auk-myit)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-ta",
+      "syl": "တာ",
+      "pron": "따",
+      "ipa": "[tà]",
+      "tone": "low",
+      "structure": "တ (따) + ာ (모음 아)",
+      "rule": "동사를 명사화하는 구어 어미로, 모음 뒤에서는 유성음화되어 ‘다(/dà/)’로 발음됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "တ", "right": "ာ", "bottom": "—" },
+      "parts": [
+        { "glyph": "တ", "name": "자음 따 (/t/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-wan",
+      "syl": "ဝမ်း",
+      "pron": "완",
+      "ipa": "[wáɴ]",
+      "tone": "high",
+      "structure": "ဝ (와) + မ် (아삿 비음 운모) + း (고성 기호)",
+      "rule": "자음 ဝ에 비음 운모 မ်과 고성 기호 း가 결합해 높은 ‘완’ 소리를 냅니다.",
+      "slots": { "top": "—", "left": "—", "center": "ဝ", "right": "မ်း", "bottom": "—" },
+      "parts": [
+        { "glyph": "ဝ", "name": "자음 와 (/w/)", "role": "base" },
+        { "glyph": "မ်", "name": "아삿 비음 운모 (/ɴ/)", "role": "coda" },
+        { "glyph": "း", "name": "고성 기호 (Visarga)", "role": "tone" }
+      ]
+    },
+    {
+      "id": "syl-tha",
+      "syl": "သာ",
+      "pron": "따(θ)",
+      "ipa": "[θà]",
+      "tone": "low",
+      "structure": "သ (따 /θ/) + ာ (모음 아)",
+      "rule": "치간 마찰음 သ(/θ/) 오른쪽에 모음 ာ가 붙어 저성 ‘따(θ)’로 발음됩니다.",
+      "slots": { "top": "—", "left": "—", "center": "သ", "right": "ာ", "bottom": "—" },
+      "parts": [
+        { "glyph": "သ", "name": "자음 따 (/θ/)", "role": "base" },
+        { "glyph": "ာ", "name": "모음 아 (/a/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-pyi",
+      "syl": "ပြီ",
+      "pron": "삐",
+      "ipa": "[pjì]",
+      "tone": "low",
+      "structure": "ပ (빠) + ြ (여잇 /j/) + ီ (장모음 이)",
+      "rule": "자음 ပ를 감싸는 중간자음 ြ(/j/)와 위 모음 ီ가 결합해 ‘삐’가 되며, 모음 뒤에서 ‘비(/bjì/)’로 유성음화됩니다.",
+      "slots": { "top": "ီ", "left": "ြ", "center": "ပ", "right": "—", "bottom": "—" },
+      "parts": [
+        { "glyph": "ပ", "name": "자음 빠 (/p/)", "role": "base" },
+        { "glyph": "ြ", "name": "중간자음 여잇 (/j/)", "role": "medial" },
+        { "glyph": "ီ", "name": "모음 이 (/i/)", "role": "vowel" }
+      ]
+    },
+    {
+      "id": "syl-nauk",
+      "syl": "နောက်",
+      "pron": "나욱",
+      "ipa": "[nauʔ]",
+      "tone": "checked",
+      "structure": "ေ + န + ာ + က် (파열 아삿 받침 /ʔ/)",
+      "rule": "복합모음 ော 뒤에 파열 받침 က်이 오면 선행 모음이 /au/로 변하고 성문 파열음 /ʔ/로 짧게 끊어집니다.",
+      "slots": { "top": "—", "left": "ေ", "center": "န", "right": "ာက်", "bottom": "—" },
+      "parts": [
+        { "glyph": "န", "name": "자음 나 (/n/)", "role": "base" },
+        { "glyph": "ော", "name": "복합모음 (/au/)", "role": "vowel" },
+        { "glyph": "က်", "name": "파열 아삿 받침 (/ʔ/)", "role": "coda" }
+      ]
+    },
+    {
+      "id": "syl-hma",
+      "syl": "မှ",
+      "pron": "마(h)",
+      "ipa": "[m̥a̰]",
+      "tone": "creaky",
+      "structure": "မ (마) + ှ (하토, 무성 비음화)",
+      "rule": "비음 မ 아래에 하토(ှ)가 붙으면 숨소리가 섞인 무성 비음 /m̥/ 소리가 납니다.",
+      "slots": { "top": "—", "left": "—", "center": "မ", "right": "—", "bottom": "ှ" },
+      "parts": [
+        { "glyph": "မ", "name": "자음 마 (/m/)", "role": "base" },
+        { "glyph": "ှ", "name": "중간자음 하토 (무성음화)", "role": "medial" }
+      ]
+    },
+    {
+      "id": "syl-me",
+      "syl": "မယ်",
+      "pron": "메",
+      "ipa": "[mɛ̀]",
+      "tone": "low",
+      "structure": "မ (마) + ယ် (아삿 운모 /ɛ/)",
+      "rule": "자음 မ 뒤에 아삿 운모 ယ်이 결합해 ‘메(/mɛ̀/)’로 발음되며, 미래·의지 종결어미로 쓰입니다.",
+      "slots": { "top": "—", "left": "—", "center": "မ", "right": "ယ်", "bottom": "—" },
+      "parts": [
+        { "glyph": "မ", "name": "자음 마 (/m/)", "role": "base" },
+        { "glyph": "ယ်", "name": "아삿 운모 (/ɛ/)", "role": "coda" }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "id": "sym-asat",
+      "glyph": "်",
+      "name": "아삿 (Asat)",
+      "category": "받침·운모(아삿)",
+      "role": "자음의 내재 모음을 제거하고 선행 모음과 결합해 운모 음가를 변이시킴",
+      "example": "တယ် (떼, ~입니다) / နောက် (나욱, 다음)"
+    },
+    {
+      "id": "sym-visarga",
+      "glyph": "း",
+      "name": "고성 기호 (Visarga)",
+      "category": "성조·어미 기호",
+      "role": "음절 오른쪽에 붙어 길고 높은 고성(high)을 표시",
+      "example": "ကောင်း (까웅, 좋다)"
+    },
+    {
+      "id": "sym-auk-myit",
+      "glyph": "့",
+      "name": "삐걱임성 기호 (Auk-myit)",
+      "category": "성조·어미 기호",
+      "role": "음절 아래 오른쪽에 붙어 짧고 긴장된 삐걱임성(creaky)을 표시",
+      "example": "တွေ့ (뛔, 만나다)"
+    },
+    {
+      "id": "sym-wa-hswe",
+      "glyph": "ွ",
+      "name": "와쒜 (Wa-hswe)",
+      "category": "모음·중간자음",
+      "role": "자음 아래 결합해 /w/ 반모음 소리를 추가",
+      "example": "တွေ့ (뛔, 만나다)"
+    },
+    {
+      "id": "sym-ya-pin",
+      "glyph": "ျ",
+      "name": "야삔 (Ya-pin)",
+      "category": "모음·중간자음",
+      "role": "자음 오른쪽에 결합해 /j/ 반모음 또는 구개음화(/tɕ/)를 유도",
+      "example": "ကျေး (쪠, 은혜·감사)"
+    },
+    {
+      "id": "sym-ha-hto",
+      "glyph": "ှ",
+      "name": "하토 (Ha-hto)",
+      "category": "모음·중간자음",
+      "role": "비음·유음 아래에 붙어 숨소리가 섞인 무성 자음으로 전환",
+      "example": "မှ (마(h), ~해야/~부터)"
+    }
+  ],
+  "expressions": [
+    {
+      "exprId": "l1-e1",
+      "topicTag": "인사·첫만남",
+      "register": "구어·정중",
+      "coreRootIds": [],
+      "mm": "မင်္ဂလာပါ",
+      "pron": "밍걸라 바",
+      "ipa": "[mɪ̀ɴɡəlà bà]",
+      "meaning": "안녕하세요",
+      "context": "아침·점심·저녁 시간대에 관계없이 처음 만났을 때 쓰는 가장 표준적인 인사입니다.",
+      "contrastiveTip": "한국어의 ‘안녕하세요’처럼 시간 구분이 없으며, 끝의 정중 어미 ‘ပါ(빠)’는 모음 뒤에서 유성음화되어 ‘바’로 발음됩니다.",
+      "chunks": [
+        { "mm": "မင်္ဂလာ", "role": "축복·길상 (명사)" },
+        { "mm": "ပါ", "role": "정중 어미" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e1-v1",
+          "targetSlot": "인사 대상 호칭 추가",
+          "replacedPart": "뒤에 호칭 ‘ခင်ဗျာ’ (남성 화자 정중 호칭) 추가",
+          "mm": "မင်္ဂလာပါ ခင်ဗျာ",
+          "pron": "밍걸라 바 킨뱌",
+          "ipa": "[mɪ̀ɴɡəlà bà kʰɪ̀ɴbjà]",
+          "meaning": "안녕하세요 (남성 화자의 극존칭)",
+          "chunks": [
+            { "mm": "မင်္ဂလာ", "role": "축복·길상" },
+            { "mm": "ပါ ခင်ဗျာ", "role": "정중 어미 + 남성 존칭", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e1-v2",
+          "targetSlot": "여성 화자 정중 호칭 추가",
+          "replacedPart": "뒤에 호칭 ‘ရှင့်’ (여성 화자 정중 호칭) 추가",
+          "mm": "မင်္ဂလာပါ ရှင့်",
+          "pron": "밍걸라 바 신",
+          "ipa": "[mɪ̀ɴɡəlà bà ɕɪ̰ɴ]",
+          "meaning": "안녕하세요 (여성 화자의 극존칭)",
+          "chunks": [
+            { "mm": "မင်္ဂလာ", "role": "축복·길상" },
+            { "mm": "ပါ ရှင့်", "role": "정중 어미 + 여성 존칭", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "상대방 맞인사",
+        "mm": "မင်္ဂလာပါ",
+        "pron": "밍걸라 바",
+        "ipa": "[mɪ̀ɴɡəlà bà]",
+        "meaning": "안녕하세요."
+      },
+      "syllableIds": ["syl-min", "syl-ga", "syl-la", "syl-pa"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "거",
+          "actualIpa": "[ɡə]",
+          "reason": "약음절화: 복합어 중간 음절 ‘ဂ’가 약한 /ə/ 모음으로 축약됨"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘လာ’ 뒤에서 무성 무기음 ‘ပါ(빠, /p/)’가 유성음 ‘바(/b/)’로 발음됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e2",
+      "topicTag": "안부·질문",
+      "register": "구어·친근 질문",
+      "coreRootIds": ["root-ne", "root-kaung"],
+      "mm": "နေကောင်းလား",
+      "pron": "네 까웅 라",
+      "ipa": "[nè káuɴ lá]",
+      "meaning": "잘 지내세요? / 잘 지내?",
+      "context": "인사를 나눈 뒤 상대방의 안부나 건강 상태를 가볍게 물을 때 사용합니다.",
+      "contrastiveTip": "한국어와 달리 주어(‘당신은’)를 생략하고 동사 ‘နေ(지내다)’ + 형용사 ‘ကောင်း(좋다)’ + 의문 어미 ‘လား’ 순으로 묻습니다.",
+      "chunks": [
+        { "mm": "နေ", "role": "지내다 (핵심 어근)", "rootId": "root-ne" },
+        { "mm": "ကောင်း", "role": "좋다 (핵심 어근)", "rootId": "root-kaung" },
+        { "mm": "လား", "role": "~인가요? (예·아니오 의문)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e2-v1",
+          "targetSlot": "정중 어미 ‘ပါ’ 추가",
+          "replacedPart": "လား → ပါသလား (정중 의문)",
+          "mm": "နေကောင်းပါသလား",
+          "pron": "네 까웅 바 더라",
+          "ipa": "[nè káuɴ bà ðəlá]",
+          "meaning": "잘 지내시나요? (정중형)",
+          "chunks": [
+            { "mm": "နေ", "role": "지내다", "rootId": "root-ne" },
+            { "mm": "ကောင်း", "role": "좋다", "rootId": "root-kaung" },
+            { "mm": "ပါသလား", "role": "~하시나요? (정중 의문)", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e2-v2",
+          "targetSlot": "평서 응답문 전환",
+          "replacedPart": "လား → ပါတယ် (정중 평서)",
+          "mm": "နေကောင်းပါတယ်",
+          "pron": "네 까웅 바 데",
+          "ipa": "[nè káuɴ bà dɛ̀]",
+          "meaning": "잘 지냅니다.",
+          "chunks": [
+            { "mm": "နေ", "role": "지내다", "rootId": "root-ne" },
+            { "mm": "ကောင်း", "role": "좋다", "rootId": "root-kaung" },
+            { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "상대방 안부 응답",
+        "mm": "နေကောင်းပါတယ်",
+        "pron": "네 까웅 바 데",
+        "ipa": "[nè káuɴ bà dɛ̀]",
+        "meaning": "잘 지냅니다."
+      },
+      "syllableIds": ["syl-ne", "syl-kaung", "syl-la-2"],
+      "phonologyOverrides": []
+    },
+    {
+      "exprId": "l1-e3",
+      "topicTag": "안부·응답",
+      "register": "구어·정중",
+      "coreRootIds": ["root-ne", "root-kaung"],
+      "mm": "နေကောင်းပါတယ်",
+      "pron": "네 까웅 바 데",
+      "ipa": "[nè káuɴ bà dɛ̀]",
+      "meaning": "잘 지냅니다",
+      "context": "‘နေကောင်းလား’라는 안부 질문에 긍정적으로 대답할 때 씁니다.",
+      "contrastiveTip": "어미 ‘ပါတယ်’는 단독 음가인 ‘빠 떼’가 아니라 모음·비음 뒤 유성음화 규칙으로 ‘바 데’로 소리 납니다.",
+      "chunks": [
+        { "mm": "နေ", "role": "지내다 (핵심 어근)", "rootId": "root-ne" },
+        { "mm": "ကောင်း", "role": "좋다 (핵심 어근)", "rootId": "root-kaung" },
+        { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e3-v1",
+          "targetSlot": "부정문 전환",
+          "replacedPart": "어근 앞 부정 접두사 ‘မ’ + 뒤 ‘ဘူး’ 결합",
+          "mm": "နေမကောင်းဘူး",
+          "pron": "네 머까웅 부",
+          "ipa": "[nè məkáuɴ bú]",
+          "meaning": "몸이 안 좋아요 / 잘 못 지내요.",
+          "chunks": [
+            { "mm": "နေ", "role": "지내다", "rootId": "root-ne" },
+            { "mm": "မကောင်း", "role": "좋지 않다", "replaced": true },
+            { "mm": "ဘူး", "role": "부정 종결어미", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e3-v2",
+          "targetSlot": "친근체 전환",
+          "replacedPart": "ပါတယ် → တယ် (정중 어미 ပါ 생략)",
+          "mm": "နေကောင်းတယ်",
+          "pron": "네 까웅 데",
+          "ipa": "[nè káuɴ dɛ̀]",
+          "meaning": "잘 지내.",
+          "chunks": [
+            { "mm": "နေ", "role": "지내다", "rootId": "root-ne" },
+            { "mm": "ကောင်း", "role": "좋다", "rootId": "root-kaung" },
+            { "mm": "တယ်", "role": "~해 (친근 평서)", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "되묻기",
+        "mm": "ခင်ဗျားရော နေကောင်းလား",
+        "pron": "킨뱌 요 네 까웅 라",
+        "ipa": "[kʰɪ̀ɴbjá jɔ́ nè káuɴ lá]",
+        "meaning": "그쪽은요, 잘 지내세요?"
+      },
+      "syllableIds": ["syl-ne", "syl-kaung", "syl-pa", "syl-te"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 비음 운모 ‘ကောင်း(/ɴ/)’ 뒤에서 ‘ပါ(빠)’가 ‘바’로 유성음화됨"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ပါ’ 뒤에서 ‘တယ်(/tɛ̀/)’이 ‘데(/dɛ̀/)’로 유성음화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e4",
+      "topicTag": "감사·예절",
+      "register": "구어·정중",
+      "coreRootIds": [],
+      "mm": "ကျေးဇူးတင်ပါတယ်",
+      "pron": "쪠주 띤 바 데",
+      "ipa": "[tɕézú tɪ̀ɴ bà dɛ̀]",
+      "meaning": "감사합니다",
+      "context": "도움이나 선물을 받았을 때 상대방에게 고마움을 표현하는 기본 예절 문장입니다.",
+      "contrastiveTip": "명사 ‘ကျေးဇူး(은혜)’와 동사 ‘တင်(올리다)’이 결합해 ‘은혜를 올립니다’라는 구조로 감사를 나타냅니다.",
+      "chunks": [
+        { "mm": "ကျေးဇူး", "role": "은혜·고마움 (명사)" },
+        { "mm": "တင်", "role": "올리다·바치다 (동사)" },
+        { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e4-v1",
+          "targetSlot": "강조 부사 추가",
+          "replacedPart": "‘အများကြီး(매우 많이)’ 강조 추가",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်",
+          "pron": "쪠주 어먀지 띤 바 데",
+          "ipa": "[tɕézú əmjádʑí tɪ̀ɴ bà dɛ̀]",
+          "meaning": "대단히 감사합니다.",
+          "chunks": [
+            { "mm": "ကျေးဇူး", "role": "은혜·고마움" },
+            { "mm": "အများကြီးတင်", "role": "매우 많이 올리다", "replaced": true },
+            { "mm": "ပါတယ်", "role": "~합니다" }
+          ]
+        },
+        {
+          "varId": "l1-e4-v2",
+          "targetSlot": "구어 축약형",
+          "replacedPart": "တင်ပါတယ် 생략 후 ‘ပါ’만 연결",
+          "mm": "ကျေးဇူးပါ",
+          "pron": "쪠주 바",
+          "ipa": "[tɕézú bà]",
+          "meaning": "고마워요 (가벼운 감사).",
+          "chunks": [
+            { "mm": "ကျေးဇူး", "role": "은혜·고마움" },
+            { "mm": "ပါ", "role": "정중 어미", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "감사 응답",
+        "mm": "ရပါတယ်",
+        "pron": "야 바 데",
+        "ipa": "[ja̰ bà dɛ̀]",
+        "meaning": "괜찮습니다 / 천만에요."
+      },
+      "syllableIds": ["syl-kye", "syl-zu", "syl-tin", "syl-pa", "syl-te"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 3,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 비음 운모 ‘တင်(/ɴ/)’ 뒤에서 ‘ပါ(빠)’가 ‘바’로 발음됨"
+        },
+        {
+          "sylIndex": 4,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ပါ’ 뒤에서 ‘တယ်’이 ‘데’로 발음됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e5",
+      "topicTag": "수락·응답",
+      "register": "구어·정중",
+      "coreRootIds": [],
+      "mm": "ရပါတယ်",
+      "pron": "야 바 데",
+      "ipa": "[ja̰ bà dɛ̀]",
+      "meaning": "괜찮습니다 / 됩니다",
+      "context": "감사나 사과를 받았을 때 ‘괜찮아요’라고 답하거나, 제안·부탁을 수락할 때 씁니다.",
+      "contrastiveTip": "동사 ‘ရ(되다/얻다)’에 정중 어미 ‘ပါတယ်’가 붙어 ‘됩니다’와 ‘괜찮습니다’를 동시에 뜻합니다.",
+      "chunks": [
+        { "mm": "ရ", "role": "되다·괜찮다 (동사)" },
+        { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e5-v1",
+          "targetSlot": "질문형 전환",
+          "replacedPart": "တယ် → သလား (정중 의문 어미)",
+          "mm": "ရပါသလား",
+          "pron": "야 바 더라",
+          "ipa": "[ja̰ bà ðəlá]",
+          "meaning": "괜찮을까요? / 될까요?",
+          "chunks": [
+            { "mm": "ရ", "role": "되다·괜찮다" },
+            { "mm": "ပါသလား", "role": "~할까요? (정중 의문)", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e5-v2",
+          "targetSlot": "부정 응답 전환",
+          "replacedPart": "မ ~ ပါဘူး 부정 틀 적용",
+          "mm": "မရပါဘူး",
+          "pron": "머야 바 부",
+          "ipa": "[məja̰ bà bú]",
+          "meaning": "안 됩니다.",
+          "chunks": [
+            { "mm": "မရ", "role": "되지 않다", "replaced": true },
+            { "mm": "ပါဘူး", "role": "정중 부정 어미", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "감사 확인",
+        "mm": "ကျေးဇူးတင်ပါတယ်",
+        "pron": "쪠주 띤 바 데",
+        "ipa": "[tɕézú tɪ̀ɴ bà dɛ̀]",
+        "meaning": "감사합니다."
+      },
+      "syllableIds": ["syl-ya", "syl-pa", "syl-te"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 열린 모음 ‘ရ’ 뒤에서 ‘ပါ(빠)’가 ‘바’로 유성음화됨"
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ပါ’ 뒤에서 ‘တယ်’이 ‘데’로 유성음화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e6",
+      "topicTag": "사과·예절",
+      "register": "구어·정중",
+      "coreRootIds": [],
+      "mm": "တောင်းပန်ပါတယ်",
+      "pron": "따웅반 바 데",
+      "ipa": "[táuɴbàɴ bà dɛ̀]",
+      "meaning": "죄송합니다",
+      "context": "실수를 했거나 상대방에게 미안한 마음을 정중하게 전할 때 씁니다.",
+      "contrastiveTip": "어근 ‘တောင်းပန်(사과하다)’에서 첫 음절 ‘တောင်း’은 무성 무기음 ‘따웅’으로, 둘째 음절 ‘ပန်(빤)’은 유성음화되어 ‘반’으로 발음됩니다.",
+      "chunks": [
+        { "mm": "တောင်းပန်", "role": "사과하다·용서를 구하다 (동사)" },
+        { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e6-v1",
+          "targetSlot": "가벼운 미안함 표현",
+          "replacedPart": "တောင်းပန် → အားနာ (미안해하다·부담스럽다)",
+          "mm": "အားနာပါတယ်",
+          "pron": "아나 바 데",
+          "ipa": "[ánà bà dɛ̀]",
+          "meaning": "미안합니다 / 폐를 끼쳐 죄송합니다.",
+          "chunks": [
+            { "mm": "အားနာ", "role": "미안해하다·송구스럽다", "replaced": true },
+            { "mm": "ပါတယ်", "role": "~합니다" }
+          ]
+        },
+        {
+          "varId": "l1-e6-v2",
+          "targetSlot": "친근한 사과 표현",
+          "replacedPart": "정중 어미 ပါတယ် → ‘တယ်နော်’ (부드러운 종결)",
+          "mm": "တောင်းပန်တယ်နော်",
+          "pron": "따웅반 데 너",
+          "ipa": "[táuɴbàɴ dɛ̀ nɔ̀]",
+          "meaning": "미안해.",
+          "chunks": [
+            { "mm": "တောင်းပန်", "role": "사과하다" },
+            { "mm": "တယ်နော်", "role": "~해 (친근한 양해)", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "사과 받아주기",
+        "mm": "ကိစ္စမရှိပါဘူး",
+        "pron": "께이사 머시 바 부",
+        "ipa": "[keɪʔsa̰ məɕḭ bà bú]",
+        "meaning": "별일 아닙니다 / 괜찮습니다."
+      },
+      "syllableIds": ["syl-taung", "syl-pan", "syl-pa", "syl-te"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "반",
+          "actualIpa": "[bàɴ]",
+          "reason": "모음 간 유성음화: 복합어 안에서 ‘ပန်(빤)’이 유성음 ‘반’으로 발음됨"
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 비음 운모 뒤에서 ‘ပါ(빠)’가 ‘바’로 발음됨"
+        },
+        {
+          "sylIndex": 3,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "모음 간 유성음화: 앞 모음 뒤에서 ‘တယ်’이 ‘데’로 발음됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e7",
+      "topicTag": "자기소개·질문",
+      "register": "구어·질문",
+      "coreRootIds": [],
+      "mm": "နာမည်ဘယ်လိုခေါ်လဲ",
+      "pron": "나메 베 로 커 레",
+      "ipa": "[nàmɛ̀ bɛ̀ lò kʰɔ̀ lɛ́]",
+      "meaning": "이름이 어떻게 되세요?",
+      "context": "처음 만난 사람에게 이름을 정중하면서도 자연스럽게 물을 때 씁니다.",
+      "contrastiveTip": "한국어와 같은 SOV 어순이며, 의문사 ‘ဘယ်လို(어떻게)’가 문장 안에 있을 때는 끝 어미로 ‘လား’ 대신 ‘လဲ’를 씁니다.",
+      "chunks": [
+        { "mm": "နာမည်", "role": "이름 (명사)" },
+        { "mm": "ဘယ်လို", "role": "어떻게 (의문사)" },
+        { "mm": "ခေါ်", "role": "부르다 (동사)" },
+        { "mm": "လဲ", "role": "~인가요? (의문사 의문)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e7-v1",
+          "targetSlot": "정중 어미 ‘ပါ’ 추가",
+          "replacedPart": "လဲ → ပါသလဲ (정중 의문사 의문)",
+          "mm": "နာမည်ဘယ်လိုခေါ်ပါသလဲ",
+          "pron": "나메 베 로 커 바 더레",
+          "ipa": "[nàmɛ̀ bɛ̀ lò kʰɔ̀ bà ðəlɛ́]",
+          "meaning": "성함이 어떻게 되시나요?",
+          "chunks": [
+            { "mm": "နာမည်", "role": "이름" },
+            { "mm": "ဘယ်လို", "role": "어떻게" },
+            { "mm": "ခေါ်", "role": "부르다" },
+            { "mm": "ပါသလဲ", "role": "~하시나요? (정중 의문)", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e7-v2",
+          "targetSlot": "자기 이름 대답으로 전환",
+          "replacedPart": "ဘယ်လို → မင်းသူ (민뚜) / ခေါ်လဲ → ခေါ်ပါတယ်",
+          "mm": "နာမည်မင်းသူခေါ်ပါတယ်",
+          "pron": "나메 민뚜 커 바 데",
+          "ipa": "[nàmɛ̀ mɪ́ɴθù kʰɔ̀ bà dɛ̀]",
+          "meaning": "이름은 민뚜라고 합니다.",
+          "chunks": [
+            { "mm": "နာမည်", "role": "이름" },
+            { "mm": "မင်းသူ", "role": "민뚜 (고유명사)", "replaced": true },
+            { "mm": "ခေါ်", "role": "부르다" },
+            { "mm": "ပါတယ်", "role": "~합니다", "replaced": true }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "이름 대답하기",
+        "mm": "ကျွန်တော့်နာမည် မင်းသူပါ",
+        "pron": "쩐너 나메 민뚜 바",
+        "ipa": "[tɕənɔ̰ nàmɛ̀ mɪ́ɴθù bà]",
+        "meaning": "제 이름은 민뚜입니다."
+      },
+      "syllableIds": ["syl-na", "syl-myi", "syl-be", "syl-lo", "syl-khaw", "syl-le"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "메",
+          "actualIpa": "[mɛ̀]",
+          "reason": "아삿 운모 변이: ‘နာမည်(이름)’에서 ‘ည်’이 구어체 /ɛ̀/ 소리로 발음됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e8",
+      "topicTag": "첫만남·인사",
+      "register": "구어·정중",
+      "coreRootIds": ["root-twe"],
+      "mm": "တွေ့ရတာဝမ်းသာပါတယ်",
+      "pron": "뛔 야 다 완따 바 데",
+      "ipa": "[twḛ ja̰ dà wáɴθà bà dɛ̀]",
+      "meaning": "만나서 반갑습니다",
+      "context": "자기소개나 첫 인사 직후 상대방에게 반가움을 전하는 필수 회화 표현입니다.",
+      "contrastiveTip": "동사 ‘တွေ့(만나다)’ 뒤에 ‘ရတာ(~하게 된 것)’가 붙어 한국어의 ‘만나게 되어(만나서)’와 정확히 같은 어순을 이룹니다.",
+      "chunks": [
+        { "mm": "တွေ့", "role": "만나다 (핵심 어근)", "rootId": "root-twe" },
+        { "mm": "ရတာ", "role": "~하게 된 것 (명사화)" },
+        { "mm": "ဝမ်းသာ", "role": "기쁘다·반갑다 (형용사)" },
+        { "mm": "ပါတယ်", "role": "~합니다 (정중 평서)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e8-v1",
+          "targetSlot": "강조 부사 추가",
+          "replacedPart": "‘အရမ်း(매우)’ 추가",
+          "mm": "တွေ့ရတာအရမ်းဝမ်းသာပါတယ်",
+          "pron": "뛔 야 다 어얀 완따 바 데",
+          "ipa": "[twḛ ja̰ dà əjáɴ wáɴθà bà dɛ̀]",
+          "meaning": "만나서 정말 반갑습니다.",
+          "chunks": [
+            { "mm": "တွေ့", "role": "만나다", "rootId": "root-twe" },
+            { "mm": "ရတာ", "role": "~하게 된 것" },
+            { "mm": "အရမ်းဝမ်းသာ", "role": "정말 기쁘다", "replaced": true },
+            { "mm": "ပါတယ်", "role": "~합니다" }
+          ]
+        },
+        {
+          "varId": "l1-e8-v2",
+          "targetSlot": "동사 어근 교체",
+          "replacedPart": "တွေ့ → သိ (알다)",
+          "mm": "သိရတာဝမ်းသာပါတယ်",
+          "pron": "띠 야 다 완따 바 데",
+          "ipa": "[θḭ ja̰ dà wáɴθà bà dɛ̀]",
+          "meaning": "알게 되어 반갑습니다.",
+          "chunks": [
+            { "mm": "သိ", "role": "알다", "replaced": true },
+            { "mm": "ရတာ", "role": "~하게 된 것" },
+            { "mm": "ဝမ်းသာ", "role": "기쁘다·반갑다" },
+            { "mm": "ပါတယ်", "role": "~합니다" }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "화답하기",
+        "mm": "ကျွန်တော်လည်း ဝမ်းသာပါတယ်",
+        "pron": "쩐너 레 완따 바 데",
+        "ipa": "[tɕənɔ̀ lɛ́ wáɴθà bà dɛ̀]",
+        "meaning": "저도 반갑습니다."
+      },
+      "syllableIds": ["syl-twe", "syl-ya", "syl-ta", "syl-wan", "syl-tha", "syl-pa", "syl-te"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 2,
+          "actualPron": "다",
+          "actualIpa": "[dà]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ရ’ 뒤에서 ‘တာ(/tà/)’가 ‘다(/dà/)’로 유성음화됨"
+        },
+        {
+          "sylIndex": 5,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘သာ’ 뒤에서 ‘ပါ(빠)’가 ‘바’로 발음됨"
+        },
+        {
+          "sylIndex": 6,
+          "actualPron": "데",
+          "actualIpa": "[dɛ̀]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ပါ’ 뒤에서 ‘တယ်’이 ‘데’로 발음됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e9",
+      "topicTag": "동의·확인",
+      "register": "구어·정중",
+      "coreRootIds": ["root-kaung"],
+      "mm": "ကောင်းပါပြီ",
+      "pron": "까웅 바 비",
+      "ipa": "[káuɴ bà bjì]",
+      "meaning": "좋습니다 / 알겠습니다",
+      "context": "상대방의 제안이나 안내에 동의하고 수락할 때 흔히 쓰는 표현입니다.",
+      "contrastiveTip": "어근 ‘ကောင်း(좋다)’에 완료·전환의 느낌을 주는 어미 ‘ပြီ(삐)’가 결합해 ‘좋게 되었습니다(알겠습니다)’라는 뜻이 됩니다.",
+      "chunks": [
+        { "mm": "ကောင်း", "role": "좋다 (핵심 어근)", "rootId": "root-kaung" },
+        { "mm": "ပါပြီ", "role": "~하겠습니다·~되었습니다 (정중 완료)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e9-v1",
+          "targetSlot": "친근체 전환",
+          "replacedPart": "ပါပြီ → ပြီ (정중 어미 ပါ 생략)",
+          "mm": "ကောင်းပြီ",
+          "pron": "까웅 비",
+          "ipa": "[káuɴ bjì]",
+          "meaning": "좋아 / 알겠어.",
+          "chunks": [
+            { "mm": "ကောင်း", "role": "좋다", "rootId": "root-kaung" },
+            { "mm": "ပြီ", "role": "완료·수락 어미", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e9-v2",
+          "targetSlot": "어근 교체 (이해하다)",
+          "replacedPart": "ကောင်း → နားလည် (이해하다)",
+          "mm": "နားလည်ပါပြီ",
+          "pron": "나레 바 비",
+          "ipa": "[nálɛ̀ bà bjì]",
+          "meaning": "이해했습니다 / 알겠습니다.",
+          "chunks": [
+            { "mm": "နားလည်", "role": "이해하다", "replaced": true },
+            { "mm": "ပါပြီ", "role": "~했습니다 (정중 완료)" }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "확인 인사",
+        "mm": "ဟုတ်ကဲ့ပါ",
+        "pron": "혹께 바",
+        "ipa": "[hoʊʔkɛ̰ bà]",
+        "meaning": "네, 그렇습니다."
+      },
+      "syllableIds": ["syl-kaung", "syl-pa", "syl-pyi"],
+      "phonologyOverrides": [
+        {
+          "sylIndex": 1,
+          "actualPron": "바",
+          "actualIpa": "[bà]",
+          "reason": "모음 간 유성음화: 비음 운모 ‘ကောင်း(/ɴ/)’ 뒤에서 ‘ပါ(빠)’가 ‘바’로 발음됨"
+        },
+        {
+          "sylIndex": 2,
+          "actualPron": "비",
+          "actualIpa": "[bjì]",
+          "reason": "모음 간 유성음화: 앞 모음 ‘ပါ’ 뒤에서 ‘ပြီ(/pjì/)’가 ‘비(/bjì/)’로 유성음화됨"
+        }
+      ]
+    },
+    {
+      "exprId": "l1-e10",
+      "topicTag": "작별·인사",
+      "register": "구어·친근",
+      "coreRootIds": ["root-twe"],
+      "mm": "နောက်မှတွေ့မယ်",
+      "pron": "나욱마(h) 뛔 메",
+      "ipa": "[nauʔm̥a̰ twḛ mɛ̀]",
+      "meaning": "나중에 봐요 / 다음에 만나요",
+      "context": "헤어질 때 다음 만남을 기약하며 가볍게 건네는 작별 인사입니다.",
+      "contrastiveTip": "부사 ‘နောက်မှ(나중에)’가 앞에 오고 동사 ‘တွေ့(만나다)’ 뒤에 미래 의지 어미 ‘မယ်(~할게)’가 붙습니다.",
+      "chunks": [
+        { "mm": "နောက်မှ", "role": "나중에·다음에 (부사)" },
+        { "mm": "တွေ့", "role": "만나다 (핵심 어근)", "rootId": "root-twe" },
+        { "mm": "မယ်", "role": "~할게요·~하자 (미래 의지)" }
+      ],
+      "variations": [
+        {
+          "varId": "l1-e10-v1",
+          "targetSlot": "정중 어미 추가",
+          "replacedPart": "မယ် → ပါမယ် (정중 미래)",
+          "mm": "နောက်မှတွေ့ပါမယ်",
+          "pron": "나욱마(h) 뛔 바 메",
+          "ipa": "[nauʔm̥a̰ twḛ bà mɛ̀]",
+          "meaning": "나중에 뵙겠습니다.",
+          "chunks": [
+            { "mm": "နောက်မှ", "role": "나중에·다음에" },
+            { "mm": "တွေ့", "role": "만나다", "rootId": "root-twe" },
+            { "mm": "ပါမယ်", "role": "~하겠습니다 (정중 미래)", "replaced": true }
+          ]
+        },
+        {
+          "varId": "l1-e10-v2",
+          "targetSlot": "시간 부사 교체",
+          "replacedPart": "နောက်မှ → မနက်ဖြန် (내일)",
+          "mm": "မနက်ဖြန်တွေ့မယ်",
+          "pron": "머넷퍈 뛔 메",
+          "ipa": "[mənɛʔpʰjàɴ twḛ mɛ̀]",
+          "meaning": "내일 봐요.",
+          "chunks": [
+            { "mm": "မနက်ဖြန်", "role": "내일", "replaced": true },
+            { "mm": "တွေ့", "role": "만나다", "rootId": "root-twe" },
+            { "mm": "မယ်", "role": "~할게요" }
+          ]
+        }
+      ],
+      "responsePair": {
+        "label": "작별 맞인사",
+        "mm": "ဟုတ်ကဲ့ နောက်မှတွေ့မယ်",
+        "pron": "혹께 나욱마(h) 뛔 메",
+        "ipa": "[hoʊʔkɛ̰ nauʔm̥a̰ twḛ mɛ̀]",
+        "meaning": "네, 나중에 봐요."
+      },
+      "syllableIds": ["syl-nauk", "syl-hma", "syl-twe", "syl-me"],
+      "phonologyOverrides": []
+    }
+  ],
+  "labs": {
+    "compare": {
+      "title": "문자 결합 원리: 5방위 배치와 중간자음·아삿 비교",
+      "description": "인사 표현의 핵심 글자들이 자음 상하좌우에 어떻게 결합하는지 비교합니다.",
+      "options": [
+        {
+          "label": "좌측 모음 + 중간자음 + 성조 (တွေ့)",
+          "mm": "တွေ့",
+          "pron": "뛔 [twḛ]",
+          "breakdown": "ေ(좌) + တ(중) + ွ(하) + ့(우)",
+          "note": "중간자음 ွ는 자음 아래, 모음 ေ는 왼쪽, 삐걱임성 ့는 오른쪽 아래에 배치됩니다."
+        },
+        {
+          "label": "복합모음 + 아삿 비음 운모 + 고성 (ကောင်း)",
+          "mm": "ကောင်း",
+          "pron": "까웅 [káuɴ]",
+          "breakdown": "ေ(좌) + က(중) + ာ(우) + င်(우) + း(우)",
+          "note": "복합모음 ော와 비음 운모 င်, 고성 기호 း가 결합해 하나의 음절을 이룹니다."
+        },
+        {
+          "label": "파열 아삿 받침 음절 (နောက်)",
+          "mm": "နောက်",
+          "pron": "나욱 [nauʔ]",
+          "breakdown": "ေ(좌) + န(중) + ာ(우) + က်(우)",
+          "note": "파열 아삿 받침 က်은 선행 모음을 /au/로 바꾸고 성문 파열음으로 짧게 끊습니다."
+        }
+      ]
+    },
+    "builder": {
+      "title": "핵심 어근 × 어미 조립 실험실",
+      "description": "1과 핵심 어근과 어미를 조합해 문장 기능과 공손도 변화를 확인합니다.",
+      "roots": [
+        { "rootId": "root-ne", "mm": "နေ", "meaning": "지내다" },
+        { "rootId": "root-kaung", "mm": "ကောင်း", "meaning": "좋다" },
+        { "rootId": "root-twe", "mm": "တွေ့", "meaning": "만나다" }
+      ],
+      "endings": [
+        { "endingId": "end-1", "mm": "ပါတယ်", "role": "정중 평서 (~합니다)" },
+        { "endingId": "end-2", "mm": "လား", "role": "예·아니오 의문 (~하나요?)" },
+        { "endingId": "end-3", "mm": "မယ်", "role": "미래 의지 (~할게요)" }
+      ],
+      "combinations": [
+        { "rootId": "root-ne", "endingId": "end-1", "mm": "နေပါတယ်", "pron": "네 바 데", "meaning": "지냅니다 / 살고 있습니다.", "note": "모음 ‘နေ’ 뒤에서 ‘ပါတယ်’가 ‘바 데’로 유성음화됩니다." },
+        { "rootId": "root-ne", "endingId": "end-2", "mm": "နေလား", "pron": "네 라", "meaning": "사나요? / 지내나요?", "note": "친근한 예·아니오 의문문 어미 ‘လား’가 결합합니다." },
+        { "rootId": "root-ne", "endingId": "end-3", "mm": "နေမယ်", "pron": "네 메", "meaning": "있을게요 / 살게요.", "note": "미래·의지 어미 ‘မယ်’가 결합해 앞으로 머무를 의지를 나타냅니다." },
+        { "rootId": "root-kaung", "endingId": "end-1", "mm": "ကောင်းပါတယ်", "pron": "까웅 바 데", "meaning": "좋습니다.", "note": "비음 운모 ‘ကောင်း’ 뒤에서도 ‘ပါတယ်’는 ‘바 데’로 발음됩니다." },
+        { "rootId": "root-kaung", "endingId": "end-2", "mm": "ကောင်းလား", "pron": "까웅 라", "meaning": "좋아요?", "note": "상대방의 의견이나 상태를 가볍게 물을 때 씁니다." },
+        { "rootId": "root-kaung", "endingId": "end-3", "mm": "ကောင်းမယ်", "pron": "까웅 메", "meaning": "좋을 거예요.", "note": "앞으로의 상황이나 선택이 좋을 것이라는 추측·의견입니다." },
+        { "rootId": "root-twe", "endingId": "end-1", "mm": "တွေ့ပါတယ်", "pron": "뛔 바 데", "meaning": "만납니다 / 보입니다.", "note": "삐걱임성 음절 뒤에서도 정중 어미는 ‘바 데’로 이어집니다." },
+        { "rootId": "root-twe", "endingId": "end-2", "mm": "တွေ့လား", "pron": "뛔 라", "meaning": "만나요? / 보여요?", "note": "실제로 보거나 만나는지 가볍게 확인하는 질문입니다." },
+        { "rootId": "root-twe", "endingId": "end-3", "mm": "တွေ့မယ်", "pron": "뛔 메", "meaning": "만날게요 / 봐요.", "note": "작별 인사 ‘နောက်မှတွေ့မယ်’의 핵심 동사+어미 구조입니다." }
+      ]
+    },
+    "contrast": {
+      "title": "음운 대조: 무성 무기음 vs 유성음화 및 약음절화",
+      "description": "독립 표기는 같지만 문맥 안에서 소리가 부드럽게 변하는 3대 음운 규칙을 비교합니다.",
+      "options": [
+        {
+          "label": "어미 ပါ 유성음화",
+          "mm": "ပါ (독립) vs နေကောင်းပါတယ် (연결)",
+          "pron": "빠 [pà] → 바 [bà]",
+          "breakdown": "모음/비음 + ပါ → 유성음화",
+          "note": "비파열 음절 뒤에 정중 어미 ပါ가 붙으면 무성 무기음 ‘빠’가 아니라 유성음 ‘바’로 발음됩니다."
+        },
+        {
+          "label": "어미 တယ် 유성음화",
+          "mm": "တယ် (독립) vs ရပါတယ် (연결)",
+          "pron": "떼 [tɛ̀] → 데 [dɛ̀]",
+          "breakdown": "모음 + တယ် → 유성음화",
+          "note": "열린 모음 뒤에 평서 어미 တယ်이 붙으면 ‘떼’가 ‘데’로 부드럽게 바뀝니다."
+        },
+        {
+          "label": "복합어 약음절화",
+          "mm": "ဂ (독립) vs မင်္ဂလာပါ (연결)",
+          "pron": "가 [ɡa̰] → 거 [ɡə]",
+          "breakdown": "복합어 중간 음절 → /ə/ 축약",
+          "note": "긴 단어 중간에 오는 열린 음절은 성조와 모음 길이가 줄어 가벼운 ‘거’로 소리 납니다."
+        }
+      ]
+    }
+  },
+  "quizItems": [
+    {
+      "quizId": "l1-q1",
+      "type": "decoding",
+      "question": "‘တွေ့’에서 자음 ‘တ’ 아래의 ‘ွ’와 오른쪽 아래 ‘့’의 역할이 바르게 짝지어진 것은?",
+      "options": [
+        "반모음 /j/ 추가 + 고성(high) 표시",
+        "반모음 /w/ 추가 + 삐걱임성(creaky) 표시",
+        "무성 비음화 + 저성(low) 표시",
+        "파열 받침 추가 + 단축성(checked) 표시"
+      ],
+      "answerIndex": 1,
+      "explanation": "ွ(와쒜)는 자음 아래에서 /w/ 소리를 더하고, ့(Auk-myit)는 짧고 긴장된 삐걱임성(creaky)을 표시합니다.",
+      "relatedExprId": "l1-e8",
+      "relatedRootId": "root-twe"
+    },
+    {
+      "quizId": "l1-q2",
+      "type": "decoding",
+      "question": "‘နောက်မှတွေ့မယ်’의 ‘နောက်’에 쓰인 받침 ‘က်’의 음운적 특징은 무엇인가요?",
+      "options": [
+        "코울림 비음(/ɴ/)으로 길게 울리며 끝남",
+        "고성 기호(Visarga)로 높고 길게 발음됨",
+        "모음 /au/ 변이 + 성문 파열음(/ʔ/)으로 짧게 끊어짐",
+        "중간자음 구개음화를 일으킴"
+      ],
+      "answerIndex": 2,
+      "explanation": "파열 아삿 받침 က်은 앞의 모음을 /au/로 변이시키고 성문 파열음(/ʔ/)으로 짧게 끊어지는 checked 성조를 만듭니다.",
+      "relatedExprId": "l1-e10",
+      "relatedRootId": "root-twe"
+    },
+    {
+      "quizId": "l1-q3",
+      "type": "decoding",
+      "question": "‘နေကောင်းပါတယ်’에서 ‘ပါတယ်’의 실제 구어 발음으로 올바른 것은?",
+      "options": [
+        "바 데 [bà dɛ̀]",
+        "빠 떼 [pà tɛ̀]",
+        "빠 데 [pà dɛ̀]",
+        "바 떼 [bà tɛ̀]"
+      ],
+      "answerIndex": 0,
+      "explanation": "비음 운모 뒤에서 ‘ပါ(빠)’가 ‘바’로 유성음화되고, 이어서 모음 뒤의 ‘တယ်(떼)’도 ‘데’로 유성음화되어 ‘바 데’로 발음됩니다.",
+      "relatedExprId": "l1-e3",
+      "relatedRootId": "root-kaung"
+    },
+    {
+      "quizId": "l1-q4",
+      "type": "production",
+      "question": "상대방에게 “잘 지내세요?”라고 가볍게 안부를 물을 때 ‘နေ(지내다)’와 ‘ကောင်း(좋다)’ 뒤에 붙는 의문 어미는?",
+      "options": [
+        "လဲ",
+        "တယ်",
+        "မယ်",
+        "လား"
+      ],
+      "answerIndex": 3,
+      "explanation": "의문사가 없는 예/아니오 질문에는 ‘လား’를 붙여 ‘နေကောင်းလား’라고 말합니다.",
+      "relatedExprId": "l1-e2",
+      "relatedRootId": "root-ne"
+    },
+    {
+      "quizId": "l1-q5",
+      "type": "production",
+      "question": "“만나서 반갑습니다”를 미얀마어로 바르게 옮긴 것은?",
+      "options": [
+        "နောက်မှတွေ့မယ်",
+        "တွေ့ရတာဝမ်းသာပါတယ်",
+        "ကျေးဇူးတင်ပါတယ်",
+        "တောင်းပန်ပါတယ်"
+      ],
+      "answerIndex": 1,
+      "explanation": "‘တွေ့(만나다)’ + ‘ရတာ(~하게 되어)’ + ‘ဝမ်းသာပါတယ်(기쁩니다)’가 결합해 ‘만나서 반갑습니다’가 됩니다.",
+      "relatedExprId": "l1-e8",
+      "relatedRootId": "root-twe"
+    },
+    {
+      "quizId": "l1-q6",
+      "type": "production",
+      "question": "상대방의 제안에 “좋습니다 / 알겠습니다”라고 정중히 수락할 때 쓰는 표현은?",
+      "options": [
+        "နေကောင်းလား",
+        "နာမည်ဘယ်လိုခေါ်လဲ",
+        "ကောင်းပါပြီ",
+        "တောင်းပန်ပါတယ်"
+      ],
+      "answerIndex": 2,
+      "explanation": "핵심 어근 ‘ကောင်း(좋다)’에 정중 완료 어미 ‘ပါပြီ’를 붙여 ‘ကောင်းပါပြီ(좋습니다/알겠습니다)’라고 답합니다.",
+      "relatedExprId": "l1-e9",
+      "relatedRootId": "root-kaung"
+    },
+    {
+      "quizId": "l1-q7",
+      "type": "pragmatics",
+      "question": "‘နာမည်ဘယ်လိုခေါ်လဲ(이름이 어떻게 되세요?)’에서 끝 어미로 ‘လား’가 아닌 ‘လဲ’를 쓴 이유는?",
+      "options": [
+        "문장 안에 의문사 ‘ဘယ်လို(어떻게)’가 포함되어 있기 때문",
+        "상대방보다 나이가 어릴 때만 쓰기 때문",
+        "과거 시제를 나타내는 어미이기 때문",
+        "부정문으로 대답을 유도하기 때문"
+      ],
+      "answerIndex": 0,
+      "explanation": "미얀마어에서는 ‘ဘယ်(어디)’, ‘ဘယ်လို(어떻게)’ 같은 의문사가 있는 질문의 끝에 항상 ‘လဲ’를 사용합니다.",
+      "relatedExprId": "l1-e7",
+      "relatedRootId": ""
+    },
+    {
+      "quizId": "l1-q8",
+      "type": "pragmatics",
+      "question": "길에서 지인에게 ‘ကျေးဇူးတင်ပါတယ်(감사합니다)’라는 말을 들었을 때, “괜찮습니다 / 천만에요”로 가장 자연스러운 응답은?",
+      "options": [
+        "မင်္ဂလာပါ",
+        "နေကောင်းလား",
+        "နောက်မှတွေ့မယ်",
+        "ရပါတယ်"
+      ],
+      "answerIndex": 3,
+      "explanation": "‘ရပါတယ်(야 바 데)’는 감사나 사과에 대해 “괜찮습니다/천만에요”라고 화답할 때 가장 널리 쓰입니다.",
+      "relatedExprId": "l1-e5",
+      "relatedRootId": ""
+    },
+    {
+      "quizId": "l1-q9",
+      "type": "pragmatics",
+      "question": "친한 친구와 헤어지며 “나중에 봐요”라고 가볍게 작별 인사를 건넬 때 가장 알맞은 표현은?",
+      "options": [
+        "တောင်းပန်ပါတယ်",
+        "နောက်မှတွေ့မယ်",
+        "နေကောင်းပါတယ်",
+        "တွေ့ရတာဝမ်းသာပါတယ်"
+      ],
+      "answerIndex": 1,
+      "explanation": "‘နောက်မှ(나중에)’ + ‘တွေ့(만나다)’ + ‘မယ်(~할게)’ 구조의 ‘နောက်မှတွေ့မယ်’가 헤어질 때 쓰는 자연스러운 인사입니다.",
+      "relatedExprId": "l1-e10",
+      "relatedRootId": "root-twe"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "미얀마어 문자·회화 워크북",
+  "short_name": "미얀마어 학습",
+  "description": "미얀마어 문자 분해·회화·어근 조립·복습 퀴즈 통합 학습 웹앱",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#4a5d46",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
